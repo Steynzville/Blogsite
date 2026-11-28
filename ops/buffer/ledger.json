@@ -4413,6 +4413,24 @@
       "submitted_at": "2026-11-28T12:38:54.753Z",
       "sent_at": "2026-11-28T12:38:53.657Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716623308"
+    },
+    {
+      "creative_id": "veluce-product-outdoor-lighting-blueprint-04-courtyard-night",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Outdoor Lighting Blueprint",
+      "title": "Courtyard Lighting Plan: Create Depth Without More Brightness",
+      "description": "Does your night courtyard need better light placement rather than more fixtures? Choose a focal tree, guide steps and leave darker areas for contrast. Explore Veluce Studio's Outdoor Lighting Blueprint to plan zones, reduce glare and choose fixtures with purpose.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/outdoor-lighting-blueprint-04-courtyard-night.jpg",
+      "destination_url": "https://velucedesign.com/outdoor-lighting-blueprint/",
+      "board_service_id": "296815500381474397",
+      "publish_at": "now",
+      "local_date": "2026-11-28",
+      "source_blob_sha": "051558366d44e888c5b5cc10cb116f8a519cc729",
+      "source_path": "assets/pinterest-products/outdoor-lighting-blueprint-04-courtyard-night.jpg",
+      "hook": "Does your night courtyard need better light placement rather than more fixtures?",
+      "board_name": "Attainable Luxury Outdoor Lighting",
+      "status": "reserved",
+      "recorded_at": "2026-11-28T19:43:35.724Z"
     }
   ]
 }

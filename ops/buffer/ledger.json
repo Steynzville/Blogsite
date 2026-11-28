@@ -4429,10 +4429,12 @@
       "source_path": "assets/pinterest-products/outdoor-lighting-blueprint-04-courtyard-night.jpg",
       "hook": "Does your night courtyard need better light placement rather than more fixtures?",
       "board_name": "Attainable Luxury Outdoor Lighting",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "recorded_at": "2026-11-28T19:43:35.724Z",
       "buffer_post_id": "6b0b2eea5e276ead9fcb6dda",
-      "submitted_at": "2026-11-28T19:43:40.628Z"
+      "submitted_at": "2026-11-28T19:43:40.628Z",
+      "sent_at": "2026-11-28T19:43:39.533Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716625452"
     }
   ]
 }

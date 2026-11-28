@@ -3290,9 +3290,11 @@
   },
   "veluce_six_product_cover_rotation_v1": {
     "cycle": 9,
-    "last_product": "Complete Home Design System",
-    "completed_products": [],
-    "next_product": "Outdoor Lighting Blueprint",
+    "last_product": "Outdoor Lighting Blueprint",
+    "completed_products": [
+      "Outdoor Lighting Blueprint"
+    ],
+    "next_product": "Luxury Outdoor Room Planner",
     "history": [
       {
         "product": "Outdoor Lighting Blueprint",
@@ -4843,6 +4845,36 @@
           "Complete Home Design System"
         ],
         "next_product": "Outdoor Lighting Blueprint"
+      },
+      {
+        "creative_id": "veluce-product-outdoor-lighting-blueprint-04-courtyard-night",
+        "workflow": "veluce_six_product_cover_rotation_v1",
+        "product": "Outdoor Lighting Blueprint",
+        "cycle": 9,
+        "submission_date": "2026-11-28",
+        "status": "sent_buffer_confirmed",
+        "image_type": "owner-upload",
+        "image_dimensions": "1000x1500",
+        "image_filename": "outdoor-lighting-blueprint-04-courtyard-night.jpg",
+        "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/outdoor-lighting-blueprint-04-courtyard-night.jpg",
+        "hook": "Does your night courtyard need better light placement rather than more fixtures?",
+        "title": "Courtyard Lighting Plan: Create Depth Without More Brightness",
+        "description": "Does your night courtyard need better light placement rather than more fixtures? Choose a focal tree, guide steps and leave darker areas for contrast. Explore Veluce Studio's Outdoor Lighting Blueprint to plan zones, reduce glare and choose fixtures with purpose.",
+        "destination_url": "https://velucedesign.com/outdoor-lighting-blueprint/",
+        "board": "Attainable Luxury Outdoor Lighting",
+        "board_service_id": "296815500381474397",
+        "buffer_post_id": "6b0b2eea5e276ead9fcb6dda",
+        "published_at": "2026-11-28",
+        "published_at_timestamp": "2026-11-28T19:43:39.533Z",
+        "pin_id": "296815431716625452",
+        "pin_url": "https://www.pinterest.com/pin/296815431716625452",
+        "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
+        "product_page_verified": true,
+        "independent_clickthrough_verified": false,
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
+        "next_product": "Luxury Outdoor Room Planner"
       }
     ],
     "archived_history": [

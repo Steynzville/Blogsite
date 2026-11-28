@@ -4445,7 +4445,7 @@
       "destination_url": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
       "board_service_id": "296815500381469139",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-11-29",
       "topic": "tree-uplighting",
       "board_name": "2026 Warm Organic Home Aesthetic",
@@ -4460,7 +4460,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-11-28T23:28:59.060Z",
-      "github_run_id": "46201777791"
+      "github_run_id": "46201777791",
+      "buffer_post_id": "6b0b63bd64285fb3374678d3",
+      "submitted_at": "2026-11-28T23:29:03.059Z"
     }
   ]
 }

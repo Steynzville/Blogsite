@@ -3251,6 +3251,21 @@
       "board_id": "296815500381470714",
       "buffer_post_id": "6b0acb5cb8ec87c6cec4ebca",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716626893",
+      "pin_id": "296815431716626893",
+      "published_at": "2026-11-28T23:29:02.683Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/curved-light-border-24.jpg",
+      "title": "How to Balance Tree Uplighting With a Soft Lawn-Edge Glow",
+      "description": "Is the glowing lawn edge distracting from your feature tree? See Veluce's mature-tree uplighting guide. Mature olive tree beside sweeping glowing lawn border, low flowering shrubs and warm-lit cypress trees. Compare tree-up-lighting positions, bark texture and glare from the places where you sit.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b0b63bd64285fb3374678d3",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

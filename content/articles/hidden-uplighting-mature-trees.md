@@ -287,3 +287,9 @@ The approved spotlight in this guide is an optional way to execute one direction
 Mature-tree uplighting is an exercise in restraint. Choose the tree's strongest face, begin with one controlled beam, protect every important sightline and add another source only when it has a distinct job. Test the real optic after dark, keep the output low, use warmer light where possible and schedule the scene to switch off.
 
 The best result is not a tree with every branch visible. It is a garden with one unforgettable form, revealed just enough.
+
+## Explore More
+
+**Browse the VELUCE shop →** [VELUCE Collection](https://tr.ee/Sp8jyc)
+
+**Save ideas for later →** [VELUCE on Pinterest](https://www.pinterest.com/steynenslin/)

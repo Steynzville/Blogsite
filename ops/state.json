@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "model": "affiliate_now_local_hybrid_gated",
   "spend_authorized": false,
   "baseline_sha": "34e3ac2d70dea3a36575404502ab1f6c637cb890",
@@ -5737,6 +5737,32 @@
       "publication_status": "published_and_verified",
       "published_at": "2026-11-28T07:20:44+02:00",
       "verification_note": "Facebook Page API confirmed Page author ID 1380934031768194, native photo attachment, image URL, caption and source link; opened the live permalink and visually verified the attached photo."
+    },
+    {
+      "destination": "page",
+      "johannesburg_date": "2026-11-29",
+      "category": "bedrooms / interior lighting",
+      "article_slug": "layered-lighting-bedroom",
+      "source_url": "https://velucedesign.com/article/layered-lighting-bedroom/",
+      "theme": "bedroom lighting scenes for winding down, reading and safe night movement",
+      "advice_angle": "separate the three bedroom lighting tasks into controls, focus bedside light away from a partner and test switching positions from bed",
+      "opening_phrase": "Good bedroom lighting should support three different moments: winding down, reading and moving safely at night.",
+      "image_filename": "bedroom-lighting.jpg",
+      "image_repository_path": "public/images/bedroom-lighting.jpg",
+      "image_blob_sha": "37ff02f1c0fd88ed1cf80d03422d413463231b45",
+      "image_asset_id": "122125630431497940",
+      "image_source": "github_repository",
+      "image_newly_generated": false,
+      "facebook_post_id": "1380934031768194_122125630455497940",
+      "facebook_url": "https://www.facebook.com/122113949439497940/posts/122125630455497940",
+      "author_identity": "Veluce Studio",
+      "page_id": "1380934031768194",
+      "image_attached": true,
+      "image_visible": true,
+      "link_verified": true,
+      "publication_status": "published_and_verified",
+      "published_at": "2026-11-29T07:01:31+02:00",
+      "verification_note": "Facebook Page API confirmed the Page author, native photo attachment, image and article URL; linked Page feed now contains this post."
     }
   ],
   "conversion_followup_20261015": {

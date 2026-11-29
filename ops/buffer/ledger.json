@@ -4465,6 +4465,27 @@
       "submitted_at": "2026-11-28T23:29:03.059Z",
       "sent_at": "2026-11-28T23:29:02.683Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716626893"
+    },
+    {
+      "creative_id": "veluce-auto-20261129-16aadfdbd8d8",
+      "workflow": "veluce_editorial",
+      "title": "How to Plan Smart Entry for Families, Children and Guests",
+      "description": "Do your family and guests need different ways to get inside? Read Veluce's smart-access guide. Family with two children and golden retriever entering a warmly illuminated doorway fitted with slim smart lock and doorbell. Compare keypad codes, phone access and fallback methods for everyday arrivals.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-security-alt-02.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-access-control/",
+      "board_service_id": "296815500381472050",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-11-29",
+      "topic": "smart-access",
+      "board_name": "Home Security Ideas & Setups",
+      "source_blob_sha": "16aadfdbd8d8e451f3c2924dacc3df8a89bb1158",
+      "source_path": "assets/pinterest/home-security-alt-02.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-11-29T00:49:36.590Z",
+      "github_run_id": "46208223668"
     }
   ]
 }

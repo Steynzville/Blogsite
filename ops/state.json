@@ -3281,6 +3281,21 @@
       "board_id": "296815500381472050",
       "buffer_post_id": "6b0b76a264285fb3374dcc65",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716630237",
+      "pin_id": "296815431716630237",
+      "published_at": "2026-11-29T12:53:39.750Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/luxury-interior-design-principles/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-05.jpg",
+      "title": "What Makes a Large Living Room Feel Cohesive Rather Than Empty",
+      "description": "Why does a large neutral lounge feel empty despite beautiful furniture? See Veluce's luxury interior-design guide. Open cream-toned lounge with oversized chandelier, curved sectional seating, low circular stone table and a glowing feature wall. Explore how focal points, furniture scale and material.",
+      "board": "Modern Home Decor Ideas & Finds 🔥",
+      "board_id": "296815500381467884",
+      "buffer_post_id": "6b0c2052ddde5ee10f288795",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

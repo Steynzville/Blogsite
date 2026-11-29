@@ -4520,6 +4520,27 @@
       "submitted_at": "2026-11-29T12:53:40.073Z",
       "sent_at": "2026-11-29T12:53:39.750Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716630237"
+    },
+    {
+      "creative_id": "veluce-auto-20261129-7aa7b3deb9cc",
+      "workflow": "veluce_editorial",
+      "title": "How to Mix Daylight and Soft Accent Light in a Neutral Bedroom",
+      "description": "Does your bedroom need a separate lighting plan after sunset? See Veluce's layered bedroom-lighting guide. Beige upholstered bed beside a floor-to-ceiling garden window, with warm cove lighting and a slim bedside reading lamp. Compare ambient ceiling light, bedside task lighting and softer accent.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-09.jpg",
+      "destination_url": "https://velucedesign.com/article/layered-lighting-bedroom/",
+      "board_service_id": "296815500381470761",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-11-29",
+      "topic": "bedroom-layered",
+      "board_name": "Cozy Bedroom Ideas & Finds 🔥",
+      "source_blob_sha": "7aa7b3deb9cca5ca5c72540174379b58f256b577",
+      "source_path": "assets/pinterest/luxury-interior-09.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-11-29T16:48:16.369Z",
+      "github_run_id": "46286013871"
     }
   ]
 }

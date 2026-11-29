@@ -3350,11 +3350,12 @@
   },
   "veluce_six_product_cover_rotation_v1": {
     "cycle": 9,
-    "last_product": "Outdoor Lighting Blueprint",
+    "last_product": "Luxury Outdoor Room Planner",
     "completed_products": [
-      "Outdoor Lighting Blueprint"
+      "Outdoor Lighting Blueprint",
+      "Luxury Outdoor Room Planner"
     ],
-    "next_product": "Luxury Outdoor Room Planner",
+    "next_product": "Designer Brief Builder",
     "history": [
       {
         "product": "Outdoor Lighting Blueprint",
@@ -4935,6 +4936,37 @@
           "Outdoor Lighting Blueprint"
         ],
         "next_product": "Luxury Outdoor Room Planner"
+      },
+      {
+        "creative_id": "veluce-product-luxury-outdoor-room-planner-04-courtyard-fireplace",
+        "workflow": "veluce_six_product_cover_rotation_v1",
+        "product": "Luxury Outdoor Room Planner",
+        "cycle": 9,
+        "submission_date": "2026-11-29",
+        "status": "sent_buffer_confirmed",
+        "image_type": "owner-upload",
+        "image_dimensions": "1000x1500",
+        "image_filename": "luxury-outdoor-room-planner-04-courtyard-fireplace.jpg",
+        "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/luxury-outdoor-room-planner-04-courtyard-fireplace.jpg",
+        "hook": "Is your outdoor fireplace the focus or competing with the furniture?",
+        "title": "Courtyard Fireplace Layout: Centre the Seats Around the View",
+        "description": "Is your outdoor fireplace the focus or competing with the furniture? Position the conversation zone around the focal point while preserving access. Explore Veluce Studio's Luxury Outdoor Room Planner to measure furniture zones, circulation and outdoor-room flow.",
+        "destination_url": "https://velucedesign.com/luxury-outdoor-room-planner/",
+        "board": "Garden & Patio Ideas & Finds 🔥",
+        "board_service_id": "296815500381471065",
+        "buffer_post_id": "6b0c866629c771e720d30ae9",
+        "published_at": "2026-11-29",
+        "published_at_timestamp": "2026-11-29T20:09:12.341Z",
+        "pin_id": "296815431716633029",
+        "pin_url": "https://www.pinterest.com/pin/296815431716633029",
+        "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
+        "product_page_verified": true,
+        "independent_clickthrough_verified": false,
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint",
+          "Luxury Outdoor Room Planner"
+        ],
+        "next_product": "Designer Brief Builder"
       }
     ],
     "archived_history": [

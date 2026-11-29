@@ -4530,7 +4530,7 @@
       "destination_url": "https://velucedesign.com/article/layered-lighting-bedroom/",
       "board_service_id": "296815500381470761",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-11-29",
       "topic": "bedroom-layered",
       "board_name": "Cozy Bedroom Ideas & Finds 🔥",
@@ -4540,7 +4540,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-11-29T16:48:16.369Z",
-      "github_run_id": "46286013871"
+      "github_run_id": "46286013871",
+      "buffer_post_id": "6b0c5752fdca5b4894e61565",
+      "submitted_at": "2026-11-29T16:48:20.333Z"
     }
   ]
 }

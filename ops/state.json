@@ -3311,6 +3311,21 @@
       "board_id": "296815500381470761",
       "buffer_post_id": "6b0c5752fdca5b4894e61565",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716634385",
+      "pin_id": "296815431716634385",
+      "published_at": "2026-11-29T23:50:35.558Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/natural-stone-materials/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-13.jpg",
+      "title": "How to Combine Stone Finishes in a Walk-In Shower and Bathroom",
+      "description": "Will the shower stone complement the vanity stone over time? Compare finishes in Veluce's natural-stone guide. Glass-enclosed shower with light veined stone-look walls and recessed niche, beside a pale freestanding bath and wood vanity. Compare appearance, maintenance and the behaviour of different.",
+      "board": "Modern Home Decor Ideas & Finds 🔥",
+      "board_id": "296815500381467884",
+      "buffer_post_id": "6b0cba4a29c771e720eb35ee",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

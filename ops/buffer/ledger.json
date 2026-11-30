@@ -4647,6 +4647,32 @@
       "submitted_at": "2026-11-30T14:49:29.651Z",
       "sent_at": "2026-11-30T14:49:29.331Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716637963"
+    },
+    {
+      "creative_id": "veluce-auto-20261130-f34e5b4dbbcf",
+      "workflow": "veluce_editorial",
+      "title": "How to Use a Linear Fire Pit as an Outdoor Room Focal Point",
+      "description": "Does your linear fire pit anchor the lounge or divide it in two? See Veluce's fire-pit layout guide. Long rectangular fire feature with low built-in seating, stepping stones and warm garden uplights. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-03-linear-modern.jpg",
+      "destination_url": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "board_service_id": "296815500381469139",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-11-30",
+      "topic": "fire-pit",
+      "board_name": "2026 Warm Organic Home Aesthetic",
+      "suggested_section": {
+        "id": "5488316390083463495",
+        "name": "My Moodboard"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "f34e5b4dbbcf7942a4dc839e32d3cb9b2d3c73c8",
+      "source_path": "assets/pinterest/fire-pit-03-linear-modern.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-11-30T20:56:07.547Z",
+      "github_run_id": "46511288222"
     }
   ]
 }

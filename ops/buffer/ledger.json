@@ -4607,7 +4607,7 @@
       "destination_url": "https://velucedesign.com/article/smart-blinds-follow-sun/",
       "board_service_id": "296815500381472108",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-11-30",
       "topic": "smart-blinds",
       "board_name": "Smart Home Ideas & Gadgets 🔥",
@@ -4619,7 +4619,9 @@
       "recorded_at": "2026-11-30T01:38:21.121Z",
       "github_run_id": "46336029484",
       "buffer_post_id": "6b0cd38fccd88670284c16c3",
-      "submitted_at": "2026-11-30T01:38:25.201Z"
+      "submitted_at": "2026-11-30T01:38:25.201Z",
+      "sent_at": "2026-11-30T01:38:24.743Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716634929"
     }
   ]
 }

@@ -3326,6 +3326,21 @@
       "board_id": "296815500381467884",
       "buffer_post_id": "6b0cba4a29c771e720eb35ee",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716634929",
+      "pin_id": "296815431716634929",
+      "published_at": "2026-11-30T01:38:24.743Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/smart-blinds-follow-sun/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-09-focused-home-office.jpg",
+      "title": "Smart Home Office Blinds: Stop Screen Glare at the Source: What to Check Before Choosing",
+      "description": "Does afternoon glare hit your work screen despite having a window blind? See Veluce's smart-blinds and daylight guide. Bright wood-desk home office with roller blind, desktop display, small smart speaker and illustrated phone controls. Compare the room's real needs, compatibility and everyday.",
+      "board": "Smart Home Ideas & Gadgets 🔥",
+      "board_id": "296815500381472108",
+      "buffer_post_id": "6b0cd38fccd88670284c16c3",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

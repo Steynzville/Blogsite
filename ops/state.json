@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T07:02:00+02:00",
+  "updated_at": "2026-11-30",
   "model": "affiliate_now_local_hybrid_gated",
   "spend_authorized": false,
   "baseline_sha": "34e3ac2d70dea3a36575404502ab1f6c637cb890",
@@ -5865,7 +5865,7 @@
       "theme": "selecting kitchen appliances for specification fit, ventilation, cabinetry integration and delivery access",
       "advice_angle": "verify appliance dimensions including doors and handles, required ventilation/services, cabinetry clearances and delivery access with manufacturer and installer before purchase",
       "opening_phrase": "Before choosing a range or panel-ready refrigerator, check its specification against the finished kitchen—not just the showroom display.",
-      "caption": "Before choosing a range or panel-ready refrigerator, check its specification against the finished kitchen—not just the showroom display. Confirm the appliance dimensions with doors and handles, required ventilation and services, cabinetry clearances, and delivery access with the manufacturer and installer. This protects both the visual line and everyday function.\\n\\nOur kitchen appliance guide covers the fit and performance questions to settle before ordering: https://velucedesign.com/article/kitchen-appliances-luxury/",
+      "caption": "Before choosing a range or panel-ready refrigerator, check its specification against the finished kitchen—not just the showroom display. Confirm the appliance dimensions with doors and handles, required ventilation and services, cabinetry clearances, and delivery access with the manufacturer and installer. This protects both the visual line and everyday function.\n\nOur kitchen appliance guide covers the fit and performance questions to settle before ordering: https://velucedesign.com/article/kitchen-appliances-luxury/",
       "image_filename": "kitchen-appliances.jpg",
       "image_repository_path": "public/images/kitchen-appliances.jpg",
       "image_blob_sha": "26cb12a921e77fb53f7b66dd062e84d6986813f0",
@@ -6651,4 +6651,4 @@
       "liveVerification": "PR #65 was completed on time. PRs #67 and #68 were completed on 23 November as late catch-up. All three merged and deployed; #65 and #67 rendered pages were verified, while #68's cache-busted production payload and SEO metadata were verified and the existing browser session retained an older cached body."
     }
   }
-}\n
+}

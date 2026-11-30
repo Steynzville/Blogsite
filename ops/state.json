@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30T07:02:00+02:00",
   "model": "affiliate_now_local_hybrid_gated",
   "spend_authorized": false,
   "baseline_sha": "34e3ac2d70dea3a36575404502ab1f6c637cb890",
@@ -5855,6 +5855,34 @@
       "publication_status": "published_and_verified",
       "published_at": "2026-11-29T07:01:31+02:00",
       "verification_note": "Facebook Page API confirmed the Page author, native photo attachment, image and article URL; linked Page feed now contains this post."
+    },
+    {
+      "destination": "page",
+      "johannesburg_date": "2026-11-30",
+      "category": "kitchens / materials and appliance planning",
+      "article_slug": "kitchen-appliances-luxury",
+      "source_url": "https://velucedesign.com/article/kitchen-appliances-luxury/",
+      "theme": "selecting kitchen appliances for specification fit, ventilation, cabinetry integration and delivery access",
+      "advice_angle": "verify appliance dimensions including doors and handles, required ventilation/services, cabinetry clearances and delivery access with manufacturer and installer before purchase",
+      "opening_phrase": "Before choosing a range or panel-ready refrigerator, check its specification against the finished kitchen—not just the showroom display.",
+      "caption": "Before choosing a range or panel-ready refrigerator, check its specification against the finished kitchen—not just the showroom display. Confirm the appliance dimensions with doors and handles, required ventilation and services, cabinetry clearances, and delivery access with the manufacturer and installer. This protects both the visual line and everyday function.\\n\\nOur kitchen appliance guide covers the fit and performance questions to settle before ordering: https://velucedesign.com/article/kitchen-appliances-luxury/",
+      "image_filename": "kitchen-appliances.jpg",
+      "image_repository_path": "public/images/kitchen-appliances.jpg",
+      "image_blob_sha": "26cb12a921e77fb53f7b66dd062e84d6986813f0",
+      "image_asset_id": "26cb12a921e77fb53f7b66dd062e84d6986813f0",
+      "image_url": "https://velucedesign.com/images/kitchen-appliances.jpg",
+      "image_source": "github_repository",
+      "image_newly_generated": false,
+      "facebook_post_id": "1380934031768194_122125879419497940",
+      "facebook_url": "https://www.facebook.com/122113949439497940/posts/122125879419497940",
+      "author_identity": "Veluce Studio",
+      "page_id": "1380934031768194",
+      "image_attached": true,
+      "image_visible": true,
+      "link_verified": true,
+      "publication_status": "published_and_verified",
+      "published_at": "2026-11-30T07:01:42+02:00",
+      "verification_note": "FACEBOOK_CREATE_PHOTO_POST returned photo and post IDs; FACEBOOK_GET_POST and same-day Page feed confirmed is_published=true, author Page ID 1380934031768194, native photo attachment, live Veluce article URL and permalink. Opened the permalink in authenticated browser and visually verified the kitchen-appliances.jpg photo, copy, link and Veluce Studio author."
     }
   ],
   "conversion_followup_20261015": {
@@ -6623,4 +6651,4 @@
       "liveVerification": "PR #65 was completed on time. PRs #67 and #68 were completed on 23 November as late catch-up. All three merged and deployed; #65 and #67 rendered pages were verified, while #68's cache-busted production payload and SEO metadata were verified and the existing browser session retained an older cached body."
     }
   }
-}
+}\n

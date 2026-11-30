@@ -4632,7 +4632,7 @@
       "destination_url": "https://velucedesign.com/article/perimeter-monitoring/",
       "board_service_id": "296815500381471465",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-11-30",
       "topic": "perimeter-security",
       "board_name": "Smart Home Security Systems",
@@ -4644,7 +4644,9 @@
       "recorded_at": "2026-11-30T14:49:25.873Z",
       "github_run_id": "46443191736",
       "buffer_post_id": "6b0d8cf85a1b3028cd75363d",
-      "submitted_at": "2026-11-30T14:49:29.651Z"
+      "submitted_at": "2026-11-30T14:49:29.651Z",
+      "sent_at": "2026-11-30T14:49:29.331Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716637963"
     }
   ]
 }

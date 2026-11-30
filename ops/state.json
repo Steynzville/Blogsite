@@ -3341,6 +3341,21 @@
       "board_id": "296815500381472108",
       "buffer_post_id": "6b0cd38fccd88670284c16c3",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716637963",
+      "pin_id": "296815431716637963",
+      "published_at": "2026-11-30T14:49:29.331Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/perimeter-monitoring/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-security-alt-07.jpg",
+      "title": "How to Check Whether Your Camera App Covers the Main Approaches",
+      "description": "Are the approach routes actually visible in your app? Read Veluce's perimeter-planning guide. Woman reviewing smartphone security screen in a calm modern living room with a white exterior camera mounted behind her. Walk through each entrance and compare what cameras show against potential blind.",
+      "board": "Smart Home Security Systems",
+      "board_id": "296815500381471465",
+      "buffer_post_id": "6b0d8cf85a1b3028cd75363d",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

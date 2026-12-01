@@ -4693,8 +4693,10 @@
       "source_path": "assets/pinterest-products/designer-brief-builder-04-moodboard-easel.jpg",
       "hook": "Can a designer understand your priorities from a moodboard alone?",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
-      "status": "reserved",
-      "recorded_at": "2026-12-01T01:29:08.842Z"
+      "status": "buffer_submitted",
+      "recorded_at": "2026-12-01T01:29:08.842Z",
+      "buffer_post_id": "6b0e22e796b3c445a8ac2116",
+      "submitted_at": "2026-12-01T01:29:13.205Z"
     }
   ]
 }

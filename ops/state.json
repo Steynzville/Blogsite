@@ -3416,6 +3416,21 @@
       "board_id": "296815500381470701",
       "buffer_post_id": "6b0e8decf3f7339c6494be1e",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716646424",
+      "pin_id": "296815431716646424",
+      "published_at": "2026-12-01T22:10:33.400Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/garden-courtyard-02.jpg",
+      "title": "Where Should Garden Step Lights Go for a Comfortable Evening Route?",
+      "description": "Can visitors see the next garden step without staring into a lamp? See Veluce's garden-pathway lighting guide. Illuminated outdoor steps, planted courtyard and warm architectural light beside a modern home. Compare path edges, steps and approaches to plan comfortable guidance after dark.",
+      "board": "Outdoor Lighting Ideas",
+      "board_id": "296815500381477417",
+      "buffer_post_id": "6b0f45d8d1a17f10b985c018",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

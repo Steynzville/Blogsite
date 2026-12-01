@@ -4724,6 +4724,32 @@
       "submitted_at": "2026-12-01T04:36:38.445Z",
       "sent_at": "2026-12-01T04:36:38.197Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716642319"
+    },
+    {
+      "creative_id": "veluce-auto-20261201-c2fd9a6a059b",
+      "workflow": "veluce_editorial",
+      "title": "How to Make a Pergola Dining Area Feel Warm After Sunset",
+      "description": "Does the table need softer lighting than the rest of the pergola? See Veluce's layered pergola-lighting guide. Outdoor dining table beneath a timber pergola, woven pendants and warm garden lighting. Explore the role of warm canopy light, garden accents and seating zones in an outdoor room.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/outdoor-dining-06.jpg",
+      "destination_url": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
+      "board_service_id": "296815500381474397",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-01",
+      "topic": "pergola",
+      "board_name": "Attainable Luxury Outdoor Lighting",
+      "suggested_section": {
+        "id": "3556835137344193344",
+        "name": "Pure Inspiration"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "c2fd9a6a059be58c96d3e7217efc37cf6b1efce5",
+      "source_path": "assets/pinterest/outdoor-dining-06.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-01T08:26:24.548Z",
+      "github_run_id": "46606858651"
     }
   ]
 }

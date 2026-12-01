@@ -3401,6 +3401,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b0e84b35d3b244623325c33",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716643169",
+      "pin_id": "296815431716643169",
+      "published_at": "2026-12-01T09:05:49.608Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-03.jpg",
+      "title": "French Press Coffee Corner: Plan a Practical Morning Routine",
+      "description": "Does your French press have room for mugs, hot water and easy cleanup? See Veluce's everyday kitchen-station planning guide. Sunlit countertop with a French press, coffee mug, citrus bowl, wooden utensils and a folded kitchen towel. See the practical storage and task-zone decisions behind this.",
+      "board": "Kitchen Organization Ideas",
+      "board_id": "296815500381470701",
+      "buffer_post_id": "6b0e8decf3f7339c6494be1e",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

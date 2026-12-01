@@ -4699,6 +4699,27 @@
       "submitted_at": "2026-12-01T01:29:13.205Z",
       "sent_at": "2026-12-01T01:29:12.921Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716641446"
+    },
+    {
+      "creative_id": "veluce-auto-20261201-c97de5866c37",
+      "workflow": "veluce_editorial",
+      "title": "Home Cinema Lighting: Keep Accent Lights Away From the Screen: How to Set Up Useful Scenes",
+      "description": "Are your feature lights reflecting on the television during a film? See Veluce's guide to useful smart-lighting scenes. Warm modern cinema lounge with backlit television wall, cove lighting and bedside-style smart control display. Compare the room's real needs, compatibility and everyday controls.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-06-cinematic-lighting.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-home-lighting-control/",
+      "board_service_id": "296815500381472108",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-01",
+      "topic": "smart-lighting",
+      "board_name": "Smart Home Ideas & Gadgets 🔥",
+      "source_blob_sha": "c97de5866c372cad79d44293c781b4249fc9803b",
+      "source_path": "assets/pinterest/smart-home-06-cinematic-lighting.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-01T04:36:34.908Z",
+      "github_run_id": "46576913108"
     }
   ]
 }

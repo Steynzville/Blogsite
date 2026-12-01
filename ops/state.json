@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "model": "affiliate_now_local_hybrid_gated",
   "spend_authorized": false,
   "baseline_sha": "34e3ac2d70dea3a36575404502ab1f6c637cb890",
@@ -5961,6 +5961,34 @@
       "publication_status": "published_and_verified",
       "published_at": "2026-11-30T07:01:42+02:00",
       "verification_note": "FACEBOOK_CREATE_PHOTO_POST returned photo and post IDs; FACEBOOK_GET_POST and same-day Page feed confirmed is_published=true, author Page ID 1380934031768194, native photo attachment, live Veluce article URL and permalink. Opened the permalink in authenticated browser and visually verified the kitchen-appliances.jpg photo, copy, link and Veluce Studio author."
+    },
+    {
+      "destination": "page",
+      "johannesburg_date": "2026-12-01",
+      "category": "kitchens / interior lighting",
+      "article_slug": "kitchen-design-layout",
+      "source_url": "https://velucedesign.com/article/kitchen-design-layout/",
+      "theme": "layering ambient room light, counter task light and a dimmable island pendant",
+      "advice_angle": "switch each lighting layer on alone at the work surface and shift task light toward the cabinet front edge if hands or the cutting board cast shadows",
+      "opening_phrase": "Layered kitchen lighting works best when each source has a clear job:",
+      "caption": "Layered kitchen lighting works best when each source has a clear job: soft ambient light for the room, focused task light on counters, and a dimmable pendant for the island. Turn each layer on by itself while standing at the work surface; if your hands or the cutting board cast shadows, shift the task light toward the cabinet front edge.\n\nExplore practical kitchen planning ideas: https://velucedesign.com/article/kitchen-design-layout/",
+      "image_filename": "exec-94e2f621-a3af-4891-8eb8-3e2544b0d9ea.png",
+      "image_repository_path": null,
+      "image_blob_sha": null,
+      "image_asset_id": "122126129571497940",
+      "image_hash": "1fbbbf6dce84148c93df0134d19c2bd0f1520703637cde186a423bd0bdd5f227",
+      "image_source": "native_image_generation",
+      "image_newly_generated": true,
+      "facebook_post_id": "1380934031768194_122126130231497940",
+      "facebook_url": "https://www.facebook.com/122113949439497940/posts/122126130231497940",
+      "author_identity": "Veluce Studio",
+      "page_id": "1380934031768194",
+      "image_attached": true,
+      "image_visible": true,
+      "link_verified": true,
+      "publication_status": "published_and_verified",
+      "published_at": "2026-12-01T07:46:38+02:00",
+      "verification_note": "Facebook Page API returned the post with Page ID 1380934031768194, author Veluce Studio, native photo attachment and permalink. The authenticated browser showed the live post text, matching attached kitchen photo and article link; the live article page loaded with matching kitchen planning content."
     }
   ],
   "conversion_followup_20261015": {

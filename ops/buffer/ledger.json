@@ -4881,6 +4881,32 @@
       "submitted_at": "2026-12-02T12:23:09.771Z",
       "sent_at": "2026-12-02T12:23:09.281Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716650041"
+    },
+    {
+      "creative_id": "veluce-auto-20261202-989f0250862e",
+      "workflow": "veluce_editorial",
+      "title": "Smart Evening Scenes: Layer Lounge and Dining Lighting: How to Set Up Useful Scenes",
+      "description": "Does one evening scene dim the living room without darkening the dining table? See Veluce's guide to useful smart-lighting scenes. Warm open-plan lounge and dining area with ceiling coves, soft lamps and a wall control beside a phone display. Compare the room's real needs, compatibility and.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-10-evening-scene-control.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-home-lighting-control/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-02",
+      "topic": "smart-lighting",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "5489167372614970839",
+        "name": "Modern Lighting Ideas & Fixtures"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "989f0250862ed9ec32eb878865672a0f47798335",
+      "source_path": "assets/pinterest/smart-home-10-evening-scene-control.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-02T14:58:31.120Z",
+      "github_run_id": "46908852570"
     }
   ]
 }

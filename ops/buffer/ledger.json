@@ -4834,6 +4834,24 @@
       "submitted_at": "2026-12-02T05:31:27.813Z",
       "sent_at": "2026-12-02T05:31:26.676Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716648808"
+    },
+    {
+      "creative_id": "veluce-product-luxury-lighting-formula-04-warm-lounge-corner",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Luxury Lighting Formula",
+      "title": "Reading Corner Lighting: Keep It Cosy and Useful",
+      "description": "Can your reading chair stay inviting without sacrificing usable light? Give the chair a dedicated task pool while keeping surrounding ambience soft. Explore Veluce Studio's Luxury Lighting Formula to balance ambient, task and accent lighting.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/luxury-lighting-formula-04-warm-lounge-corner.jpg",
+      "destination_url": "https://velucedesign.com/luxury-lighting-formula/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "local_date": "2026-12-02",
+      "source_blob_sha": "c3f7d537f65ec6927b9d9a0d305e720ca673ef15",
+      "source_path": "assets/pinterest-products/luxury-lighting-formula-04-warm-lounge-corner.jpg",
+      "hook": "Can your reading chair stay inviting without sacrificing usable light?",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "status": "reserved",
+      "recorded_at": "2026-12-02T10:26:21.837Z"
     }
   ]
 }

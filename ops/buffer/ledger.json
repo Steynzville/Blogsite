@@ -4856,6 +4856,27 @@
       "submitted_at": "2026-12-02T10:26:26.500Z",
       "sent_at": "2026-12-02T10:26:25.304Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716649600"
+    },
+    {
+      "creative_id": "veluce-auto-20261202-9fadf3de0a40",
+      "workflow": "veluce_editorial",
+      "title": "Smart Bathroom Lighting: Plan Controls for Wet Rooms Safely",
+      "description": "Is the lighting controller suited to a bathroom's moisture and installation zones? See Veluce's room-by-room smart-home planning guide. Stone bathroom with freestanding tub, rainfall shower, glowing mirror and an illustrative control tablet on a stone ledge. Compare the room's real needs.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-06-spa-smart-bathroom.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "board_service_id": "296815500381472108",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-02",
+      "topic": "smart-home-planning",
+      "board_name": "Smart Home Ideas & Gadgets 🔥",
+      "source_blob_sha": "9fadf3de0a40b6e4a0027243ad410ccdb848fbec",
+      "source_path": "assets/pinterest/smart-home-06-spa-smart-bathroom.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-02T12:23:04.973Z",
+      "github_run_id": "46880476486"
     }
   ]
 }

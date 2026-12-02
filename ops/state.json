@@ -3431,6 +3431,21 @@
       "board_id": "296815500381477417",
       "buffer_post_id": "6b0f45d8d1a17f10b985c018",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716648808",
+      "pin_id": "296815431716648808",
+      "published_at": "2026-12-02T05:31:26.676Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-04-tiny-balcony-garden.jpg",
+      "title": "How to Fit Bistro Seating on a Narrow Green Balcony",
+      "description": "Can two chairs and a table fit without blocking the balcony door? Read Veluce's patio furniture-layout guide. Narrow city balcony at sunset with compact folding bistro table, two chairs, potted greenery, lanterns and a small jute-look rug. Compare how this detail works with seating, the walking.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b0fad2d5cc14d2c86caf2b8",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

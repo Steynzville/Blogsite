@@ -4850,8 +4850,10 @@
       "source_path": "assets/pinterest-products/luxury-lighting-formula-04-warm-lounge-corner.jpg",
       "hook": "Can your reading chair stay inviting without sacrificing usable light?",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
-      "status": "reserved",
-      "recorded_at": "2026-12-02T10:26:21.837Z"
+      "status": "buffer_submitted",
+      "recorded_at": "2026-12-02T10:26:21.837Z",
+      "buffer_post_id": "6b0ff24f8029845c565dd1a3",
+      "submitted_at": "2026-12-02T10:26:26.500Z"
     }
   ]
 }

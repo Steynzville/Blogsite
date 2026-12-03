@@ -5028,7 +5028,7 @@
       "destination_url": "https://velucedesign.com/article/natural-stone-materials/",
       "board_service_id": "296815500381469139",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-12-03",
       "topic": "natural-stone",
       "board_name": "2026 Warm Organic Home Aesthetic",
@@ -5043,7 +5043,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-03T19:24:08.238Z",
-      "github_run_id": "47184520978"
+      "github_run_id": "47184520978",
+      "buffer_post_id": "6b11c1daebe07c47ff17d281",
+      "submitted_at": "2026-12-03T19:24:12.826Z"
     }
   ]
 }

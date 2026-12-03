@@ -3476,6 +3476,21 @@
       "board_id": "296815500381467884",
       "buffer_post_id": "6b103219ff593e8eb8a5c403",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716654540",
+      "pin_id": "296815431716654540",
+      "published_at": "2026-12-03T03:23:16.025Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/outdoor-rugs-defy-elements/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-07-shaded-reading-corner.jpg",
+      "title": "How to Anchor a Shaded Patio Reading Nook With a Rug",
+      "description": "Does the rug define the reading nook without trapping moisture beneath it? See Veluce's outdoor-rug sizing and material guide. Shaded garden reading nook with timber daybed, cream pillows, small side table, knitted throw and woven-look rug under hanging vines. Compare how this detail works with.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b10e0a2f0f85dd52c4f0190",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

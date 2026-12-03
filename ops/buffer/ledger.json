@@ -4988,6 +4988,32 @@
       "submitted_at": "2026-12-03T14:46:29.458Z",
       "sent_at": "2026-12-03T14:46:28.771Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716656983"
+    },
+    {
+      "creative_id": "veluce-auto-20261203-7a360b8d759d",
+      "workflow": "veluce_editorial",
+      "title": "What to Measure Before Building a Stone Fire-Pit Conversation Area",
+      "description": "Have you left enough room between the stone fire pit and the seats? See Veluce's fire-pit layout guide. Rough-cut stone fire feature and curved outdoor sofa with low step lighting in a planted terrace. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-04-rustic-stone-retreat.jpg",
+      "destination_url": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "board_service_id": "296815500381469139",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-03",
+      "topic": "fire-pit",
+      "board_name": "2026 Warm Organic Home Aesthetic",
+      "suggested_section": {
+        "id": "5488316390083463495",
+        "name": "My Moodboard"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "7a360b8d759d459f0692ea6bfd4cfe5edb436ebb",
+      "source_path": "assets/pinterest/fire-pit-04-rustic-stone-retreat.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-03T16:27:17.602Z",
+      "github_run_id": "47150667983"
     }
   ]
 }

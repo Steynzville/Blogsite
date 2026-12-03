@@ -5018,6 +5018,32 @@
       "submitted_at": "2026-12-03T16:27:21.561Z",
       "sent_at": "2026-12-03T16:27:21.279Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716657453"
+    },
+    {
+      "creative_id": "veluce-auto-20261203-6d0b86de19f0",
+      "workflow": "veluce_editorial",
+      "title": "How to Make Natural-Looking Stone the Focus of a Spa Bathroom",
+      "description": "Does your spa bathroom need one stone focal point instead of many? Compare finishes in Veluce's natural-stone guide. Pale stone-look bathroom with arched window, freestanding oval bath, carved wall niche and warmly veined floor finish. Compare appearance, maintenance and the behaviour of different.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-14.jpg",
+      "destination_url": "https://velucedesign.com/article/natural-stone-materials/",
+      "board_service_id": "296815500381469139",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-03",
+      "topic": "natural-stone",
+      "board_name": "2026 Warm Organic Home Aesthetic",
+      "suggested_section": {
+        "id": "5488316218196698891",
+        "name": "Warm Home Sanctuary 2026"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "6d0b86de19f08e7d8265dd7bc029514a9c44df22",
+      "source_path": "assets/pinterest/luxury-interior-14.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-03T19:24:08.238Z",
+      "github_run_id": "47184520978"
     }
   ]
 }

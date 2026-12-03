@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-03",
   "model": "affiliate_now_local_hybrid_gated",
   "spend_authorized": false,
   "baseline_sha": "34e3ac2d70dea3a36575404502ab1f6c637cb890",
@@ -6128,6 +6128,35 @@
       "publication_status": "published_and_verified",
       "published_at": "2026-12-01T07:46:38+02:00",
       "verification_note": "Facebook Page API returned the post with Page ID 1380934031768194, author Veluce Studio, native photo attachment and permalink. The authenticated browser showed the live post text, matching attached kitchen photo and article link; the live article page loaded with matching kitchen planning content."
+    },
+    {
+      "destination": "page",
+      "johannesburg_date": "2026-12-03",
+      "category": "interior lighting / living spaces",
+      "article_slug": "luxury-lighting-formula",
+      "source_url": "https://velucedesign.com/luxury-lighting-formula/",
+      "theme": "separating room lighting controls to create practical and relaxed evening scenes",
+      "advice_angle": "keep task and softer background light on separate controls, then test both from the usual seat",
+      "opening_phrase": "Separate light controls let one room change with the evening.",
+      "caption": "Separate light controls let one room change with the evening. Keep functional light for reading or food prep on one control and softer background light on another; then test both at a low setting from the seat you actually use. That small check can reveal whether your scene feels calm or merely dim.\n\nThe Luxury Lighting Formula explains how to build useful lighting scenes: https://velucedesign.com/luxury-lighting-formula/",
+      "image_filename": "exec-dd24528d-0e1f-42a9-9ef6-157177872c4f.png",
+      "image_repository_path": null,
+      "image_blob_sha": null,
+      "image_asset_id": "122126693871497940",
+      "image_hash": "59714608520a3e4ad2c5e5d675ce6851c280fa4a6f5d1b80ca7a44b3561cf085",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/921895887_122126693877497940_9122705191034866382_n.jpg",
+      "image_source": "native_image_generation",
+      "image_newly_generated": true,
+      "facebook_post_id": "1380934031768194_122126693907497940",
+      "facebook_url": "https://www.facebook.com/122113949439497940/posts/122126693907497940",
+      "author_identity": "Veluce Studio",
+      "page_id": "1380934031768194",
+      "image_attached": true,
+      "image_visible": true,
+      "link_verified": true,
+      "publication_status": "published_and_verified",
+      "published_at": "2026-12-03T07:03:55+02:00",
+      "verification_note": "FACEBOOK_CREATE_PHOTO_POST returned photo ID 122126693871497940 and post ID 1380934031768194_122126693907497940. FACEBOOK_GET_POST confirmed Page author Veluce Studio (ID 1380934031768194), the exact caption, native photo attachment, and permalink. The authenticated browser permalink visibly showed Veluce Studio, the attached generated photo and the verified Luxury Lighting Formula link."
     }
   ],
   "conversion_followup_20261015": {

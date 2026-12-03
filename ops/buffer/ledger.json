@@ -4982,8 +4982,10 @@
       "source_path": "assets/pinterest-products/room-procurement-system-05-design-library.jpg",
       "hook": "Can you trace every finish decision back to a sample and supplier?",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
-      "status": "reserved",
-      "recorded_at": "2026-12-03T14:46:24.458Z"
+      "status": "buffer_submitted",
+      "recorded_at": "2026-12-03T14:46:24.458Z",
+      "buffer_post_id": "6b1180c250865cf057475c36",
+      "submitted_at": "2026-12-03T14:46:29.458Z"
     }
   ]
 }

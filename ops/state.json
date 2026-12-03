@@ -3491,6 +3491,21 @@
       "board_id": "296815500381471065",
       "buffer_post_id": "6b10e0a2f0f85dd52c4f0190",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716655902",
+      "pin_id": "296815431716655902",
+      "published_at": "2026-12-03T09:55:50.717Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/discreet-security-cameras/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-security-14.jpg",
+      "title": "Where Should a Video Doorbell Watch the Parcel Drop-Off Area?",
+      "description": "Does your doorbell view include the parcel drop-off spot? Explore Veluce's camera placement guide. Woman placing a cardboard parcel in sleek black outdoor parcel box beside front door with a visible video doorbell above. Consider camera height, nearby planters and the position where couriers.",
+      "board": "Home Security Ideas & Setups",
+      "board_id": "296815500381472050",
+      "buffer_post_id": "6b113ca527a3730d375cf05c",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

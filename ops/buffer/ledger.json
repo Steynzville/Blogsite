@@ -4966,6 +4966,24 @@
       "submitted_at": "2026-12-03T09:55:51.170Z",
       "sent_at": "2026-12-03T09:55:50.717Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716655902"
+    },
+    {
+      "creative_id": "veluce-product-room-procurement-system-05-design-library",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Room Procurement System",
+      "title": "How to Build a Room Materials Library That Prevents Mistakes",
+      "description": "Can you trace every finish decision back to a sample and supplier? Keep product codes, dimensions, cost and approval evidence in one selection log. Explore Veluce Studio's Room Procurement System to compare samples, sizes, budgets and supplier details.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/room-procurement-system-05-design-library.jpg",
+      "destination_url": "https://velucedesign.com/room-procurement-system/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "local_date": "2026-12-03",
+      "source_blob_sha": "9ee3b1d6daf055886fb82c2aa872ea89b527630a",
+      "source_path": "assets/pinterest-products/room-procurement-system-05-design-library.jpg",
+      "hook": "Can you trace every finish decision back to a sample and supplier?",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "status": "reserved",
+      "recorded_at": "2026-12-03T14:46:24.458Z"
     }
   ]
 }

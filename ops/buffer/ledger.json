@@ -5048,6 +5048,27 @@
       "submitted_at": "2026-12-03T19:24:12.826Z",
       "sent_at": "2026-12-03T19:24:11.871Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716658297"
+    },
+    {
+      "creative_id": "veluce-auto-20261204-66a0be624d8c",
+      "workflow": "veluce_editorial",
+      "title": "What to Check Before Choosing a Touchscreen Keypad Lock",
+      "description": "Is keypad entry a better fit than phone-only access? Compare options in Veluce's guide. Close view of a hand touching illuminated keypad on modern front door, with dark smart lock and lantern wall light. Think about code sharing, backup access and placement where visitors can easily reach the.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-security-alt-03.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-access-control/",
+      "board_service_id": "296815500381471465",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-04",
+      "topic": "smart-access",
+      "board_name": "Smart Home Security Systems",
+      "source_blob_sha": "66a0be624d8c034124dbac3e0ff7e3044652af5b",
+      "source_path": "assets/pinterest/home-security-alt-03.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-04T04:56:19.312Z",
+      "github_run_id": "47270123485"
     }
   ]
 }

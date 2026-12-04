@@ -5120,6 +5120,27 @@
       "submitted_at": "2026-12-04T20:30:58.970Z",
       "sent_at": "2026-12-04T20:30:58.121Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716664775"
+    },
+    {
+      "creative_id": "veluce-auto-20261204-c84eaa3a65e5",
+      "workflow": "veluce_editorial",
+      "title": "Smart Garden Security: Plan Cameras and Path Lighting Together",
+      "description": "Are your entrance lights helping the outdoor camera see the actual approach? See Veluce's perimeter-security planning guide. Dusk contemporary home and landscaped entry path with visible camera, garden lights and smartphone security preview. Compare the room's real needs, compatibility and everyday.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-08-secure-garden-home.jpg",
+      "destination_url": "https://velucedesign.com/article/perimeter-monitoring/",
+      "board_service_id": "296815500381471465",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-04",
+      "topic": "perimeter-security",
+      "board_name": "Smart Home Security Systems",
+      "source_blob_sha": "c84eaa3a65e5afb0d6441e795e39872e0ec8fb2e",
+      "source_path": "assets/pinterest/smart-home-08-secure-garden-home.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-04T21:55:18.680Z",
+      "github_run_id": "47433183663"
     }
   ]
 }

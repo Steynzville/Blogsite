@@ -5073,6 +5073,27 @@
       "submitted_at": "2026-12-04T04:56:23.190Z",
       "sent_at": "2026-12-04T04:56:22.767Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716661070"
+    },
+    {
+      "creative_id": "veluce-auto-20261204-b369bee4828a",
+      "workflow": "veluce_editorial",
+      "title": "Where Should a Camera Sit Beneath an Outdoor Eave?",
+      "description": "Will this eave-mounted camera cover the right route? See Veluce's discreet-placement guide. Evening terrace and stepping-stone path beside glazed house, with a prominent white dome camera beneath timber soffit. Balance line of sight, glare from lighting and landscape obstructions before choosing.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-security-alt-04.jpg",
+      "destination_url": "https://velucedesign.com/article/discreet-security-cameras/",
+      "board_service_id": "296815500381472050",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-04",
+      "topic": "security-cameras",
+      "board_name": "Home Security Ideas & Setups",
+      "source_blob_sha": "b369bee4828ac15bff3f683fbce1672167a2f9ab",
+      "source_path": "assets/pinterest/home-security-alt-04.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-04T16:42:05.650Z",
+      "github_run_id": "47378843763"
     }
   ]
 }

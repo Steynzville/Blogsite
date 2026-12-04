@@ -5114,10 +5114,12 @@
       "source_path": "assets/pinterest-products/complete-home-design-system-05-lakeside-evening.jpg",
       "hook": "Do your indoor and outdoor spaces feel joined after sunset?",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "recorded_at": "2026-12-04T20:30:52.536Z",
       "buffer_post_id": "6b1322ff1925655da3c1b6b0",
-      "submitted_at": "2026-12-04T20:30:58.970Z"
+      "submitted_at": "2026-12-04T20:30:58.970Z",
+      "sent_at": "2026-12-04T20:30:58.121Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716664775"
     }
   ]
 }

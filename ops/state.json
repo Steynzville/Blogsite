@@ -3604,16 +3604,10 @@
     "ci": "2026-09-28 local validation passed: TypeScript check, 7 tests, 26-article source audit, production build with 39 prerendered routes, operating-state validation. PR checks require GitHub confirmation after push."
   },
   "veluce_six_product_cover_rotation_v1": {
-    "cycle": 9,
-    "last_product": "Room Procurement System",
-    "completed_products": [
-      "Outdoor Lighting Blueprint",
-      "Luxury Outdoor Room Planner",
-      "Designer Brief Builder",
-      "Luxury Lighting Formula",
-      "Room Procurement System"
-    ],
-    "next_product": "Complete Home Design System",
+    "cycle": 10,
+    "last_product": "Complete Home Design System",
+    "completed_products": [],
+    "next_product": "Outdoor Lighting Blueprint",
     "history": [
       {
         "product": "Outdoor Lighting Blueprint",
@@ -5324,6 +5318,41 @@
           "Room Procurement System"
         ],
         "next_product": "Complete Home Design System"
+      },
+      {
+        "creative_id": "veluce-product-complete-home-design-system-05-lakeside-evening",
+        "workflow": "veluce_six_product_cover_rotation_v1",
+        "product": "Complete Home Design System",
+        "cycle": 9,
+        "submission_date": "2026-12-04",
+        "status": "sent_buffer_confirmed",
+        "image_type": "owner-upload",
+        "image_dimensions": "1000x1500",
+        "image_filename": "complete-home-design-system-05-lakeside-evening.jpg",
+        "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/complete-home-design-system-05-lakeside-evening.jpg",
+        "hook": "Do your indoor and outdoor spaces feel joined after sunset?",
+        "title": "Whole-Home Design: Keep the Indoor–Outdoor Transition Cohesive",
+        "description": "Do your indoor and outdoor spaces feel joined after sunset? Coordinate floor tones, warm lighting and clear furniture relationships across the opening. Explore Veluce Studio's Complete Home Design System to connect materials, layouts and lighting across rooms.",
+        "destination_url": "https://velucedesign.com/complete-home-design-system/",
+        "board": "Modern Home Decor Ideas & Finds 🔥",
+        "board_service_id": "296815500381467884",
+        "buffer_post_id": "6b1322ff1925655da3c1b6b0",
+        "published_at": "2026-12-04",
+        "published_at_timestamp": "2026-12-04T20:30:58.121Z",
+        "pin_id": "296815431716664775",
+        "pin_url": "https://www.pinterest.com/pin/296815431716664775",
+        "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
+        "product_page_verified": true,
+        "independent_clickthrough_verified": false,
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint",
+          "Luxury Outdoor Room Planner",
+          "Designer Brief Builder",
+          "Luxury Lighting Formula",
+          "Room Procurement System",
+          "Complete Home Design System"
+        ],
+        "next_product": "Outdoor Lighting Blueprint"
       }
     ],
     "archived_history": [

@@ -3551,6 +3551,21 @@
       "board_id": "296815500381471465",
       "buffer_post_id": "6b1247f57081b199b5043cb1",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716663297",
+      "pin_id": "296815431716663297",
+      "published_at": "2026-12-04T16:42:09.250Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/discreet-security-cameras/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-security-alt-04.jpg",
+      "title": "Where Should a Camera Sit Beneath an Outdoor Eave?",
+      "description": "Will this eave-mounted camera cover the right route? See Veluce's discreet-placement guide. Evening terrace and stepping-stone path beside glazed house, with a prominent white dome camera beneath timber soffit. Balance line of sight, glare from lighting and landscape obstructions before choosing.",
+      "board": "Home Security Ideas & Setups",
+      "board_id": "296815500381472050",
+      "buffer_post_id": "6b12ed5f41f94409ba1553e3",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

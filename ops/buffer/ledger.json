@@ -5098,6 +5098,24 @@
       "submitted_at": "2026-12-04T16:42:09.655Z",
       "sent_at": "2026-12-04T16:42:09.250Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716663297"
+    },
+    {
+      "creative_id": "veluce-product-complete-home-design-system-05-lakeside-evening",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Complete Home Design System",
+      "title": "Whole-Home Design: Keep the Indoor–Outdoor Transition Cohesive",
+      "description": "Do your indoor and outdoor spaces feel joined after sunset? Coordinate floor tones, warm lighting and clear furniture relationships across the opening. Explore Veluce Studio's Complete Home Design System to connect materials, layouts and lighting across rooms.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/complete-home-design-system-05-lakeside-evening.jpg",
+      "destination_url": "https://velucedesign.com/complete-home-design-system/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "local_date": "2026-12-04",
+      "source_blob_sha": "9595e3be308af95f7fe67c4fde00fc44e6346a8f",
+      "source_path": "assets/pinterest-products/complete-home-design-system-05-lakeside-evening.jpg",
+      "hook": "Do your indoor and outdoor spaces feel joined after sunset?",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "status": "reserved",
+      "recorded_at": "2026-12-04T20:30:52.536Z"
     }
   ]
 }

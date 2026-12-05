@@ -3680,9 +3680,11 @@
   },
   "veluce_six_product_cover_rotation_v1": {
     "cycle": 10,
-    "last_product": "Complete Home Design System",
-    "completed_products": [],
-    "next_product": "Outdoor Lighting Blueprint",
+    "last_product": "Outdoor Lighting Blueprint",
+    "completed_products": [
+      "Outdoor Lighting Blueprint"
+    ],
+    "next_product": "Luxury Outdoor Room Planner",
     "history": [
       {
         "product": "Outdoor Lighting Blueprint",
@@ -5428,6 +5430,36 @@
           "Complete Home Design System"
         ],
         "next_product": "Outdoor Lighting Blueprint"
+      },
+      {
+        "creative_id": "veluce-product-outdoor-lighting-blueprint-05-modern-facade",
+        "workflow": "veluce_six_product_cover_rotation_v1",
+        "product": "Outdoor Lighting Blueprint",
+        "cycle": 10,
+        "submission_date": "2026-12-05",
+        "status": "sent_buffer_confirmed",
+        "image_type": "owner-upload",
+        "image_dimensions": "1000x1500",
+        "image_filename": "outdoor-lighting-blueprint-05-modern-facade.jpg",
+        "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/outdoor-lighting-blueprint-05-modern-facade.jpg",
+        "hook": "Is your house facade bright but the entry route still unclear?",
+        "title": "Modern House Exterior Lighting: Give Every Fixture a Job",
+        "description": "Is your house facade bright but the entry route still unclear? Plan architectural accents, safe navigation and landscape highlights as separate jobs. Explore Veluce Studio's Outdoor Lighting Blueprint to plan zones, reduce glare and choose fixtures with purpose.",
+        "destination_url": "https://velucedesign.com/outdoor-lighting-blueprint/",
+        "board": "Outdoor Lighting Ideas",
+        "board_service_id": "296815500381477417",
+        "buffer_post_id": "6b146ebc6f7991d6c5dafbc9",
+        "published_at": "2026-12-05",
+        "published_at_timestamp": "2026-12-05T20:06:22.577Z",
+        "pin_id": "296815431716671139",
+        "pin_url": "https://www.pinterest.com/pin/296815431716671139",
+        "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
+        "product_page_verified": true,
+        "independent_clickthrough_verified": false,
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
+        "next_product": "Luxury Outdoor Room Planner"
       }
     ],
     "archived_history": [

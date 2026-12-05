@@ -5271,8 +5271,10 @@
       "source_path": "assets/pinterest-products/outdoor-lighting-blueprint-05-modern-facade.jpg",
       "hook": "Is your house facade bright but the entry route still unclear?",
       "board_name": "Outdoor Lighting Ideas",
-      "status": "reserved",
-      "recorded_at": "2026-12-05T20:06:18.597Z"
+      "status": "buffer_submitted",
+      "recorded_at": "2026-12-05T20:06:18.597Z",
+      "buffer_post_id": "6b146ebc6f7991d6c5dafbc9",
+      "submitted_at": "2026-12-05T20:06:23.004Z"
     }
   ]
 }

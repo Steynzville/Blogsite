@@ -5255,6 +5255,24 @@
       "submitted_at": "2026-12-05T16:52:49.000Z",
       "sent_at": "2026-12-05T16:52:48.758Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716670103"
+    },
+    {
+      "creative_id": "veluce-product-outdoor-lighting-blueprint-05-modern-facade",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Outdoor Lighting Blueprint",
+      "title": "Modern House Exterior Lighting: Give Every Fixture a Job",
+      "description": "Is your house facade bright but the entry route still unclear? Plan architectural accents, safe navigation and landscape highlights as separate jobs. Explore Veluce Studio's Outdoor Lighting Blueprint to plan zones, reduce glare and choose fixtures with purpose.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/outdoor-lighting-blueprint-05-modern-facade.jpg",
+      "destination_url": "https://velucedesign.com/outdoor-lighting-blueprint/",
+      "board_service_id": "296815500381477417",
+      "publish_at": "now",
+      "local_date": "2026-12-05",
+      "source_blob_sha": "79bcb72bc081dc4fa541203b02d1634f1f8caa47",
+      "source_path": "assets/pinterest-products/outdoor-lighting-blueprint-05-modern-facade.jpg",
+      "hook": "Is your house facade bright but the entry route still unclear?",
+      "board_name": "Outdoor Lighting Ideas",
+      "status": "reserved",
+      "recorded_at": "2026-12-05T20:06:18.597Z"
     }
   ]
 }

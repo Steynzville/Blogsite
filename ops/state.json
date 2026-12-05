@@ -3626,6 +3626,21 @@
       "board_id": "296815500381467884",
       "buffer_post_id": "6b1408e04720f928013e3e58",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716670103",
+      "pin_id": "296815431716670103",
+      "published_at": "2026-12-05T16:52:48.758Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-07-nursery-comfort.jpg",
+      "title": "Smart Nursery Comfort: Keep Manual Controls and Safety First: Plan the Room Before the App",
+      "description": "Could a simple dim night light be more reliable than a complex nursery scene? See Veluce's room-by-room smart-home planning guide. Softly lit neutral nursery with cot, upholstered chair, blind and illustrative climate-light control on a side table. Compare the room's real needs, compatibility and.",
+      "board": "Smart Home Ideas & Gadgets 🔥",
+      "board_id": "296815500381472108",
+      "buffer_post_id": "6b14415f13cbf2249908fd62",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

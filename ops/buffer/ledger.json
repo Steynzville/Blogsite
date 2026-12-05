@@ -5240,7 +5240,7 @@
       "destination_url": "https://velucedesign.com/article/smart-home-planning-by-room/",
       "board_service_id": "296815500381472108",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-12-05",
       "topic": "smart-home-planning",
       "board_name": "Smart Home Ideas & Gadgets 🔥",
@@ -5250,7 +5250,9 @@
       "hook_style": "improved-topic-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-05T16:52:45.220Z",
-      "github_run_id": "47544527579"
+      "github_run_id": "47544527579",
+      "buffer_post_id": "6b14415f13cbf2249908fd62",
+      "submitted_at": "2026-12-05T16:52:49.000Z"
     }
   ]
 }

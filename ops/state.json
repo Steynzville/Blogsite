@@ -3596,6 +3596,21 @@
       "board_id": "296815500381470714",
       "buffer_post_id": "6b135eb0a9e9f3efc0e979ef",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716666159",
+      "pin_id": "296815431716666159",
+      "published_at": "2026-12-05T02:05:38.881Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/layered-lighting-bedroom/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-10.jpg",
+      "title": "How to Balance a Bedside Lamp and Recessed Ceiling Light",
+      "description": "Are your ceiling coves and bedside lamps doing the same job? See Veluce's layered bedroom-lighting guide. Neutral bedroom with upholstered headboard, small bedside pendants and subtle recessed ceiling lighting framed by warm wood and soft curtains. Compare ambient ceiling light, bedside task.",
+      "board": "Cozy Bedroom Ideas & Finds 🔥",
+      "board_id": "296815500381470761",
+      "buffer_post_id": "6b137171553e4aa09cdc4bb4",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

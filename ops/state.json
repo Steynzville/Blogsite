@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-05",
   "model": "affiliate_now_local_hybrid_gated",
   "spend_authorized": false,
   "baseline_sha": "34e3ac2d70dea3a36575404502ab1f6c637cb890",
@@ -6371,6 +6371,35 @@
       "publication_status": "published_and_verified",
       "published_at": "2026-12-03T07:03:55+02:00",
       "verification_note": "FACEBOOK_CREATE_PHOTO_POST returned photo ID 122126693871497940 and post ID 1380934031768194_122126693907497940. FACEBOOK_GET_POST confirmed Page author Veluce Studio (ID 1380934031768194), the exact caption, native photo attachment, and permalink. The authenticated browser permalink visibly showed Veluce Studio, the attached generated photo and the verified Luxury Lighting Formula link."
+    },
+    {
+      "destination": "page",
+      "johannesburg_date": "2026-12-05",
+      "category": "bedrooms / interior lighting",
+      "article_slug": "luxury-lighting-formula",
+      "source_url": "https://velucedesign.com/luxury-lighting-formula/",
+      "theme": "bedroom lighting layers for reading, wind-down and safe movement",
+      "advice_angle": "keep bedside reading light distinct from ambient light, then test the wind-down scene from bed for comfort and a clear path",
+      "opening_phrase": "A bedroom feels more restful when its lights serve different moments.",
+      "caption": "A bedroom feels more restful when its lights serve different moments. Keep the bedside reading lamp separate from the softer ambient layer, then test the wind-down setting from bed to make sure the light is comfortable without losing a clear path through the room.\n\nExplore the Luxury Lighting Formula for practical scene-planning ideas: https://velucedesign.com/luxury-lighting-formula/",
+      "image_filename": "exec-c9496ab3-4876-4e5e-817d-5b41b27db0cc.png",
+      "image_repository_path": null,
+      "image_blob_sha": null,
+      "image_asset_id": "122127280701497940",
+      "image_hash": "443178ef34d948aa1eb8a4319c88df55d5227ed8aae9b68470c45547372e5467",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/921923887_122127280707497940_7215076859163357998_n.jpg",
+      "image_source": "native_image_generation",
+      "image_newly_generated": true,
+      "facebook_post_id": "1380934031768194_122127280731497940",
+      "facebook_url": "https://www.facebook.com/122113949439497940/posts/122127280731497940",
+      "author_identity": "Veluce Studio",
+      "page_id": "1380934031768194",
+      "image_attached": true,
+      "image_visible": true,
+      "link_verified": true,
+      "publication_status": "published_and_verified",
+      "published_at": "2026-12-05T19:47:29+02:00",
+      "verification_note": "Before publication, the Page API confirmed no post existed for 2026-12-05 (Africa/Johannesburg). FACEBOOK_CREATE_PHOTO_POST returned photo ID 122127280701497940 and post ID 1380934031768194_122127280731497940. FACEBOOK_GET_POST confirmed Page author Veluce Studio (ID 1380934031768194), the caption, native photo attachment, and live permalink. The authenticated browser permalink showed Veluce Studio, the attached image and the Luxury Lighting Formula link."
     }
   ],
   "conversion_followup_20261015": {

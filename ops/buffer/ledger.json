@@ -5277,6 +5277,32 @@
       "submitted_at": "2026-12-05T20:06:23.004Z",
       "sent_at": "2026-12-05T20:06:22.577Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716671139"
+    },
+    {
+      "creative_id": "veluce-auto-20261206-8934c088f43f",
+      "workflow": "veluce_editorial",
+      "title": "How to Uplight Planter Trees Without Flattening the Whole Garden",
+      "description": "Are planter uplights revealing foliage or washing out your whole garden? See Veluce's mature-tree uplighting guide. Mature trees in oversized planters with warm concealed uplighting and a modern house beyond. Look at which trees deserve emphasis and how surrounding darkness preserves depth.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/garden-planters-17.jpg",
+      "destination_url": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "board_service_id": "296815500381474397",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-06",
+      "topic": "tree-uplighting",
+      "board_name": "Attainable Luxury Outdoor Lighting",
+      "suggested_section": {
+        "id": "3556835137344193344",
+        "name": "Pure Inspiration"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "8934c088f43f3c0e32817f7e32fab6fe67d56491",
+      "source_path": "assets/pinterest/garden-planters-17.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-05T23:55:00.134Z",
+      "github_run_id": "47584914644"
     }
   ]
 }

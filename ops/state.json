@@ -3611,6 +3611,21 @@
       "board_id": "296815500381470761",
       "buffer_post_id": "6b137171553e4aa09cdc4bb4",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716668804",
+      "pin_id": "296815431716668804",
+      "published_at": "2026-12-05T12:51:46.311Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/luxury-interior-design-principles/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-16.jpg",
+      "title": "How to Choose a Dining Table That Anchors a Neutral Room",
+      "description": "Can a dining table anchor the room without overwhelming the chairs? See Veluce's luxury interior-design guide. Large oval stone-look dining table with cream upholstered chairs beneath a layered ring pendant near tall tree-facing glazing. Explore how focal points, furniture scale and material.",
+      "board": "Modern Home Decor Ideas & Finds 🔥",
+      "board_id": "296815500381467884",
+      "buffer_post_id": "6b1408e04720f928013e3e58",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

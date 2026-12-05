@@ -5230,6 +5230,27 @@
       "submitted_at": "2026-12-05T12:51:47.372Z",
       "sent_at": "2026-12-05T12:51:46.311Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716668804"
+    },
+    {
+      "creative_id": "veluce-auto-20261205-03f384f45857",
+      "workflow": "veluce_editorial",
+      "title": "Smart Nursery Comfort: Keep Manual Controls and Safety First: Plan the Room Before the App",
+      "description": "Could a simple dim night light be more reliable than a complex nursery scene? See Veluce's room-by-room smart-home planning guide. Softly lit neutral nursery with cot, upholstered chair, blind and illustrative climate-light control on a side table. Compare the room's real needs, compatibility and.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-07-nursery-comfort.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "board_service_id": "296815500381472108",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-05",
+      "topic": "smart-home-planning",
+      "board_name": "Smart Home Ideas & Gadgets 🔥",
+      "source_blob_sha": "03f384f458570a70a74a97911b025df81a5ba3e8",
+      "source_path": "assets/pinterest/smart-home-07-nursery-comfort.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-05T16:52:45.220Z",
+      "github_run_id": "47544527579"
     }
   ]
 }

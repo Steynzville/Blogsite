@@ -5145,6 +5145,32 @@
       "submitted_at": "2026-12-04T21:55:23.804Z",
       "sent_at": "2026-12-04T21:55:22.583Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716665176"
+    },
+    {
+      "creative_id": "veluce-auto-20261205-6add2d019834",
+      "workflow": "veluce_editorial",
+      "title": "Kitchen Cutting Board Setup: Keep the Prep Zone Clear: Organize What You Use",
+      "description": "Does your chopping board have a stable place to sit and dry between meals? See Veluce's kitchen-essentials and prep-zone guide. Thick end-grain timber cutting board and kitchen knife beside olive oil, citrus and herbs on marble-look counter. See the practical storage and task-zone decisions behind.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-04-cutting-board.jpg",
+      "destination_url": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "board_service_id": "296815500381470714",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-05",
+      "topic": "kitchen-essentials",
+      "board_name": "Kitchen Essentials & Must-Haves 🔥",
+      "suggested_section": {
+        "id": "3422804306357552576",
+        "name": "Everyday Kitchen Essentials"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "6add2d019834bfa7655ffc1a8ab1ff2cd201f814",
+      "source_path": "assets/pinterest/kitchen-essentials-04-cutting-board.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-05T00:45:35.044Z",
+      "github_run_id": "47456655425"
     }
   ]
 }

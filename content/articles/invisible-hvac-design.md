@@ -1,225 +1,134 @@
 ---
-title: "Invisible HVAC: Underfloor and Ducted Mini-Split Design"
+title: "Invisible HVAC Design: Plan Comfort Before Concealment"
 slug: "invisible-hvac-design"
 category: "Smart Home"
-excerpt: "The best climate control is the one you never see. Discover underfloor heating and ducted mini-split systems that maintain architectural integrity while delivering superior comfort."
+excerpt: "Concealed heating and cooling still depend on careful engineering. Compare radiant floors and ducted heat pumps, then plan loads, airflow, ventilation, service access and controls before the architecture is fixed."
 heroImage: "/images/hvac-design.jpg"
+heroImageAlt: "Minimal modern living room with a concealed ceiling air outlet and a clear view through full-height windows"
 featured: false
-seoTitle: "Invisible HVAC Design for Luxury Homes | Underfloor Heating & Mini-Splits | VELUCE"
-metaDescription: "Discover invisible HVAC systems for luxury homes. Learn underfloor heating and ducted mini-splits that maintain architectural integrity and disappear into design."
-wordCount: 2650
+seoTitle: "Invisible HVAC Design: Radiant Floors and Concealed Cooling | VELUCE"
+metaDescription: "Plan discreet HVAC around room-by-room loads, airflow, ventilation and service access. Compare radiant floors with concealed ducted heat pumps without relying on cost or efficiency shortcuts."
+wordCount: 1764
 publishedAt: "2026-05-13T00:00:00.000000"
-updatedAt: "2026-05-13T00:00:00.000000"
-faq: [{"question": "Is underfloor heating energy efficient?", "answer": "Yes. Radiant heating is more efficient than forced-air systems because it heats objects and people directly rather than heating air. Lower operating temperatures and reduced heat loss make it particularly efficient in well-insulated homes."}, {"question": "Can mini-split systems cool an entire home?", "answer": "Yes, though multiple indoor units may be needed for larger homes. Modern systems are highly efficient and can serve as primary cooling systems. Ducted mini-splits with concealed ceiling cassettes are the most architecturally discreet option."}, {"question": "What's the cost difference between traditional and invisible HVAC?", "answer": "Invisible systems typically cost 15-30% more upfront but offer superior efficiency and aesthetic benefits that justify the premium for luxury homes. Energy savings and increased home value help offset the initial investment."}, {"question": "Can underfloor heating be installed in existing homes?", "answer": "Yes, though it requires significant renovation. Electric systems are easier to retrofit than hydronic (water-based) systems. For existing homes, ducted mini-splits are often the more practical invisible solution."}, {"question": "Do invisible HVAC systems require special maintenance?", "answer": "Underfloor systems require minimal maintenance. Mini-splits need periodic filter cleaning and professional service every 2-3 years — comparable to traditional systems."}]
+updatedAt: "2026-12-06T00:00:00.000+02:00"
+faq: [{"question":"Is underfloor heating always more efficient than forced-air heating?","answer":"No. Efficiency depends on the heat source, building envelope, controls, floor assembly, design and installation. Compare complete systems for the same home and comfort requirements."},{"question":"Can a concealed ducted mini-split cool every room?","answer":"It can serve one or more rooms when the selected equipment, duct layout, airflow, return path and loads are designed for those spaces. Concealment alone does not guarantee balanced temperatures."},{"question":"Can radiant floors also cool a home?","answer":"Some hydronic radiant systems are designed for cooling, but condensation and comfort risks must be assessed for the climate and assembly. Cooling and humidity control need a coordinated design."},{"question":"What should an HVAC design include?","answer":"Ask for documented heating and cooling loads, equipment selection, ventilation design, room airflows where applicable, duct or hydronic layouts, controls, commissioning and service access."},{"question":"How much does invisible HVAC cost?","answer":"There is no dependable universal premium. Scope, climate, building structure, floor finish, equipment, ductwork, controls and local labor all affect the quote. Compare itemised proposals for the same requirements."}]
 relatedArticles: ["smart-home-lighting-control", "smart-blinds-follow-sun", "luxury-interior-design-principles"]
-internalLinks: [{"text": "Lighting Control", "slug": "smart-home-lighting-control"}, {"text": "Smart Blinds", "slug": "smart-blinds-follow-sun"}, {"text": "Interior Design Principles", "slug": "luxury-interior-design-principles"}]
+internalLinks: [{"text":"Lighting Control","slug":"smart-home-lighting-control"},{"text":"Smart Blinds","slug":"smart-blinds-follow-sun"},{"text":"Interior Design Principles","slug":"luxury-interior-design-principles"}]
 ---
 
 ## Quick Takeaways
 
-- The best climate control is the one you never see — it delivers comfort without announcing itself
-- Comfort should be felt, not displayed
-- Underfloor heating eliminates visible radiators, vents, and ductwork
-- Ducted mini-splits conceal cooling in ceiling or wall cavities
-- Combined systems (underfloor heat + mini-split cooling) provide year-round invisible comfort
-- Smart controls and zone management maximize efficiency and personalization
+- A quiet grille or warm floor is the visible finish of a mechanical system that still needs sound engineering.
+- Start with the home’s room-by-room heating and cooling loads, envelope, ventilation and climate; do not size from floor area alone.
+- Radiant floors can provide comfortable heat, but their response, floor build-up and heat source matter.
+- Concealed ducted heat pumps need planned supply and return paths, airflow, condensate drainage and maintenance access.
+- Compare complete, commissioned systems rather than assuming one delivery method is automatically more efficient.
 
-## Climate Control That Disappears
+## Make the system disappear from view, not from the design brief
 
-The best climate control is the one you never see.
+A flush grille, a warm stone floor and a clear wall can make climate equipment recede into the architecture. That visual restraint is valuable only when the rooms remain comfortable and the system can be maintained. A hidden fan coil with no filter access or a beautiful floor that cannot meet the room’s heat loss is a costly compromise.
 
-Comfort should be felt, not displayed.
+Treat concealment as one design constraint alongside comfort, indoor air, noise, energy use, construction depth and service access. The HVAC designer and architect should coordinate while ceilings, floors, windows and insulation are still being planned.
 
-A wall vent announces its presence. A baseboard radiator demands attention. A window air conditioner ruins the view.
+## Start with the rooms and the building
 
-Traditional HVAC systems are infrastructure that refuses to be ignored. They intrude on architecture, interrupt sightlines, and collect dust in visible corners. In a luxury home, climate control should enhance comfort without compromising design.
+Ask the designer to document the assumptions used for the heating and cooling loads: local design weather, orientation, glazing and shading, insulation, air leakage, occupants, equipment, ventilation and intended room use. A single rule based on square metres can miss a sun-exposed room, a shaded bedroom or a space with a different ceiling height.
 
-The best climate control is the one you never see. It delivers the right temperature in every room without announcing itself. No vents. No radiators. No visible evidence that the home is being heated or cooled at all.
+ASHRAE describes residential load calculations as dependent on climate, construction, glazing, orientation, ventilation and other home-specific factors. The US Department of Energy likewise warns that rule-of-thumb sizing can produce oversized equipment that cycles too often. Those sources use US methods; your local designer should use the adopted standards and climate data for the project. [ASHRAE residential load calculation guidance](https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch17/F25_Ch17_si.aspx) · [DOE: Proper Sizing of HVAC Systems](https://bsesc.energy.gov/energy-basics/hvac-proper-sizing-hvac-systems)
 
-This is not convenience. It is technology disappearing into architecture.
+For a design review, request a short package with:
 
-## The Problem with Traditional HVAC
+1. Room-by-room heating and cooling loads, plus the assumptions behind them.
+2. Equipment selected against those loads and its operating range in the project climate.
+3. Ventilation strategy and how outdoor air, exhaust and humidity are handled.
+4. Supply and return paths, duct or pipe routes, controls and service clearances.
+5. Commissioning checks and the measured values the installer will provide at handover.
 
-| Issue | Why it matters |
-|-------|----------------|
-| **Visible vents and grilles** | Disrupt clean walls, ceilings, and floors |
-| **Bulky indoor units** | Dominate rooms, impossible to ignore |
-| **Ductwork** | Requires bulkheads, dropped ceilings, or furring |
-| **Noise** | Forced-air systems audibly cycle on and off |
-| **Dust and allergens** | Ducts accumulate debris that recirculates |
-| **Inconsistent temperatures** | Hot and cold spots common in forced-air systems |
+ENERGY STAR’s new-home design process separates ventilation, load calculations, equipment selection and duct design into documented tasks. Its quality-installation guidance also calls out airflow, refrigerant charge and duct evaluation. Use the checklist as a useful discussion prompt, not as a substitute for local rules or a project-specific design. [ENERGY STAR HVAC designer requirements](https://www.energystar.gov/partner-resources/residential_new/working/hvac/hvac_designers) · [ENERGY STAR HVAC quality installation](https://www.energystar.gov/saveathome/heating-cooling/hvac-quality-installation)
 
-Traditional HVAC solved the problems of its era: reliable heating and cooling at scale.
+## Radiant floors: comfort with a slower response
 
-Luxury homes ask a different question: Can comfort exist without visual compromise?
+Hydronic radiant floors circulate heated water through tubing below the finish floor. Electric systems use resistance cables or mats. Both can reduce the need for visible emitters, but the floor assembly, insulation below it, heat source, controls and room heat loss determine whether the system can meet the brief.
 
-## Invisible Heating: Underfloor Radiant Systems
+A tile or stone finish may transfer heat differently from thick carpet or timber. Ask the designer to check the proposed finish, underlay and floor covering against the system’s output and manufacturer limits. A high-mass slab can take longer to respond than a low-mass overlay, so control schedules should reflect how the home is occupied rather than assume quick temperature changes.
 
-Underfloor heating is the most elegant solution for warmth. No visible equipment. No noise. No air movement. Just even, radiant heat that rises from the floor — the way heat naturally travels.
+Radiant heating is a heat-delivery method, not a guarantee of lower bills. Compare the complete heat source and distribution system: electricity or fuel input, plant efficiency, pumps, controls, envelope, maintenance and the weather in which it operates. Hydronic floors may pair with different heat sources, but the required water temperature and system design need to suit the selected equipment.
 
-**How it works:**
-- **Hydronic (water-based):** Warm water circulates through tubing embedded in the floor. Most efficient for whole-home systems.
-- **Electric:** Heating cables provide warmth. Better for smaller spaces or retrofits.
+**Before closing the floor**, agree on a dimensioned loop or cable plan, manifold or junction access, floor build-up, insulation, expansion joints, sensor locations, compatible coverings and a pressure or electrical test record. Photograph the installed routes and retain the as-built plan before the finish goes down.
 
-**Why it's superior:**
-- No visible radiators, vents, or baseboard heaters
-- Even heat distribution (no cold spots near windows)
-- Silent operation (no fan noise, no duct rumble)
-- No dust circulation (ideal for allergy sensitivity)
-- Warm floors underfoot (luxury in bathrooms and kitchens)
+## Concealed ducted heat pumps: quiet only when airflow works
 
-**Best applications:**
-- Bathrooms (warmed tile floors)
-- Kitchens (barefoot comfort)
-- Open-concept living areas (no wall obstructions)
-- Whole-home heating (hydronic systems)
+A concealed indoor unit can sit above a corridor ceiling, in a cupboard or in another service zone, then serve rooms through ducts and discreet grilles. This is not the same as a ductless wall-mounted mini-split. The concealed option still needs enough space for the equipment, supply ducts, a return-air route, insulation, condensate drainage, filter changes and future repairs.
 
-**Flooring compatibility:** Stone, porcelain tile, and engineered wood transfer radiant heat exceptionally well. Thick carpeting reduces efficiency and should be used selectively.
+Ask for room airflows and the selected unit’s available external static pressure. The designer should show where air leaves and returns, how doors and transfer paths affect circulation, and how the ducts are sealed and insulated. Grille size and placement influence noise and drafts; a small slot is not automatically comfortable. Commissioning should confirm airflow against the design and the manufacturer’s limits.
 
-**Considerations:**
-- Best installed during new construction or major renovation
-- Slower to respond than forced air (set-and-forget mentality required)
-- Higher upfront cost than traditional systems
+If equipment serves several rooms, ask how it will cope when doors are closed and zones have different loads. A control sensor in a hallway may not represent a sunny bedroom. Do not assume that adding more zones or sensors will solve an undersized return path or an unbalanced duct system.
 
-## Invisible Cooling: Ducted Mini-Splits
+## Ventilation and humidity are part of comfort
 
-Cooling presents a different challenge. Traditional air conditioners require visible indoor units or bulky ductwork. Ducted mini-splits solve both problems.
+Heating and cooling equipment does not automatically provide the home’s required fresh-air ventilation. The ventilation design should account for the building, local standards, exhaust fans and any heat- or energy-recovery equipment. In humid climates, ask how latent moisture is removed and monitored. In dry climates, consider whether the system’s airflow and controls still suit the occupants and materials.
 
-**How it works:**
-- A small outdoor compressor connects to slim, concealed indoor units
-- Indoor units hide in ceiling cavities, wall cavities, or above cabinets
-- Thin refrigerant lines (not bulky ducts) run through walls
-- Only a discreet grille (sometimes invisible) appears in the room
+Radiant floors primarily heat or cool surfaces; they do not replace ventilation or dehumidification. Some radiant cooling designs can create condensation if the surface temperature and room dew point are not managed. Treat radiant cooling as a specialist system with explicit humidity and condensate safeguards, rather than assuming a heating floor can simply run in reverse.
 
-**Why it's superior:**
-- No wall-mounted units dominating the room
-- No bulky ductwork requiring dropped ceilings
-- Individual room control (zone management)
-- Whisper-quiet operation (18-25 dB — library levels)
-- Energy efficient (inverter technology)
+## Compare the options against the same brief
 
-**Best applications:**
-- Bedrooms (silent cooling for sleep)
-- Home offices (no distracting noise)
-- Open-plan areas (concealed ceiling cassettes)
-- Historic homes (cannot accommodate ductwork)
+| Design question | Radiant floor | Concealed ducted heat pump |
+|---|---|---|
+| Main role | Surface-based heating; some systems are designed for cooling | Heating and/or cooling through conditioned air |
+| Space needed | Floor build-up, tubing or cable, manifolds and sensors | Equipment zone, ducts, grilles, return path and drain |
+| Response | Depends on floor mass and controls; can be gradual | Depends on equipment, airflow, controls and room load |
+| Best early coordination | Floor structure, insulation, finish and heat source | Ceiling/service zones, duct routes, acoustics and access |
+| Handover evidence | Loop or cable map, pressure/electrical test, control settings | Airflow readings, refrigerant commissioning where relevant, filter/drain access |
 
-**Concealment options:**
-- Ceiling cassette (flush with ceiling, visible only as a grille)
-- Concealed ducted unit (completely hidden, serves multiple rooms)
-- Wall-mounted (smallest — still visible but minimal)
-- Floor-mounted (tucked under windows or cabinetry)
+A project may use more than one system, but combining technologies adds controls, maintenance and coordination decisions. Ask the designer to explain what each system does, which one handles peak conditions, how the controls avoid fighting each other and what happens during equipment failure.
 
-*For a complete guide to technology that disappears into architecture, see our article on [Luxury Interior Design Principles](/article/luxury-interior-design-principles).*
+## A room-by-room design review
 
-## The Ideal Combination: Underfloor Heat + Mini-Split Cooling
+Walk through the plans with the designer and mark the intended activity, likely occupants, sun exposure, glazing, door positions and furniture. Then check the visible details against the service design:
 
-| Season | Heating | Cooling |
-|--------|---------|---------|
-| **Winter** | Underfloor (silent, even, invisible) | Not needed |
-| **Summer** | Not needed | Ducted mini-split (discreet, quiet, zoned) |
-| **Shoulder seasons** | Underfloor for chill | Mini-split for warmth |
+- Can curtains, joinery or tall furniture block a supply grille or thermostat?
+- Can the filter, manifold, valve, pump, drain and electrical disconnect be reached without damaging finished work?
+- Will a floor sensor sit in a representative area rather than near a window, rug or direct sun?
+- Can bedrooms maintain comfort with doors closed, and where does return air travel?
+- Where will condensate go, and how will a blocked drain be noticed?
+- What measurements will the installer record before sign-off?
 
-One system delivers warmth exactly where it is felt. The other delivers cool air exactly where it is needed. Together, they create comfort that is present everywhere and visible nowhere.
+For existing homes, first establish the current system’s condition and the building’s loads. An infrared controller or room sensor may add a control or feedback layer to a compatible unit, but it cannot correct poor airflow, an unsuitable refrigerant system or a badly sized appliance. The existing [temperature and humidity sensor listing](https://steynenslin.s.gy/temp-humidity-sensor) is a separate monitoring accessory; verify the exact listing and compatibility before purchase. Do not treat its readings as a substitute for calibrated HVAC commissioning.
 
-## Smart Control: The Brain Behind Invisible Comfort
+## Cost and operating comparisons without made-up ranges
 
-Invisible HVAC reaches its full potential with intelligent controls.
+A valid comparison needs the same scope. Ask each bidder to separate equipment, duct or floor works, electrical supply, controls, ventilation, structural changes, commissioning, maintenance access and exclusions. Record the proposed equipment models and warranties, but verify current specifications directly with the manufacturer. For operating cost, request the assumptions for climate, occupancy, energy tariff and seasonal performance; do not treat a generic payback period as a promise for your home.
 
-**Zone management:** Each room or zone has its own thermostat. Unoccupied rooms don't waste energy. Bedrooms can be cooler at night. Home offices warmer during the day.
+The lowest visible profile may need more ceiling work, while a radiant floor can be easier to coordinate during a major renovation than after the finished floor is installed. The right answer depends on the existing structure, local installer capability and the design loads—not a universal “luxury premium.”
 
-**Scheduling:** Setbacks during sleeping hours. Warm-up before waking. Cool-down before returning home. The system anticipates needs.
+## Frequently asked questions
 
-**Geofencing:** Location-based triggers. Heat activates when you're 15 minutes away. Cooling turns off when everyone leaves.
+**Is underfloor heating always more efficient than forced-air heating?**
+No. Efficiency depends on the heat source, building envelope, controls, floor assembly, design and installation. Compare complete systems for the same home and comfort requirements.
 
-**Integration:** Underfloor heating and mini-split cooling communicate with the same control system. One interface manages both.
+**Can a concealed ducted mini-split cool every room?**
+It can serve one or more rooms when the selected equipment, duct layout, airflow, return path and loads are designed for those spaces. Concealment alone does not guarantee balanced temperatures.
 
-*For a complete guide to smart home integration, see our article on [Smart Home Lighting Control](/article/smart-home-lighting-control).*
+**Can radiant floors also cool a home?**
+Some hydronic radiant systems are designed for cooling, but condensation and comfort risks must be assessed for the climate and assembly. Cooling and humidity control need a coordinated design.
 
-### Retrofit controls that can make existing HVAC feel smarter
+**What should an HVAC design include?**
+Ask for documented heating and cooling loads, equipment selection, ventilation design, room airflows where applicable, duct or hydronic layouts, controls, commissioning and service access.
 
-You do not always need to replace the mechanical system to improve the control layer. Infrared control can add app-based scheduling to many existing split air conditioners, while independent room sensors help you understand whether the space is actually reaching the temperature and humidity you intended.
+**How much does invisible HVAC cost?**
+There is no dependable universal premium. Scope, climate, building structure, floor finish, equipment, ductwork, controls and local labor all affect the quote. Compare itemised proposals for the same requirements.
 
-- A compatible smart IR air-conditioner controller can add app or scene control, but check that your specific AC remote protocol is supported before selecting one.
-- <a href="https://steynenslin.s.gy/temp-humidity-sensor" target="_blank">→ Browse the Zigbee temperature and humidity sensor</a> — useful as a separate room-level feedback point for automations and comfort monitoring.
+## Turn a comfort brief into a coordinated room plan
 
-## Underfloor vs. Mini-Split: Which First?
+The [Veluce Room Procurement System](/room-procurement-system) can help organise room requirements, constraints, product comparisons and decisions before you commit to a renovation. Keep the design and installation review with appropriately qualified local professionals.
 
-| Priority | Start with |
-|----------|------------|
-| **New construction** | Underfloor heating (must be installed before flooring) |
-| **Cooling is primary concern** | Mini-split cooling (can be added anytime) |
-| **Heating is primary concern** | Underfloor heating |
-| **Retrofit / existing home** | Mini-split cooling (easier installation) |
-| **Luxury bathroom** | Underfloor heating (warm floors are transformative) |
-| **Silence is critical** | Both — neither makes noise |
+## Sources and further reading
 
-## Cost Reality
-
-| System | Typical cost (installed) | ROI considerations |
-|--------|--------------------------|---------------------|
-| **Hydronic underfloor** | $15,000-$30,000 (whole-home) | 15-30% premium over forced air |
-| **Electric underfloor** | $8,000-$15,000 (whole-home) | Higher operating cost, lower installation |
-| **Ducted mini-split** | $5,000-$15,000 | 10-20% premium over traditional AC |
-| **Combined system** | $20,000-$45,000 | Premium justified by aesthetics + efficiency |
-
-Costs vary significantly by home size, number of zones, and installation complexity. A single-room underfloor system can be under $2,000. A whole-home hydronic system with mini-split cooling can exceed $50,000.
-
-The premium for invisible HVAC is real. For homeowners who value architectural clarity and enduring comfort, many find it difficult to return to visibly intrusive alternatives.
-
-## Installation Considerations
-
-**New construction (ideal):**
-- Underfloor tubing installed before pouring slab or screed
-- Ducted mini-split rough-in during framing
-- Control wiring runs concealed in walls
-- Lowest cost, best integration
-
-**Major renovation (still excellent):**
-- Electric underfloor can be installed over existing subfloors
-- Ducted mini-splits can be added with some ceiling work
-- Higher cost than new construction, but still practical
-
-**Retrofit (challenging):**
-- Electric underfloor possible in some rooms
-- Mini-splits are the most practical invisible option
-- Hydronic underfloor usually requires too much demolition
-
-## Common Mistakes to Avoid
-
-- **Underfloor only, no cooling** — works for heating-dominated climates, but cooling is increasingly essential
-- **Mini-split only, no heat** — heat pumps are efficient, but underfloor provides superior comfort in cold climates
-- **Inadequate zone planning** — too few zones means wasted energy and uneven comfort
-- **Poor thermostat placement** — near windows, exterior walls, or heat sources causes inaccurate readings
-- **Skipping professional design** — HVAC layout requires expertise; DIY mistakes are expensive
-- **Ignoring insulation** — invisible HVAC is less effective in poorly insulated homes
-
-## Frequently Asked Questions
-
-**Is underfloor heating energy efficient?**  
-Yes. Radiant heating is more efficient than forced-air systems because it heats objects and people directly rather than heating air. Lower operating temperatures and reduced heat loss make it particularly efficient in well-insulated homes.
-
-**Can mini-split systems cool an entire home?**  
-Yes, though multiple indoor units may be needed for larger homes. Modern systems are highly efficient and can serve as primary cooling systems. Ducted mini-splits with concealed ceiling cassettes are the most architecturally discreet option.
-
-**What's the cost difference between traditional and invisible HVAC?**  
-Invisible systems typically cost 15-30% more upfront but offer superior efficiency and aesthetic benefits that justify the premium for luxury homes. Energy savings and increased home value help offset the initial investment.
-
-**Can underfloor heating be installed in existing homes?**  
-Yes, though it requires significant renovation. Electric systems are easier to retrofit than hydronic (water-based) systems. For existing homes, ducted mini-splits are often the more practical invisible solution.
-
-**Do invisible HVAC systems require special maintenance?**  
-Underfloor systems require minimal maintenance. Mini-splits need periodic filter cleaning and professional service every 2-3 years — comparable to traditional systems.
-
-*For homeowners building complete responsive home systems, our articles on [Lighting Control](/article/smart-home-lighting-control) and [Smart Blinds](/article/smart-blinds-follow-sun) explore other technologies that disappear into architecture.*
-
-> The finest homes do not demand constant attention. They quietly adapt to the rhythms of the people who live within them — maintaining perfect comfort without visible equipment or audible effort.
-
-## The Bottom Line
-
-As homes become smarter, the highest achievement of technology may be its disappearance.
-
-The best climate control is the one you never see — delivering perfect temperature without announcing itself.
+- [ASHRAE Handbook: Residential Cooling and Heating Load Calculations](https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch17/F25_Ch17_si.aspx)
+- [US Department of Energy: Proper Sizing of HVAC Systems](https://bsesc.energy.gov/energy-basics/hvac-proper-sizing-hvac-systems)
+- [ENERGY STAR: Requirements and Resources for HVAC Designers](https://www.energystar.gov/partner-resources/residential_new/working/hvac/hvac_designers)
+- [ENERGY STAR: HVAC Quality Installation](https://www.energystar.gov/saveathome/heating-cooling/hvac-quality-installation)
+- [US Department of Energy: Building America HVAC Guide](https://www.energy.gov/sites/default/files/2013/11/f5/hvac_guide.pdf)
 
 ## Explore More
 

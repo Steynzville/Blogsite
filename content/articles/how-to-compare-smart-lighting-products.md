@@ -3,7 +3,7 @@ title: "How to Compare Smart Lighting Products Before You Buy"
 slug: "how-to-compare-smart-lighting-products"
 category: "Smart Home"
 excerpt: "Compare smart dimmers, lamp controls and scene switches by electrical fit, ecosystem, physical control, landed cost, returns and evidence before you commit."
-heroImage: "/images/smart-lighting-buying-guide.webp"
+heroImage: "/images/smart-lighting-buying-guide.jpg"
 heroImageAlt: "Warm layered living room at dusk with an unbranded dimmer, E27 socket adapter, scene switch and specification sheets arranged for comparison."
 featured: false
 seoTitle: "How to Compare Smart Lighting Products | VELUCE"

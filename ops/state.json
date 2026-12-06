@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "model": "affiliate_now_local_hybrid_gated",
   "spend_authorized": false,
   "baseline_sha": "34e3ac2d70dea3a36575404502ab1f6c637cb890",
@@ -6538,6 +6538,23 @@
       "publication_status": "published_and_verified",
       "published_at": "2026-12-05T19:47:29+02:00",
       "verification_note": "Before publication, the Page API confirmed no post existed for 2026-12-05 (Africa/Johannesburg). FACEBOOK_CREATE_PHOTO_POST returned photo ID 122127280701497940 and post ID 1380934031768194_122127280731497940. FACEBOOK_GET_POST confirmed Page author Veluce Studio (ID 1380934031768194), the caption, native photo attachment, and live permalink. The authenticated browser permalink showed Veluce Studio, the attached image and the Luxury Lighting Formula link."
+    },
+    {
+      "date": "2026-12-06",
+      "published_at_local": "2026-12-06T17:29:00+02:00",
+      "page_name": "Veluce Studio",
+      "page_asset_id": "1380934031768194",
+      "topic_category": "Smart home / smart lighting",
+      "angle_opening": "Before choosing a smart dimmer, check the exact model against your wiring, LED driver and wall-box depth.",
+      "link": "https://velucedesign.com/article/how-to-compare-smart-lighting-products/",
+      "image_filename": "exec-a23e0491-a388-41e7-a4b5-8cf3f5784815.png",
+      "image_sha256": "9012d807b8b8cf7cd3da34108a23c327fd71308ada46bceb6bddb31ef5c5e3fe",
+      "image_generated": true,
+      "image_attachment_status": "Attached and visible in the public post",
+      "link_status": "Live article verified and visible in the public post",
+      "permalink": "https://www.facebook.com/permalink.php?story_fbid=pfbid0322rX97U2JZoGaHqemNrcWvmggPQ8vWAg4KNqLaqeH5FRnKF1aa9SYETaSWTzTYk8l&id=61594938216575",
+      "author_verified": "Veluce Studio",
+      "publication_status": "Published and verified in Meta Business Suite under Page asset 1380934031768194"
     }
   ],
   "conversion_followup_20261015": {

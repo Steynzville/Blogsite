@@ -132,6 +132,8 @@ Some modest equipment may be worth evaluating if it solves a clearly established
 
 Write one page with the room, daily moment, intended action, expected benefit, installation constraint, manual fallback and the device or system options you are considering. Prioritise the few changes that improve daily life most. Test one room properly before replicating the setup throughout the house.
 
+When the room brief is ready, the [smart-lighting product comparison guide](/article/how-to-compare-smart-lighting-products/) shows how to compare exact controls by wiring, ecosystem, physical fit, real cost, evidence and returns before ordering.
+
 If you want to coordinate lighting, window treatments, entry, climate and security as part of a wider design rather than unrelated gadgets, the [Complete Home Design System](/complete-home-design-system/) can help you connect those decisions with the whole-home brief, layout and product sourcing process.
 
 ## Explore More

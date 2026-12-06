@@ -114,6 +114,8 @@ For a practical room-level example before choosing hardware, the [living-room li
 
 Ask each bidder to price the same brief and identify exclusions. Require a keypad schedule, panel and network requirements, ownership of programming files where applicable, backup and recovery procedure, warranty responsibilities, change rates and a labelled handover pack. A cheaper quote that omits programming, compatible dimmers or post-handover support is not a like-for-like comparison.
 
+For a product-level procurement check, use the [smart-lighting comparison guide](/article/how-to-compare-smart-lighting-products/) to record exact variants, electrical fit, platform support, manual fallback, landed cost and returns on one evidence sheet.
+
 ## How They Compare
 
 | Feature | Lutron | Control4 | Savant |

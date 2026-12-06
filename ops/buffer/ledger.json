@@ -5317,7 +5317,7 @@
       "destination_url": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
       "board_service_id": "296815500381477417",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-12-06",
       "topic": "pergola",
       "board_name": "Outdoor Lighting Ideas",
@@ -5327,7 +5327,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-06T01:16:23.112Z",
-      "github_run_id": "47592190844"
+      "github_run_id": "47592190844",
+      "buffer_post_id": "6b14b7691c202fc1dc3f6177",
+      "submitted_at": "2026-12-06T01:16:27.084Z"
     }
   ]
 }

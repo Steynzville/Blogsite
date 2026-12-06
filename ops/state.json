@@ -3686,6 +3686,21 @@
       "board_id": "296815500381472050",
       "buffer_post_id": "6b1559ed6f7991d6c547d3b0",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716676435",
+      "pin_id": "296815431716676435",
+      "published_at": "2026-12-06T16:53:14.063Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/luxury-interior-design-principles/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-17.jpg",
+      "title": "How to Build a Cohesive Dining Room Around a Statement Light",
+      "description": "Is your statement chandelier shaping the dining area or stealing focus? See Veluce's luxury interior-design guide. Round pale-stone dining table with upholstered seats under concentric ring chandeliers, framed by timber columns and shelves. Explore how focal points, furniture scale and material.",
+      "board": "Modern Home Decor Ideas & Finds 🔥",
+      "board_id": "296815500381467884",
+      "buffer_post_id": "6b1592f80b3f568c37bdfbaf",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

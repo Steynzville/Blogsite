@@ -3740,11 +3740,12 @@
   },
   "veluce_six_product_cover_rotation_v1": {
     "cycle": 10,
-    "last_product": "Outdoor Lighting Blueprint",
+    "last_product": "Luxury Outdoor Room Planner",
     "completed_products": [
-      "Outdoor Lighting Blueprint"
+      "Outdoor Lighting Blueprint",
+      "Luxury Outdoor Room Planner"
     ],
-    "next_product": "Luxury Outdoor Room Planner",
+    "next_product": "Designer Brief Builder",
     "history": [
       {
         "product": "Outdoor Lighting Blueprint",
@@ -5520,6 +5521,37 @@
           "Outdoor Lighting Blueprint"
         ],
         "next_product": "Luxury Outdoor Room Planner"
+      },
+      {
+        "creative_id": "veluce-product-luxury-outdoor-room-planner-05-garden-pavilion",
+        "workflow": "veluce_six_product_cover_rotation_v1",
+        "product": "Luxury Outdoor Room Planner",
+        "cycle": 10,
+        "submission_date": "2026-12-06",
+        "status": "sent_buffer_confirmed",
+        "image_type": "owner-upload",
+        "image_dimensions": "1000x1500",
+        "image_filename": "luxury-outdoor-room-planner-05-garden-pavilion.jpg",
+        "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/luxury-outdoor-room-planner-05-garden-pavilion.jpg",
+        "hook": "Can your garden pavilion handle dining and lounging without feeling cramped?",
+        "title": "Covered Outdoor Room: Plan a Flexible Lounge That Fits",
+        "description": "Can your garden pavilion handle dining and lounging without feeling cramped? Prioritise the primary activity and measure the furniture's actual footprint. Explore Veluce Studio's Luxury Outdoor Room Planner to measure furniture zones, circulation and outdoor-room flow.",
+        "destination_url": "https://velucedesign.com/luxury-outdoor-room-planner/",
+        "board": "Garden & Patio Ideas & Finds 🔥",
+        "board_service_id": "296815500381471065",
+        "buffer_post_id": "6b15bfe053f3e69d92e94d9a",
+        "published_at": "2026-12-06",
+        "published_at_timestamp": "2026-12-06T20:04:49.866Z",
+        "pin_id": "296815431716677660",
+        "pin_url": "https://www.pinterest.com/pin/296815431716677660",
+        "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
+        "product_page_verified": true,
+        "independent_clickthrough_verified": false,
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint",
+          "Luxury Outdoor Room Planner"
+        ],
+        "next_product": "Designer Brief Builder"
       }
     ],
     "archived_history": [

@@ -5357,6 +5357,32 @@
       "submitted_at": "2026-12-06T12:49:51.583Z",
       "sent_at": "2026-12-06T12:49:50.873Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716675419"
+    },
+    {
+      "creative_id": "veluce-auto-20261206-91efda2b26d5",
+      "workflow": "veluce_editorial",
+      "title": "How to Build a Cohesive Dining Room Around a Statement Light",
+      "description": "Is your statement chandelier shaping the dining area or stealing focus? See Veluce's luxury interior-design guide. Round pale-stone dining table with upholstered seats under concentric ring chandeliers, framed by timber columns and shelves. Explore how focal points, furniture scale and material.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-17.jpg",
+      "destination_url": "https://velucedesign.com/article/luxury-interior-design-principles/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-06",
+      "topic": "interior-design",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "5489165536610818379",
+        "name": "Luxury Modern Interior Design"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "91efda2b26d50e18760511d003db7b4c70f60c8f",
+      "source_path": "assets/pinterest/luxury-interior-17.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-06T16:53:10.105Z",
+      "github_run_id": "47675712112"
     }
   ]
 }

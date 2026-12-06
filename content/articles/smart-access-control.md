@@ -1,296 +1,135 @@
 ---
-title: "Smart Access Control: When the Key Disappears"
+title: "Smart Access Control: Plan Entry, Backup and Privacy"
 slug: "smart-access-control"
 category: "Home Security"
-excerpt: "Biometric locks, keyless entry, and remote guest access. The finest entry systems free you from the friction of physical keys."
+excerpt: "A connected lock is only one part of the entry system. Compare credentials, door fit, guest access, offline behaviour, privacy and a dependable way back in before choosing the hardware."
 heroImage: "/images/access-control.jpg"
+heroImageAlt: "Illustrative fingerprint-enabled smart lock mounted on a dark wood entry door"
 featured: false
-seoTitle: "Smart Access Control for Luxury Homes | Keyless Entry Systems | VELUCE"
-metaDescription: "Smart access control systems eliminate keys entirely. Learn about biometric locks, remote guest access, and entry that adapts to how you live."
-wordCount: 2800
+seoTitle: "Smart Locks and Home Access: A Practical Buying Guide | VELUCE"
+metaDescription: "Choose smart access around door fit, credentials, guest permissions, offline behaviour, account security and mechanical backup—not blanket claims that connected locks are safer."
+wordCount: 1804
 publishedAt: "2026-05-13T00:00:00.000000"
-updatedAt: "2026-09-28"
-faq: [
-  {"question": "Are smart locks secure?", "answer": "Yes. Modern smart locks employ encryption and multi-factor authentication. They are generally more secure than traditional locks because they cannot be picked or bumped. The primary vulnerability is user behavior — sharing codes too widely or choosing predictable PINs."},
-  {"question": "What happens if the battery dies?", "answer": "Most smart locks provide weeks or months of battery life and warn you well before depletion. Backup options include emergency codes, physical keys, or external USB charging. A quality system will never leave you stranded without warning."},
-  {"question": "Can I use smart locks on all my doors?", "answer": "Yes. Front doors, back doors, garage entry doors, and even interior doors (studies, wine cellars, gun rooms) can be equipped with smart access. Different form factors serve different door types."},
-  {"question": "What's the difference between biometric and keypad systems?", "answer": "Biometric systems (fingerprint, facial recognition) require nothing carried or remembered — you are the key. Keypad systems require a code. Biometrics are more seamless but typically more expensive. Both are more secure than physical keys."},
-  {"question": "Can I grant temporary access to guests?", "answer": "Yes. Most smart access systems allow you to generate time-limited codes or digital keys that expire automatically. This is one of the primary advantages over traditional locks — no key copying, no retrieving keys after a guest leaves."},
-  {"question": "Do smart locks work during a power outage?", "answer": "Most smart locks are battery-powered and continue operating normally during power outages. Hardwired systems typically include battery backups. Check specifications before purchasing."},
-  {"question": "Can smart locks integrate with my other home systems?", "answer": "Yes. Access events can trigger lighting, climate adjustments, or security system changes. Arriving home can activate welcome lighting. Departure can arm the security system and lower shades. This is where smart access becomes truly seamless."}
-]
+updatedAt: "2026-12-06T00:00:00.000+02:00"
+faq: [{"question":"Are smart locks more secure than keyed locks?","answer":"There is no blanket answer. A smart lock adds account, software, power and network considerations to the physical door hardware. Compare the complete lock, door and frame, installation, credentials and recovery method."},{"question":"Will a smart lock work during a power or internet outage?","answer":"It depends on the lock and the feature. Some locks use local batteries and can still operate locally, while remote access, cloud features or connected automations may fail. Confirm each behaviour in the exact model’s manual."},{"question":"What happens if the battery runs down?","answer":"Battery warnings, emergency power contacts, physical keys and inside egress vary by model. Read the manual and test the intended backup before relying on the lock."},{"question":"Can guests receive temporary access?","answer":"Some systems support scheduled or temporary credentials. Check whether the credential expires locally or requires an internet connection, how it is revoked, and what activity is recorded."},{"question":"Is fingerprint entry the best option?","answer":"It is a convenience choice, not a universal security upgrade. Consider recognition reliability, enrolled-user management, privacy, accessibility and a non-biometric backup."},{"question":"What should I measure before ordering a smart lock?","answer":"Check the exact door thickness, bore and backset, edge preparation, handing, lock type, strike and frame, weather exposure, power needs and local egress requirements against the manufacturer’s fit guide."}]
 relatedArticles: ["discreet-security-cameras", "smart-home-lighting-control", "invisible-hvac-design"]
-internalLinks: [
-  {"text": "Discreet Security Cameras", "slug": "discreet-security-cameras"},
-  {"text": "Whole-Home Lighting Control", "slug": "smart-home-lighting-control"},
-  {"text": "Invisible HVAC Design", "slug": "invisible-hvac-design"}
-]
+internalLinks: [{"text":"Discreet Security Cameras","slug":"discreet-security-cameras"},{"text":"Whole-Home Lighting Control","slug":"smart-home-lighting-control"},{"text":"Invisible HVAC Design","slug":"invisible-hvac-design"}]
 ---
 
 ## Quick Takeaways
 
-- The finest entry system is the one you never think about — no fumbling, no lost keys, no locked out moments
-- Biometric recognition (fingerprint, face) eliminates the need to carry or remember anything
-- Remote guest access allows temporary codes that expire automatically
-- Smart locks are more secure than traditional locks (no picking, no bumping)
-- Integration with lighting and climate creates seamless arrival and departure experiences
-- Battery backups and warnings ensure you're never stranded
+- A smart lock combines physical hardware with credentials, power, software and sometimes a cloud account; assess the whole entry path.
+- No credential method is automatically best. Choose around who needs access, how often it changes and what happens when a phone, battery or network is unavailable.
+- Match the exact lock to the door, frame, handing, weather exposure and local egress requirements before ordering.
+- Check how to add, limit, revoke and audit guest access, and whether those actions work when the internet is down.
+- Keep a tested recovery route and protect the account that administers the lock.
 
----
+## Start with the entry routine
 
-## The Philosophy of Frictionless Entry
+A keyless lock can make an arrival feel simpler, but it also creates choices about phones, codes, fingerprints, accounts and backup. The right system is the one whose everyday operation and failure modes make sense for the household—not the one with the longest feature list.
 
-The front door is the most touched surface in any home. Every arrival, every departure, every guest, every delivery — all of it passes through this single point of physical interaction. And for most of human history, that interaction required a small piece of metal: the key.
+Before comparing models, write down who uses the door, how often guests or service providers need access, whether children or older adults need an accessible method, and what must still work during a power, phone or internet outage. Keep emergency egress and the local door requirements in the brief. A smart feature should not obstruct a person from leaving safely.
 
-Keys are lost. Keys are copied. Keys are fumbled for in the dark while holding groceries. Keys announce their absence at the worst possible moments.
+## Compare the credential, not just the keypad
 
-> The finest homes are not defined by the technology they display,
->
-> but by the technology they allow you to forget.
+| Entry method | Useful when | Questions to ask |
+|---|---|---|
+| Physical key | You want a familiar local fallback | Can the lock be rekeyed? How is the key stored and shared? |
+| Keypad code | Household members or guests need access without carrying a key | Can codes be unique, time-limited and revoked? Is the keypad weather-rated for the location? |
+| Phone or wearable credential | You already use a supported phone ecosystem | Does local unlocking work without internet? What happens if the phone battery is flat or the phone is replaced? |
+| Fingerprint or other biometric | A quick touch-based entry suits the users and device | How reliable is recognition in ordinary conditions? How are users added or removed, and what is the non-biometric backup? |
+| Remote unlock | You sometimes need to manage access while away | Is the request protected by account security and a clear confirmation step? Can remote access be disabled? |
 
-Smart access control eliminates the key entirely. Not by replacing it with something equally fussy — a keypad you must memorize, an app you must open — but by making the authentication invisible. Your fingerprint. Your face. Your phone in your pocket, communicating silently with the lock before your hand touches the handle.
+A biometric reader does not mean that a person can never be locked out; recognition can fail, and users may not be able to use it. A temporary code does not necessarily work offline. A phone credential may depend on a particular radio protocol or ecosystem. Verify the specific behaviour in the manufacturer’s current manual and test it at the installed door.
 
-The goal is not more technology at the door. The goal is less friction. The door should welcome, not resist.
+## Check the physical door before buying
 
----
+Smart-lock listings often show a standard door that may not match yours. Use the manufacturer’s fit guide to compare the exact model with:
 
-## Decide What Kind of Entry You Want
+- Door thickness, bore diameter and backset.
+- Door handing, edge preparation and the current deadbolt or mortise configuration.
+- Strike plate, frame condition and the way the latch aligns when the door is fully closed.
+- Weather exposure, corrosion risk and the manufacturer’s permitted installation location.
+- Interior thumb-turn and keyway placement, including clearance from glass, trim or a screen door.
+- Local rules for egress, fire doors or shared building entrances.
 
-Before selecting specific hardware, answer one question: *How do you want arriving home to feel?*
+If the door binds, the bolt does not extend smoothly, or the frame is damaged, resolve that first. A connected actuator cannot correct poor alignment. For a rated door or a multi-unit building, ask the responsible installer or building authority before changing the hardware.
 
-**Choose biometric (fingerprint or facial recognition) if:**
-- You want to carry nothing and remember nothing
-- Seamlessness matters more than budget
-- Multiple family members need access without managing codes
+## Plan access for people and for changes
 
-**Choose keypad entry if:**
-- You prefer a simpler, more affordable system
-- You want the ability to give out temporary codes
-- Biometric feels unnecessary for your use case
+Treat each code or digital key as a credential assigned to a person and a purpose. If the system supports it, use separate credentials rather than sharing one permanent household code. Decide who can create credentials, when a guest’s access begins and ends, and how quickly it can be revoked after a phone is lost or a service relationship ends.
 
-**Choose smartphone-based entry if:**
-- You always have your phone on you
-- You want integration with broader home automation
-- Remote management is a priority
+Ask whether the lock records access events, where those records are stored, how long they remain available and who can view them. Activity logs can help a household understand whether a credential worked, but they are personal data about people’s movements. Do not enable broad sharing or retention by default. Review the app’s permissions and privacy settings, and turn off remote features you do not use.
 
-No single solution fits every door. The front door may warrant biometric. The side gate may only need a keypad. The garage may integrate with your vehicle. The best system is the one that matches how you actually live.
+NIST’s consumer IoT profile is a useful framework for asking about the cybersecurity capabilities of the whole connected product. For an owner, practical checks include whether the manufacturer documents software support, how security updates arrive, what account protections are available and how access is removed when the device is retired. The Federal Trade Commission also recommends unique credentials, available two-factor authentication, software updates and disabling unused remote features for connected home devices. [NIST IR 8425: Consumer IoT cybersecurity profile](https://csrc.nist.gov/pubs/ir/8425/final) · [FTC: Securing Internet-Connected Devices at Home](https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home)
 
----
+## Map the failure path before installation
 
-## The Layered Luxury Model (What Most Homes Actually Do)
+Ask the seller or installer to answer these questions for the exact lock model:
 
-The most thoughtful approach is rarely pure visibility or pure concealment. It is a layered strategy that acknowledges different zones of the property serve different psychological purposes.
+1. Does the interior handle or thumb-turn remain mechanical, and what is required for safe exit?
+2. Is an exterior key cylinder included, optional or absent?
+3. What warning appears as batteries run low, and how early should the owner act?
+4. Is there an emergency power contact or other recovery method, and what does the manufacturer say about using it?
+5. Which functions work locally if Wi-Fi, a hub, an app account or a cloud service is unavailable?
+6. Can the lock be operated manually if its motor or electronics fail?
+7. Who can change the administrator account and revoke credentials if the original phone is lost?
 
-**Perimeter (gates, driveway entrances, side approaches):** Visible cameras and access controls deter casual intrusion before anyone reaches the house. This is not a design compromise — it is a psychological threshold.
+Do not rely on a generic “months of battery life” claim or a promise that a warning will always arrive. Usage, battery type, temperature, network conditions and the model affect performance. Put the chosen backup method in the household handover notes and test it before relying on the lock every day.
 
-**House exterior (front door, back door, garage entry):** Discreet integration into light fixtures, architectural recesses, or the locks themselves. Protection without visual tension.
+## Keep account security and home automation deliberate
 
-**Interior (entry hall, main living areas):** Invisible or near-invisible. The home should feel like a sanctuary, not a facility.
+The lock may inherit risk from the email account, phone and app account that control it. Use a unique password and enable two-factor authentication where offered. Keep the lock app and device firmware current, review account access after a household change, and disable a remote-management feature if it is not needed. The FTC recommends these measures for connected devices generally; check the exact model’s security and support details rather than assuming all products implement them equally.
 
-This layered model — visible at the perimeter, invisible at the house — is the default for luxury properties. It resolves the false choice between security and aesthetics.
+Integrations can turn an access event into a light scene or notification. Keep the lock’s basic operation separate from optional automation: the door should still behave correctly if a lighting hub, voice assistant or internet connection is unavailable. Review what event data is shared with other apps, and avoid automation that could unlock the door or disable a security system without an intentional, authenticated action.
 
----
+For a discreet camera at the entry, plan the view and privacy boundary separately. Our guide to [discreet home security cameras](/article/discreet-security-cameras) covers placement and sightlines; a camera and a lock solve different problems.
 
-## Biometric Recognition: You Are the Key
+## Choose a system by the job it needs to do
 
-Biometric systems have matured dramatically in recent years. What once required a deliberate press-and-hold now happens in milliseconds, often before you consciously reach for the handle.
+- **Main household entrance:** prioritise physical fit, smooth manual operation, a recovery method, user management and clear account support. Add biometrics only if the intended users can use them reliably.
+- **Guest or service access:** prioritise unique credentials, defined expiry, easy revocation and a way to confirm whether the lock accepted the change.
+- **A door without reliable internet:** prioritise local operation and a physical fallback; treat remote unlock as optional.
+- **A shared or rated door:** verify building, fire and egress requirements with the responsible authority and installer before selecting hardware.
+- **An interior room:** first decide whether a lock is needed at all, then consider privacy, emergency access and who controls the credential.
 
-**Fingerprint recognition:** The most common biometric for door locks. Modern optical and capacitive sensors work in rain, cold, and with slightly dirty fingers. Registration takes seconds. Recognition is near-instant.
+A fingerprint/keypad smart-lock listing is one option to compare, not a tested or endorsed security solution. Before purchase, verify the exact listing against the door measurements, lock body, emergency method, weather exposure and app requirements. The [fingerprint/keypad smart lock listing](https://steynenslin.s.gy/fingerprint-smart-lock) and the separate [video doorbell listing](https://steynenslin.s.gy/video-doorbell) are affiliate links; current stock, price, specifications and delivery are not verified here. A doorbell camera does not replace a compatible lock or a safe access plan.
 
-**The biometric advantage:** You cannot lose your fingerprint. You cannot forget it. And unlike a traditional key, your fingerprint cannot be easily duplicated without sophisticated methods. It works the same way at 2 PM and 2 AM.
+## Commission and hand over the system
 
-**The biometric consideration:** Sensor quality varies dramatically. Inexpensive sensors can be fooled. Invest in established brands with proven optical or capacitive technology.
+During installation, check the door with the battery or power disconnected if the manufacturer permits it; confirm the latch and bolt move freely, the interior egress method is clear and the mechanical fallback works. Then set up one administrator account, add each user separately, test a temporary credential and revoke it, verify the low-battery or backup instructions, and record the model, firmware version and manual location.
 
-For those seeking a biometric system that requires no hub and no monthly fees, the **eufy Security Smart Lock C220** offers self-learning AI fingerprint recognition that improves with each use. Built-in Wi-Fi enables remote control from anywhere, with six ways to unlock providing redundancy.
+After a phone, code or household membership changes, review credentials and account access. Periodically confirm the physical key or emergency method is still reachable by an authorised person. Do not put an emergency key in an obvious outdoor hiding place.
 
-<img src="/images/eufy-c220-lock.jpg" alt="eufy Security Smart Lock C220 mounted on a warm wood front door" width="800" height="533" loading="lazy">
-<br>
+## Frequently asked questions
 
+**Are smart locks more secure than keyed locks?**
+There is no blanket answer. A smart lock adds account, software, power and network considerations to the physical door hardware. Compare the complete lock, door and frame, installation, credentials and recovery method.
 
-<br>
+**Will a smart lock work during a power or internet outage?**
+It depends on the lock and the feature. Some locks use local batteries and can still operate locally, while remote access, cloud features or connected automations may fail. Confirm each behaviour in the exact model’s manual.
 
----
+**What happens if the battery runs down?**
+Battery warnings, emergency power contacts, physical keys and inside egress vary by model. Read the manual and test the intended backup before relying on the lock.
 
-## Keypad + Biometric + Wi-Fi: The Complete Package
+**Can guests receive temporary access?**
+Some systems support scheduled or temporary credentials. Check whether the credential expires locally or requires an internet connection, how it is revoked, and what activity is recorded.
 
-When a lock combines keypad access with biometric fingerprint scanning and built-in Wi-Fi, it gains the flexibility to serve everyone in the household — family members who prefer the fingerprint scanner, guests who need a temporary code, and remote management from anywhere.
+**Is fingerprint entry the best option?**
+It is a convenience choice, not a universal security upgrade. Consider recognition reliability, enrolled-user management, privacy, accessibility and a non-biometric backup.
 
-**The advantages:**
-- No physical key to lose or copy
-- Fingerprint scan or code — two seamless options
-- Temporary codes that expire automatically
-- Remote locking and unlocking via app
-- Activity logs show who entered and when
+**What should I measure before ordering a smart lock?**
+Check the exact door thickness, bore and backset, edge preparation, handing, lock type, strike and frame, weather exposure, power needs and local egress requirements against the manufacturer’s fit guide.
 
-**Best for:** Primary front door entry where multiple users want different unlock methods.
+## Compare access options before you commit
 
-Home begins with your fingerprints. The **Philips Wi-Fi Smart Lock** combines a backlit keypad with a circular fingerprint scanner (0.3-second identification, 99.9% recognition rate, storage for 20 fingerprints). Built-in Wi-Fi enables remote access management, and the system operates on standard AA alkaline batteries.
+The [Veluce Room Procurement System](/room-procurement-system) helps you compare options, record fit constraints and keep seller claims separate from verified evidence before you make a purchase.
 
-<img src="/images/philips-wifi-lock.jpg" alt="Philips Wi-Fi Smart Lock with fingerprint scanner being activated by a finger" width="800" height="533" loading="lazy">
-<br>
+## Sources and further reading
 
-
-<br>
-
----
-
-## Remote Guest Access: The Key You Send Digitally
-
-This is where smart access fundamentally outperforms traditional locks. A physical key, once given, cannot be revoked without changing the lock. A digital key or temporary code can be created, scheduled, and destroyed remotely.
-
-**Use cases:**
-- A houseguest arriving while you're still at work
-- A dog walker who needs access only on specific days and times
-- A contractor working on a renovation who needs access only during business hours
-
-**How it works:** Most systems allow you to generate time-limited codes or digital keys. The code works only between Wednesday at 10 AM and Friday at 5 PM. After that, it simply stops working. No key to retrieve. No lock to rekey.
-
-**Security note:** Every code is logged. You can see who entered and when. This alone is a significant upgrade from traditional keys, which leave no audit trail.
-
----
-
-### Two products for a layered entry system
-
-For many homes, the most useful combination is a smart lock at the door and a separate visual-verification layer at the approach. Treat both as parts of the access system rather than isolated gadgets.
-
-- <a href="https://steynenslin.s.gy/fingerprint-smart-lock" target="_blank">→ Browse the fingerprint/keypad smart lock</a> — check door thickness, backset, handing, lock-body dimensions, battery access, and app compatibility before ordering.
-- <a href="https://steynenslin.s.gy/video-doorbell" target="_blank">→ Browse the smart video doorbell</a> — useful for visual confirmation and guest arrival; verify current power, Wi-Fi, chime, and storage requirements.
-
-## Integration: Arrival as an Event
-
-Smart access becomes truly powerful when integrated with other home systems. The door unlocking should not happen in isolation. It should trigger a sequence.
-
-**Arriving home:**
-- Door unlocks as you approach
-- Entryway lights turn on (at a welcoming warmth, not full brightness)
-- HVAC adjusts from away mode to comfort temperature
-- Shades in the entry area raise
-- Security system disarms
-
-**Departing home:**
-- Door locks behind you
-- All lights turn off after a delay
-- HVAC shifts to away mode
-- Shades lower
-- Security system arms
-
-This is not automation for automation's sake. This is the home adapting to the rhythms of the people within it — without requiring anyone to press a sequence of buttons or open an app.
-
----
-
-## Edge Conditions of Architecture
-
-Beyond primary architectural features (light fixtures, soffits, eaves), standard utility elements offer additional opportunities for integration. These are not the first choice — but when a corner needs coverage and no elegant solution exists, they solve the problem.
-
-**Downspouts:** A camera or sensor integrated into a downspout at the corner of a house can overlook driveways or side approaches. The downspout already exists. The technology lives inside it.
-
-**Ventilation grilles:** Existing exhaust vents or fresh-air intakes can be modified to accommodate small housings. The grille provides natural concealment.
-
-**Service structures:** Electrical meter boxes, irrigation controllers, and other utility enclosures can be replaced with modified versions containing integrated technology.
-
-**Best for:** Perimeter corners, driveway monitoring, side-yard coverage where architectural features are sparse. These are honest solutions — they do not pretend to be something they are not.
-
----
-
-## Security Considerations (Addressed)
-
-**Encryption:** Quality smart locks encrypt all wireless communication. Without encryption, someone with technical knowledge could intercept and replay your unlock signal.
-
-**Battery backup:** Most smart locks are battery-powered. Quality systems provide months of operation and warn you well before depletion. Backup options include emergency codes, physical keys, or external USB charging.
-
-**Lockpicking:** Traditional locks are vulnerable to picking and bumping. Smart locks typically are not — they have no physical keyway to manipulate. For physical security, smart locks are generally superior.
-
-**The real vulnerability:** User behavior. Sharing codes too widely. Choosing predictable PINs like 1234 or birth years. Not updating firmware.
-
----
-
-## Battery Life and Power Failures
-
-Smart locks run on batteries intentionally — they continue working during power outages. Quality systems provide:
-
-- 6-12 months of battery life for frequent use
-- Low-battery warnings weeks before depletion
-- Backup key or USB charging for emergencies
-
-**What to check before buying:** Can you unlock from the inside without batteries? (Most can — a simple mechanical turn.) Can you charge externally if batteries die while you're outside? (Some offer USB ports on the exterior.)
-
----
-
-## Common Mistakes in Smart Access
-
-- **Buying the cheapest option available** — Inexpensive smart locks have poor sensors, weak encryption, and unreliable apps.
-- **Forgetting to change default codes** — Many systems ship with default admin codes. Change them immediately.
-- **No backup entry method** — Batteries die. Phones die. Always have a backup.
-- **Ignoring firmware updates** — Security vulnerabilities are discovered and patched. Your lock needs updates just like your phone.
-- **Sharing codes too widely** — Every person with a code is a potential vulnerability. Use temporary codes for guests.
-- **Choosing a lock that doesn't fit your door** — Measure before buying.
-
----
-
-## Decision Framework: Which System for Which Door?
-
-**Front door:** Biometric + keypad backup + smartphone integration. This is the primary entry. Invest accordingly.
-
-**Back door / mudroom entry:** Keypad or smartphone-only. Used less frequently, but still needs reliable access.
-
-**Garage entry:** Keypad or smartphone. Often integrated with garage door opener rather than a separate lock.
-
-**Side gate:** Keypad only. Exposed to weather. Simple and durable matters more than advanced features.
-
-**Interior doors (study, wine cellar):** Biometric or keypad depending on security requirements. Interior smart locks are often simpler.
-
-**Guest house or rental unit:** Keypad with robust temporary code management.
-
----
-
-## The Bottom Line
-
-The physical key is a relic. It can be lost. It can be copied. It provides no record of who came and went. It forces you to be physically present to grant access.
-
-Smart access control eliminates every one of these limitations. Biometric systems make you the key — nothing to carry, nothing to remember. Remote access lets you grant entry from anywhere in the world. Integration with lighting and climate turns arrival from a chore into a welcome.
-
-> The finest homes are not defined by the technology they display,
->
-> but by the technology they allow you to forget.
-
-The key, forgotten in a drawer somewhere, is the ultimate proof that the system worked.
-
----
-
-## Explore More from VELUCE
-
-- [Discreet Security Cameras →](/article/discreet-security-cameras)
-- [Whole-Home Lighting Control →](/article/smart-home-lighting-control)
-- [Invisible HVAC Design →](/article/invisible-hvac-design)
-
----
-
-## Frequently Asked Questions
-
-### Are smart locks secure?
-Yes. Modern smart locks employ encryption and multi-factor authentication. They are generally more secure than traditional locks because they cannot be picked or bumped. The primary vulnerability is user behavior — sharing codes too widely or choosing predictable PINs.
-
-### What happens if the battery dies?
-Most smart locks provide weeks or months of battery life and warn you well before depletion. Backup options include emergency codes, physical keys, or external USB charging. A quality system will never leave you stranded without warning.
-
-### Can I use smart locks on all my doors?
-Yes. Front doors, back doors, garage entry doors, and even interior doors (studies, wine cellars, gun rooms) can be equipped with smart access. Different form factors serve different door types.
-
-### What's the difference between biometric and keypad systems?
-Biometric systems (fingerprint, facial recognition) require nothing carried or remembered — you are the key. Keypad systems require a code. Biometrics are more seamless but typically more expensive. Both are more secure than physical keys.
-
-### Can I grant temporary access to guests?
-Yes. Most smart access systems allow you to generate time-limited codes or digital keys that expire automatically. This is one of the primary advantages over traditional locks — no key copying, no retrieving keys after a guest leaves.
-
-### Do smart locks work during a power outage?
-Most smart locks are battery-powered and continue operating normally during power outages. Hardwired systems typically include battery backups. Check specifications before purchasing.
-
-### Can smart locks integrate with my other home systems?
-Yes. Access events can trigger lighting, climate adjustments, or security system changes. Arriving home can activate welcome lighting. Departure can arm the security system and lower shades. This is where smart access becomes truly seamless.
-
-## Make the Buying Decision More Deliberate
-
-Smart locks are not just a style choice — compatibility, power, access methods, backup options, integrations and seller claims all need to be checked before purchase. The [Veluce Room Procurement System](/room-procurement-system) gives you a structured way to compare options, verify constraints and keep the evidence in one place before you commit.
+- [NIST IR 8425: Profile of the IoT Core Baseline for Consumer IoT Products](https://csrc.nist.gov/pubs/ir/8425/final)
+- [Federal Trade Commission: Securing Your Internet-Connected Devices at Home](https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home)
+- [Federal Trade Commission: How to Secure Your Home Security Cameras](https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras)
 
 ## Explore More
 

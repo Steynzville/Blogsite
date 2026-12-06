@@ -3656,6 +3656,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b14a4571c202fc1dc365988",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716672640",
+      "pin_id": "296815431716672640",
+      "published_at": "2026-12-06T01:16:26.934Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/outdoor-lounge-13.jpg",
+      "title": "How to Create an Outdoor Pergola Lounge That Still Feels Cozy at Night",
+      "description": "Why can a pergola lounge still feel exposed after sunset? See Veluce's layered pergola-lighting guide. Low outdoor sectional beneath a slim illuminated timber pergola with reflecting water and planted borders. Explore the role of warm canopy light, garden accents and seating zones in an outdoor.",
+      "board": "Outdoor Lighting Ideas",
+      "board_id": "296815500381477417",
+      "buffer_post_id": "6b14b7691c202fc1dc3f6177",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

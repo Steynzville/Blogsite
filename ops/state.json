@@ -5613,7 +5613,50 @@
     "lastRunType": "REFRESH",
     "nextRunType": "NEW",
     "nextNewProduct": "Room Procurement System",
-    "pendingRun": null,
+    "pendingRun": {
+      "runDate": "2026-12-06",
+      "runType": "NEW",
+      "actualRunType": "NEW",
+      "articleSlug": "how-to-compare-smart-lighting-products",
+      "articleTitle": "How to Compare Smart Lighting Products Before You Buy",
+      "primaryTopic": "Comparing smart-lighting products by electrical and physical fit, ecosystem, fallback, evidence, landed cost and returns",
+      "primaryProduct": "Room Procurement System",
+      "branch": "editorial/2026-12-06-new-smart-lighting-buying-guide",
+      "mergeStatus": "planned",
+      "publicationDate": "2026-12-06",
+      "plannedNextRunType": "REFRESH",
+      "plannedNextNewProduct": "Complete Home Design System",
+      "selectionReason": "The smart-home cluster explains room planning and whole-home control systems but has no homeowner procurement guide for comparing exact smart-lighting variants, wiring and load fit, ecosystem support, manual fallback, landed cost, supplier evidence and returns. Pinterest's completed windows and matched Pin sample favour useful decision hooks, while the current sample is too noisy for a publishing-mix change. The topic is a distinct evergreen gap with three exact catalogue-approved product examples.",
+      "affiliateMonetisation": {
+        "contextualPlacementsAdded": 3,
+        "products": [
+          "Tuya smart E27 socket adapter (smart-e27-socket)",
+          "AVATTO WiFi smart dimmer (smart-dimmer-switch)",
+          "MOES Zigbee scene switch (moes-scene-switch)"
+        ],
+        "approvedInventoryUsed": true,
+        "disclosureConfirmed": true,
+        "complementaryRoles": true,
+        "verificationScope": "Exact mappings were taken from the approved Veluce catalogue. The AliExpress redirect returned an access-denied page during placement-time review, so the article makes no current stock, price, delivery or variant claim and tells readers to verify those details before ordering."
+      },
+      "pinterestReview": "ops/buffer/analytics-reviews/2026-12-06-weekly-editorial-review.md; no publishing-rule or mix change because the exact matched sample is partial and individual high-rate rows remain small. The controlled optimization is a distinct decision-led editorial destination with a future matched-hook test.",
+      "validationResult": "Local validation passed: TypeScript, 96 tests, 33-article audit with zero issues/warnings, 58-route production build, generated HTML inspection and ops validation. Exact-head GitHub quality gates pending.",
+      "prNumber": null,
+      "prUrl": null,
+      "mergeCommit": null,
+      "analyticsEvidence": "Pinterest completed windows: 4-31 October 324,170 impressions / 190 outbound clicks (0.0586%); 1-28 November 277,620 / 167 (0.0602%). Fresh 22-28 November: 75,920 impressions / 54 outbound clicks (0.0711%). Five exact matched Pins were validated; natural stone had 6/2,618 outbound clicks and architectural wall lighting 6/7,844. GA4 fresh Pinterest-labelled traffic: 56 sessions, 18 engaged sessions, 53 views and zero key events. Older GA4 comparison data was unavailable under the connected history limit.",
+      "sources": [
+        "https://csa-iot.org/all-solutions/matter/",
+        "https://developers.home.google.com/matter/overview",
+        "https://support.lutron.com/us/en/product/casetawireless/article/product-selection/Caseta-Wireless-In-Wall-Dimmers",
+        "https://assets.lutron.com/a/documents/048753.pdf"
+      ],
+      "sourceCheckedAt": "2026-12-06",
+      "imagery": "Original AI-generated 1536x1024 editorial hero showing a believable warm living room and unbranded dimmer, E27 adapter, scene switch and comparison sheets; exported as a 216 KB WebP with descriptive alt.",
+      "deploymentVerification": "Pending merge and deployment.",
+      "liveUrl": "https://velucedesign.com/article/how-to-compare-smart-lighting-products/",
+      "completedAt": null
+    },
     "history": [
       {
         "runDate": "2026-11-28",

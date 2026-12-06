@@ -85,6 +85,7 @@ export const articleStudioRecommendations = {
   'smart-blinds-follow-sun': { product: 'completeHome', hook: 'Daylight, privacy, lighting and automation work better when planned as one whole-home experience.' },
   'smart-home-planning-by-room': { product: 'completeHome', hook: 'Connect lighting, access, blinds, climate and family routines into a coordinated whole-home design before buying devices.' },
   'smart-home-lighting-control': { product: 'luxuryLighting', hook: 'Scenes and controls are most useful after the lighting hierarchy itself is clear.' },
+  'how-to-compare-smart-lighting-products': { product: 'procurement', hook: 'Turn the shortlist into an evidence-led purchase that accounts for fit, real cost, delivery and returns.' },
   'garden-pathway-moonlighting': { product: 'outdoorLighting', hook: 'Keep the moonlight effect subtle by planning the entire path, focal hierarchy and protected darkness.' },
   'modular-sectionals-entertaining': { product: 'outdoorRoom', hook: 'The sectional is easier to choose once the outdoor zones, circulation and scale are settled.' },
   'outdoor-rugs-defy-elements': { product: 'outdoorRoom', hook: 'A rug anchors the room best when the furniture zones and circulation are already deliberate.' },

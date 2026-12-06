@@ -5342,7 +5342,7 @@
       "destination_url": "https://velucedesign.com/article/smart-access-control/",
       "board_service_id": "296815500381472050",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-12-06",
       "topic": "smart-access",
       "board_name": "Home Security Ideas & Setups",
@@ -5354,7 +5354,9 @@
       "recorded_at": "2026-12-06T12:49:46.925Z",
       "github_run_id": "47651426640",
       "buffer_post_id": "6b1559ed6f7991d6c547d3b0",
-      "submitted_at": "2026-12-06T12:49:51.583Z"
+      "submitted_at": "2026-12-06T12:49:51.583Z",
+      "sent_at": "2026-12-06T12:49:50.873Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716675419"
     }
   ]
 }

@@ -3671,6 +3671,21 @@
       "board_id": "296815500381477417",
       "buffer_post_id": "6b14b7691c202fc1dc3f6177",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716675419",
+      "pin_id": "296815431716675419",
+      "published_at": "2026-12-06T12:49:50.873Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/smart-access-control/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-security-alt-10.jpg",
+      "title": "What Makes a Smart Lock Practical for a Busy Front Door?",
+      "description": "Do you want keypad, phone or another way to enter? Compare options in Veluce's guide. Close-up of narrow black illuminated keypad and smart entry handle on a dark front door at dusk with pathway lighting. Check access routines, guest management and fallback options before choosing a device.",
+      "board": "Home Security Ideas & Setups",
+      "board_id": "296815500381472050",
+      "buffer_post_id": "6b1559ed6f7991d6c547d3b0",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

@@ -1,220 +1,129 @@
 ---
-title: "The Outdoor Fireplace as Focal Point"
+title: "Outdoor Fireplace Design: Plan the Site Before the Stone"
 slug: "outdoor-fireplace-focal-point"
 category: "Patio Decor"
-excerpt: "A stone fireplace does more than provide heat — it anchors the patio, organizes space, and creates a destination for gathering after sunset."
+excerpt: "An outdoor fireplace can anchor a patio, but its success depends on the exact appliance, fuel, clearances, smoke path and site. Use this planning guide to coordinate safety, seating and materials before construction."
 heroImage: "/images/outdoor-fireplace.jpg"
+heroImageAlt: "Modern outdoor gas fireplace set into a stone surround beside a garden patio and swimming pool"
 featured: false
-seoTitle: "Outdoor Fireplace Design for Luxury Patios | VELUCE"
-metaDescription: "Transform your patio with a statement outdoor fireplace. Complete guide to design, materials, and installation for luxury outdoor spaces."
-wordCount: 2350
+seoTitle: "Outdoor Fireplace Design and Safety Planning | VELUCE"
+metaDescription: "Plan an outdoor fireplace around its fuel, listing, clearances, smoke path, site rules and maintenance access. Compare wood and gas features without universal sizing or cost claims."
+wordCount: 1805
 publishedAt: "2026-06-06T00:00:00.000000"
-updatedAt: "2026-06-06T00:00:00.000000"
-faq: [{"question": "What's the best material for an outdoor fireplace?", "answer": "Natural stone (granite, limestone, slate) offers the best combination of durability, beauty, and longevity. Quality brick is also excellent. Some sandstones, soft brick varieties, untreated concrete, and marble may perform poorly in harsh freeze-thaw climates unless properly detailed and maintained."}, {"question": "How much does an outdoor fireplace cost?", "answer": "Custom masonry fireplaces typically range from $5,000-$20,000+ depending on materials, size, and complexity. Prefabricated options are more affordable but less customizable."}, {"question": "Can I build an outdoor fireplace myself?", "answer": "While possible, outdoor fireplaces require proper engineering for safe draft and longevity. Professional installation is recommended, especially for masonry fireplaces."}, {"question": "What's the difference between an outdoor fireplace and a fire pit?", "answer": "A fireplace provides directional heat and a vertical architectural anchor. A fire pit offers 360-degree warmth and a more informal gathering experience. Both have distinct roles in outdoor design."}]
+updatedAt: "2026-12-06T00:00:00.000+02:00"
+faq: [{"question":"How far should an outdoor fireplace be from a house?","answer":"There is no universal distance for every built-in or portable fireplace. Use the exact appliance listing and installation manual, then confirm current local fire, building and fuel rules with the authority having jurisdiction."},{"question":"Can an outdoor fireplace go under a pergola?","answer":"Only if the exact appliance is approved for that location and the required clearances, venting, overhead construction and local rules are met. Do not infer approval from a covered patio photograph."},{"question":"What is the safest outdoor fireplace fuel?","answer":"No fuel is risk-free. Wood, natural gas, propane and alcohol appliances have different installation, ventilation, storage and operating requirements. Choose a listed system suitable for the site and follow its manual and local code."},{"question":"Are outdoor fireplaces allowed everywhere?","answer":"No. Local ordinances, air-quality restrictions, fire conditions, lease terms and building rules may limit recreational fires or fuel systems. Check before purchasing or building."},{"question":"What is the best material for an outdoor fireplace?","answer":"The visible finish is only one part of the assembly. Select materials and substrate details for the appliance, exposure, drainage, freeze-thaw conditions where relevant and manufacturer requirements."},{"question":"How much does an outdoor fireplace cost?","answer":"Cost varies with the appliance, foundation, enclosure, chimney or venting, fuel connection, finishes, site access, design fees and local labor. Compare itemised proposals for the same scope instead of relying on a broad online range."}]
 relatedArticles: ["fire-pit-tables-centerpiece", "pergola-lighting-outdoor-room", "garden-pathway-lighting"]
-internalLinks: [{"text": "Fire Pit Tables", "slug": "fire-pit-tables-centerpiece"}, {"text": "Pergola Lighting", "slug": "pergola-lighting-outdoor-room"}, {"text": "Pathway Lighting", "slug": "garden-pathway-lighting"}]
+internalLinks: [{"text":"Fire Pit Tables","slug":"fire-pit-tables-centerpiece"},{"text":"Pergola Lighting","slug":"pergola-lighting-outdoor-room"},{"text":"Pathway Lighting","slug":"garden-pathway-lighting"}]
 ---
 
 ## Quick Takeaways
 
-- An outdoor fireplace is architectural, not decorative — it organizes the entire patio
-- Natural stone offers the best combination of durability and timeless beauty
-- Scale is critical: aim for 15-25% of the patio's visual field
-- Proper draft depends on chimney height, firebox proportions, local wind conditions, and nearby structures
-- Professional installation is strongly recommended for masonry fireplaces
+- Design the fire feature around the exact listed appliance, fuel, site and local requirements; there are no safe universal clearance or chimney dimensions.
+- Decide where smoke, heat, sound, fuel and service access will go before locating seating or planting.
+- Wood smoke affects neighbours and local air quality; wind, burn restrictions and the people using the space matter.
+- Treat the firebox, surround, foundation, venting, fuel connection and nearby construction as one coordinated installation.
+- A fireplace can anchor the outdoor room without becoming the room’s only focal point or forcing every seat to face the flame.
 
-## The Anchor of the Outdoor Room
+## Design starts with a site decision
 
-A patio without a focal point is just a paved surface. A patio with a fireplace becomes a destination.
+An outdoor fireplace changes more than the view from the sofa. It introduces heat, flame, smoke or combustion gases, a fuel supply, service needs and rules that vary with the appliance and location. Set those constraints before choosing the stone or drawing a seating plan.
 
-Unlike a fire pit (which gathers people around a central flame), a fireplace anchors one end of the space. It creates a clear orientation — this is where the room begins, this is where the eye rests, this is where people naturally arrange themselves.
+Begin with a site sketch showing the house, doors, windows, outdoor-air intakes, roof or pergola, trees, fences, neighbouring properties, property lines and likely seating. Note wind direction at the times the space will be used, the route for fuel or ash, and how a technician will reach the appliance. Then confirm whether a permanent or portable fire feature is allowed on the property.
 
-The outdoor fireplace is architecture, not decoration. It should feel as permanent and intentional as the house itself. When designed correctly, it doesn't compete with the surrounding landscape. It organizes it.
+The image above is an illustrative design reference, not proof that the pictured configuration meets code or is suitable for another site. A photograph cannot establish the model, fuel, clearances, venting or permit status.
 
-## Why an Outdoor Fireplace, Not a Fire Pit?
+## Choose the kind of fire feature
 
-**Outdoor Fireplace:**
-- **Heat direction:** Directional (forward-focused)
-- **Spatial role:** Anchors one end of the space
-- **Seating arrangement:** Linear, facing the fire
-- **Architectural weight:** High (vertical, monumental)
-- **Best for:** Defined outdoor rooms, cooler climates
+| Type | Design role | Decisions to verify |
+|---|---|---|
+| Masonry wood-burning fireplace | Strong architectural backdrop with a defined opening | Engineered foundation, firebox and chimney design, local permits, inspection and smoke path |
+| Factory-built wood fireplace | A specified appliance integrated into a surround | Listing, exact installation manual, compatible chimney parts, enclosure and clearances |
+| Gas fireplace | A controllable flame with a defined fuel connection and venting method | Exact model and fuel, gas sizing and shutoff, vent termination, electrical needs and qualified installation |
+| Portable outdoor fireplace | A movable feature with model-specific limits | Label and manual, surface, location limits, storage and local fire rules |
 
-**Fire Pit:**
-- **Heat direction:** 360-degree (surround)
-- **Spatial role:** Centers the space
-- **Seating arrangement:** Circular, surrounding the fire
-- **Architectural weight:** Low (horizontal, grounded)
-- **Best for:** Informal gatherings, mild evenings
+These are not interchangeable boxes. A built-in gas fireplace, a wood-burning masonry chimney and a portable fire bowl have different requirements. Do not copy the clearance shown for one model onto another, or infer that an outdoor unit is approved beneath a roof or pergola.
 
-Both have their place. The fireplace is for defined rooms and cooler evenings. The fire pit is for casual gathering and 360-degree warmth. Choose based on how you want people to interact with the space.
+## Confirm rules and clearances for the exact appliance
 
-## The Design Hierarchy: Fireplace First
+Before ordering, collect the model number and current installation manual. Confirm the product is listed or approved for the intended fuel and installation type. Mark every required distance from combustibles, overhead construction, openings, furniture, fences and vegetation on the site drawing. Include the hearth or landing requirements and access for any service panel.
 
-When designing a patio around a fireplace, everything else follows.
+Then check with the local building and fire authorities and, for gas, the relevant fuel-gas authority or qualified installer. Model codes are not automatically the local law, and jurisdictions can adopt different editions or amendments. A portable outdoor fireplace can have different location requirements from a built-in unit. Never use a generic patio diagram, a retailer’s short description or this article to replace the exact manual and local approval.
 
-**Seating:** Arrange furniture to face the fireplace, not orbit it. The hearth becomes the head of the room, the place of honor.
+Do not assume a masonry façade makes the complete assembly safe. The appliance, framing, insulation, sheathing, cladding, chimney or vent, caps, hearth and clearances must work together. Keep the approved component list and installation documents with the project records.
 
-**Circulation:** Pathways should lead toward the fireplace, not past it. The fireplace should be visible from entry points — it's the destination.
+## Put smoke, heat and neighbours on the plan
 
-**Lighting:** Layer illumination — uplighting on the chimney to emphasize height, downlighting to illuminate seating, and path lighting to guide movement.
+For a wood-burning feature, wind direction and smoke drift are part of the layout. A tall chimney does not guarantee that smoke will stay away from seats, windows or neighbours. Observe the site at evening use times and consider how nearby walls and roofs may redirect air. If smoke is likely to cross a neighbour’s outdoor room or the home’s open windows, reconsider the location or choose a different feature.
 
-**Landscaping:** Frame the fireplace with plantings that soften its mass without hiding it. Uplighted trees on either side create symmetry and scale.
+The US EPA notes that backyard wood fires emit fine-particle pollution and that children, older adults and people with heart or lung conditions may be more sensitive. It advises considering neighbours and wind direction, burning dry seasoned wood and checking local laws and air-quality restrictions. The agency’s Burn Wise pages are a historic resource and are no longer updated, so treat them as general background and verify current local conditions. [EPA: Backyard Recreational Fires](https://www.epa.gov/burnwise/backyard-recreational-fires)
 
-## Positioning the Fireplace
+For gas appliances, do not translate “less visible smoke” into “no safety planning.” Follow the exact ventilation, fuel connection, ignition, shutoff and servicing instructions. Keep a clear route to controls and emergency shutoffs, and ask the installer what inspection or leak-check documentation will be provided.
 
-Where the fireplace sits matters as much as how it looks.
+## Shape the outdoor room around use
 
-**Wind:** Place the fireplace where prevailing winds are least likely to push smoke into seating areas. Observe your property during different seasons before committing to a location.
+Once the site and appliance are feasible, arrange the patio for the way people will use it:
 
-**Sightlines:** Consider views from inside the house and from major garden approaches. The fireplace should terminate important views, not obstruct them.
+- Keep a clear path from the house to dining, seating and the garden without routing traffic through the fire’s operating area.
+- Test sightlines from seated positions, the kitchen and the main approach. A fireplace may be a backdrop rather than the central seat-facing destination.
+- Measure furniture in its actual pulled-out position, with side tables, footrests and service access included.
+- Plan a non-combustible working area where the appliance instructions require it; keep cushions, throws and stored firewood outside the approved clearances.
+- Use planting to frame the composition only where mature growth, dry foliage and maintenance access will not conflict with the manual or local rules.
+- Add path and seating lighting independently, with controls that do not make people walk close to hot surfaces to reach a switch.
 
-**Proximity:** Position the fireplace close enough to the house to feel connected, but far enough to avoid smoke drifting into windows or doors.
+A measured plan is more useful than a universal “fireplace should occupy 20% of the patio” rule. Draw the actual patio, mark the appliance footprint and clearances, add the furniture, then walk the proposed routes at full scale with temporary markers before work begins. Our guides to [fire-pit table layouts](/article/fire-pit-tables-centerpiece) and [pergola lighting](/article/pergola-lighting-outdoor-room) cover other ways to shape an evening gathering area.
 
-**Access:** Ensure clear pathways for bringing firewood and for maintenance access to the chimney.
+## Select finishes for the complete assembly
 
-## Material Selection: What Lasts Outdoors
+Stone, brick, tile, concrete and metal each respond differently to heat, water, sunlight, cleaning and seasonal movement. The decorative finish should be suitable for its actual exposure, but it does not determine whether the firebox or surround is safe. Confirm the substrate, adhesives, joints, drainage, flashing and expansion details with the designer and installer.
 
-Not all materials belong outdoors. Freeze-thaw cycles, moisture, and temperature fluctuations destroy inferior options.
+In freeze-thaw climates, water absorption, trapped moisture and freeze-thaw cycling can damage some materials. Elsewhere, intense sun, salt air, wind-driven rain or soil movement may matter more. Ask the supplier for the exact product data and installation guidance for the chosen assembly; avoid broad claims that a stone family is “weatherproof” or that a sealer makes any material suitable.
 
-**Granite:**
-- **Durability:** Excellent — withstands everything
-- **Aesthetic:** Elegant, refined
-- **Best for:** Contemporary, traditional
+The fireplace’s finish should also make maintenance visible. Provide access to clean or inspect the firebox, flue, vent, burner, ignition and fuel shutoff as required. Do not bury access panels behind built-in seating or planting.
 
-**Limestone:**
-- **Durability:** Very good — softer, develops patina
-- **Aesthetic:** Warm, natural
-- **Best for:** Mediterranean, rustic
+## Plan operation and maintenance before handover
 
-**Slate:**
-- **Durability:** Excellent — dense, weather-resistant
-- **Aesthetic:** Dark, dramatic
-- **Best for:** Modern, contemporary
+For a wood feature, the owner should know what fuel is permitted, how to start and extinguish a fire, where cooled ash goes and what inspection schedule applies. EPA guidance for wood burning recommends dry, seasoned wood, avoiding treated or painted wood and checking local air-quality forecasts and restrictions. Keep fuel handling and ash storage away from the main circulation route; use the appliance’s instructions for disposal and cleaning. [EPA: Best Wood-Burning Practices](https://www.epa.gov/burnwise/best-wood-burning-practices)
 
-**Brick:**
-- **Durability:** Good — depends on quality
-- **Aesthetic:** Classic, warm
-- **Best for:** Traditional, colonial
+For a gas feature, retain the appliance manual, fuel-system details, shutoff location and the installer’s commissioning or leak-check records. Have the system inspected and serviced at the intervals specified for that model and local code. Do not leave a flame unattended or operate a unit that shows damage, unusual odour, soot or unstable ignition; follow the manual’s shutdown steps and call a qualified service provider.
 
-**Stucco/Concrete:**
-- **Durability:** Good — requires sealing
-- **Aesthetic:** Clean, minimalist
-- **Best for:** Modern, Mediterranean
+For any fuel-burning feature, use it only in its approved outdoor location. Never move an outdoor appliance into an enclosed room, garage or tent. Keep children and pets at a safe distance, have an appropriate extinguisher nearby, and follow the specific instructions for weather, covers and hot surfaces.
 
-**Steel:**
-- **Durability:** Good — requires coating
-- **Aesthetic:** Industrial, sleek
-- **Best for:** Contemporary, minimalist
+## Compare quotes on the same scope
 
-**Material caveats:** Some sandstones, soft brick varieties, untreated concrete, and marble may perform poorly in harsh freeze-thaw climates unless properly detailed and maintained. Choose materials suited to your local climate.
+A useful quote identifies the exact appliance and fuel, model-specific clearances, foundation, enclosure, vent or chimney components, fuel and electrical work, finish materials, controls, permit or inspection responsibilities, commissioning, service access and exclusions. Ask who is responsible for coordinating the appliance manual with the architect’s drawings and local authority requirements.
 
-Natural stone — granite, limestone, or slate — offers the best combination of durability, beauty, and longevity. It weathers gracefully, developing character rather than looking worn.
+Costs vary too much by site and scope for one broad range to guide a decision. Compare at least the same deliverables and separate future maintenance or fuel costs where the bidders can document them. Verify current model, materials and labour details directly with the supplier or contractor; do not assume that a prefabricated unit is automatically simple or that custom masonry is always the better long-term value.
 
-## Scale and Proportion: Getting It Right
+## Frequently asked questions
 
-An undersized fireplace looks like an afterthought. An oversized fireplace overwhelms the space.
+**How far should an outdoor fireplace be from a house?**
+There is no universal distance for every built-in or portable fireplace. Use the exact appliance listing and installation manual, then confirm current local fire, building and fuel rules with the authority having jurisdiction.
 
-| Patio size | Fireplace scale | Chimney height |
-|------------|-----------------|----------------|
-| Small (under 300 sq ft) | 4-5 ft wide, 6-8 ft tall | 8-10 ft |
-| Medium (300-600 sq ft) | 5-6 ft wide, 8-10 ft tall | 10-12 ft |
-| Large (600+ sq ft) | 6-8 ft wide, 10-12 ft tall | 12-15 ft |
+**Can an outdoor fireplace go under a pergola?**
+Only if the exact appliance is approved for that location and the required clearances, venting, overhead construction and local rules are met. Do not infer approval from a covered patio photograph.
 
-The fireplace should occupy roughly **15-25% of the patio's visual field** — commanding attention without dominating the space.
+**What is the safest outdoor fireplace fuel?**
+No fuel is risk-free. Wood, natural gas, propane and alcohol appliances have different installation, ventilation, storage and operating requirements. Choose a listed system suitable for the site and follow its manual and local code.
 
-**The rule of thirds:** The firebox opening should be approximately one-third the width of the entire fireplace structure. A 6-foot-wide fireplace should have a 2-foot-wide firebox opening.
+**Are outdoor fireplaces allowed everywhere?**
+No. Local ordinances, air-quality restrictions, fire conditions, lease terms and building rules may limit recreational fires or fuel systems. Check before purchasing or building.
 
-## Functional Considerations: Draft and Safety
+**What is the best material for an outdoor fireplace?**
+The visible finish is only one part of the assembly. Select materials and substrate details for the appliance, exposure, drainage, freeze-thaw conditions where relevant and manufacturer requirements.
 
-A beautiful fireplace that doesn't draw properly is useless. Smoke should go up, not into guests' faces.
+**How much does an outdoor fireplace cost?**
+Cost varies with the appliance, foundation, enclosure, chimney or venting, fuel connection, finishes, site access, design fees and local labor. Compare itemised proposals for the same scope instead of relying on a broad online range.
 
-**Chimney height:** Proper draft depends on chimney height, firebox proportions, local wind conditions, and nearby structures. Attached fireplaces generally follow residential chimney clearance standards. Freestanding outdoor fireplaces should be designed according to manufacturer specifications, local codes, and site conditions to ensure proper draft.
+## Turn the focal point into a complete outdoor room
 
-**Firebox size:** The opening should be properly proportioned to the chimney flue. Too large, and the fire struggles to draw. Too small, and the fire is choked.
+The [Veluce Luxury Outdoor Room Planner](/luxury-outdoor-room-planner) helps you map seating, circulation, lighting and views around the feature while keeping the appliance and its safety requirements in the project brief.
 
-**Safety clearances:** Follow manufacturer specifications and local building codes for all clearances. Requirements vary by fireplace design and fuel type. The hearth extension should extend at least 16 inches in front of the firebox as a general guideline.
-
-**Professional installation:** While fire pits can be DIY-friendly, masonry fireplaces require proper engineering. Hire a professional who understands draft dynamics, thermal expansion, and local building codes.
-
-## Integrating the Fireplace into the Patio
-
-The most successful fireplaces don't stand alone — they're woven into the fabric of the patio.
-
-**Built-in seating:** Flank the fireplace with low walls that double as seating. This creates a natural gathering area and visually anchors the structure.
-
-**Storage:** Incorporate wood storage niches into the base of the fireplace. Practical and architectural.
-
-**Adjacent features:** Position the fireplace near the outdoor kitchen or dining area, creating a natural flow between cooking, eating, and gathering.
-
-**Lighting integration:** Uplights at the base of the chimney emphasize height and texture. Downlights from a pergola or structure illuminate the seating area. Path lights guide movement toward the hearth.
-
-*For a complete guide to outdoor lighting layering, see our article on [Pergola Lighting](/article/pergola-lighting-outdoor-room).*
-
-### Useful accessories for a wood-burning outdoor fireplace
-
-The fireplace itself should remain architectural. The accessories around it work best when they are durable, simple, and easy to store rather than visually dominant.
-
-- <a href="https://steynenslin.s.gy/fireplace-tool-set" target="_blank">→ Browse the black steel fireplace tool set</a> — a practical companion for tending a wood fire.
-- <a href="https://steynenslin.s.gy/firewood-carrier" target="_blank">→ Browse the canvas firewood carrier</a> — useful for moving logs cleanly between storage and the fireplace.
-
-## Maintenance: Protect Your Investment
-
-An outdoor fireplace is a permanent structure. Protect it.
-
-**Annually:**
-- Inspect for cracks or deterioration
-- Clean the chimney (creosote buildup is a fire hazard)
-- Check the damper for smooth operation
-- Seal stone or stucco surfaces (if applicable)
-
-**Seasonally:**
-- Clear the firebox of ash and debris
-- Ensure the chimney cap is intact (keeps out rain and animals)
-- Trim overhanging branches (fire risk, also blocks draft)
-
-**After use:**
-- Let ashes cool completely before removing
-- Keep the damper closed when not in use (prevents drafts and moisture)
-- Cover the chimney opening during off-season (prevents nesting)
-
-## Common Mistakes to Avoid
-
-- **Underscaling the fireplace** — looks insignificant, fails to anchor the space
-- **Overscaling the fireplace** — dominates the patio, feels oppressive
-- **Poor draft design** — smoke in guests' faces ruins the experience
-- **Wrong material for climate** — cracking, spalling, deterioration within years
-- **Ignoring safety clearances** — fire hazard, insurance liability
-- **No professional input** — structural issues, code violations, poor performance
-- **Poor placement** — smoke blowing into seating areas, obstructed views
-
-## Frequently Asked Questions
-
-**What's the best material for an outdoor fireplace?**  
-Natural stone (granite, limestone, slate) offers the best combination of durability, beauty, and longevity. Quality brick is also excellent. Some sandstones, soft brick varieties, untreated concrete, and marble may perform poorly in harsh freeze-thaw climates unless properly detailed and maintained.
-
-**How much does an outdoor fireplace cost?**  
-Custom masonry fireplaces typically range from $5,000-$20,000+ depending on materials, size, and complexity. Prefabricated options are more affordable but less customizable.
-
-**Can I build an outdoor fireplace myself?**  
-While possible, outdoor fireplaces require proper engineering for safe draft and longevity. Professional installation is recommended, especially for masonry fireplaces.
-
-**What's the difference between an outdoor fireplace and a fire pit?**  
-A fireplace provides directional heat and a vertical architectural anchor. A fire pit offers 360-degree warmth and a more informal gathering experience. Both have distinct roles in outdoor design.
-
-*For homeowners choosing between fire features, our article on [Fire Pit Tables](/article/fire-pit-tables-centerpiece) explores another approach to gathering around flame.*
-
-> The finest outdoor rooms are anchored by something that holds both heat and attention.
-
-## The Bottom Line
-
-An outdoor fireplace transforms a patio from a paved surface into a destination. Choose natural stone for durability and beauty. Scale the fireplace to occupy 15-25% of the patio's visual field. Consider wind and sightlines when positioning. Follow manufacturer and local code requirements for clearances. Hire a professional for masonry construction. Integrate the fireplace with seating, lighting, and landscaping.
-
-A patio without a fireplace is just space. A patio with a fireplace is a room.
-
-## Build the Whole Outdoor Room Around the Fireplace
-
-A fireplace can anchor the space, but seating, circulation, scale, lighting and views still have to work around it. The [Veluce Luxury Outdoor Room Planner](/luxury-outdoor-room-planner) helps you turn that focal point into a coherent outdoor room instead of arranging the rest of the patio by trial and error.
+## Sources and further reading
+
+- [US EPA: Backyard Recreational Fires](https://www.epa.gov/burnwise/backyard-recreational-fires)
+- [US EPA: Best Wood-Burning Practices](https://www.epa.gov/burnwise/best-wood-burning-practices)
+- [International Fire Code, 2024: Portable Outdoor Fireplaces](https://codes.iccsafe.org/content/IFC2024V1.0/chapter-3-general-requirements)
+- [NFPA 211: Chimneys, Fireplaces, Vents and Solid Fuel-Burning Appliances](https://www.nfpa.org/es/product/id/p0211code)
 
 ## Explore More
 

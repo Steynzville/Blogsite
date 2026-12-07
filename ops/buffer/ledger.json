@@ -5474,7 +5474,7 @@
       "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
       "board_service_id": "296815500381474397",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-12-07",
       "topic": "pathway-lighting",
       "board_name": "Attainable Luxury Outdoor Lighting",
@@ -5491,7 +5491,9 @@
       "recorded_at": "2026-12-07T14:34:41.704Z",
       "github_run_id": "47843471893",
       "buffer_post_id": "6b16c404d4e0b52ed98dccb3",
-      "submitted_at": "2026-12-07T14:34:47.127Z"
+      "submitted_at": "2026-12-07T14:34:47.127Z",
+      "sent_at": "2026-12-07T14:34:45.818Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716682418"
     }
   ]
 }

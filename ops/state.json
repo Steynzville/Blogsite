@@ -3701,6 +3701,21 @@
       "board_id": "296815500381467884",
       "buffer_post_id": "6b1592f80b3f568c37bdfbaf",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716679079",
+      "pin_id": "296815431716679079",
+      "published_at": "2026-12-07T00:00:20.205Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/perimeter-monitoring/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-pinterest-10-night.jpg",
+      "title": "Smart Home Night Security: Check Lighting and Entry Coverage",
+      "description": "Are your front steps and approach visible in the night-time security scene? See Veluce's perimeter-security planning guide. Two-storey contemporary home at night with illuminated entry, driveway, camera-style app and garden path lighting. Compare the room's real needs, compatibility and everyday.",
+      "board": "Smart Home Security Systems",
+      "board_id": "296815500381471465",
+      "buffer_post_id": "6b15f70f68318216fabaaae9",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

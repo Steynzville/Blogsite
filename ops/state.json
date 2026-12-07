@@ -3716,6 +3716,21 @@
       "board_id": "296815500381471465",
       "buffer_post_id": "6b15f70f68318216fabaaae9",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716679457",
+      "pin_id": "296815431716679457",
+      "published_at": "2026-12-07T01:29:29.733Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-05-poolside-fire.jpg",
+      "title": "How to Position a Fire Table Beside a Poolside Lounge",
+      "description": "Can poolside guests enjoy the fire without blocking the walking edge? See Veluce's fire-pit layout guide. Low rectangular fire table between outdoor seating and a reflecting swimming pool with palm trees. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b160bf868318216fac5bd56",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

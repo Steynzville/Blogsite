@@ -3746,6 +3746,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b16c404d4e0b52ed98dccb3",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716684766",
+      "pin_id": "296815431716684766",
+      "published_at": "2026-12-07T21:30:41.642Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/hero-tree-18.jpg",
+      "title": "How to Make a Mature Garden Tree the Nighttime Focal Point",
+      "description": "Do your lights make the mature tree a focal point or another bright object? See Veluce's mature-tree uplighting guide. Uplighted broad olive tree standing inside a circular ring of warm light, with dark fence and small accent-lit trees. Compare tree-up-lighting positions, bark texture and glare.",
+      "board": "Outdoor Lighting Ideas",
+      "board_id": "296815500381477417",
+      "buffer_post_id": "6b17257fbafd59d948b01453",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

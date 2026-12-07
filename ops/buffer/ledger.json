@@ -5464,6 +5464,32 @@
       "submitted_at": "2026-12-07T01:29:30.721Z",
       "sent_at": "2026-12-07T01:29:29.733Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716679457"
+    },
+    {
+      "creative_id": "veluce-auto-20261207-132719d73679",
+      "workflow": "veluce_editorial",
+      "title": "Where Should Low Garden Path Lights Go to Reduce Glare?",
+      "description": "Do low garden lights still glare from where people actually walk? See Veluce's garden-pathway lighting guide. Garden stepping stones winding between illuminated shrubs, low bollards and a modern house. Compare path edges, steps and approaches to plan comfortable guidance after dark.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/garden-path-lights-28.jpg",
+      "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "board_service_id": "296815500381474397",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-07",
+      "topic": "pathway-lighting",
+      "board_name": "Attainable Luxury Outdoor Lighting",
+      "suggested_section": {
+        "id": "3556835137344193344",
+        "name": "Pure Inspiration"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "132719d736791bcf17343a805b5d442bc8fe0188",
+      "source_path": "assets/pinterest/garden-path-lights-28.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-07T14:34:41.704Z",
+      "github_run_id": "47843471893"
     }
   ]
 }

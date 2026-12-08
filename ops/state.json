@@ -3791,6 +3791,21 @@
       "board_id": "296815500381467884",
       "buffer_post_id": "6b18240bf322af40dd6cdb7c",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716689576",
+      "pin_id": "296815431716689576",
+      "published_at": "2026-12-08T15:37:31.437Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-01-terracotta-pergola.jpg",
+      "title": "How to Layer Lighting Under a Flower-Covered Patio Pergola",
+      "description": "Why do string lights still leave parts of a pergola lounge in shadow? Explore Veluce's layered pergola-lighting guide. Flower-covered timber pergola over terracotta-toned courtyard lounge, warm string lights, lanterns and a low stone coffee table. Compare how this detail works with seating, the.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b18243ac338e54a8c68bdb9",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

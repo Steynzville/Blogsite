@@ -5697,10 +5697,12 @@
       "source_path": "assets/pinterest-products/luxury-lighting-formula-05-dramatic-stone-wall.jpg",
       "hook": "Does your stone feature wall look flat under ceiling lights?",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "recorded_at": "2026-12-08T23:18:56.628Z",
       "buffer_post_id": "6b18906357f83756bef340d8",
-      "submitted_at": "2026-12-08T23:19:02.206Z"
+      "submitted_at": "2026-12-08T23:19:02.206Z",
+      "sent_at": "2026-12-08T23:19:01.811Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716692256"
     }
   ]
 }

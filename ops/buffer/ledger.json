@@ -5566,6 +5566,27 @@
       "submitted_at": "2026-12-08T03:27:58.576Z",
       "reconciliation_note": "Buffer reported a delivery error with no send timestamp or Pinterest permalink.",
       "reconciled_at": "2026-12-08T15:35:51.245Z"
+    },
+    {
+      "creative_id": "veluce-auto-20261208-966e907e122e",
+      "workflow": "veluce_editorial",
+      "title": "Smart Living Room Lighting: Plan Scenes Before Buying Devices",
+      "description": "Would separate reading and evening scenes improve the way your lounge feels? See Veluce's guide to useful smart-lighting scenes. Sunlit-neutral modern lounge with cove lighting, greenery and phone displaying conceptual smart lighting controls. Compare the room's real needs, compatibility and.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-pinterest-02-living-room.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-home-lighting-control/",
+      "board_service_id": "296815500381472108",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-08",
+      "topic": "smart-lighting",
+      "board_name": "Smart Home Ideas & Gadgets 🔥",
+      "source_blob_sha": "966e907e122e5b2981e096a9cd2d0a18d6f8fa3e",
+      "source_path": "assets/pinterest/smart-home-pinterest-02-living-room.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-08T15:35:53.821Z",
+      "github_run_id": "48095336368"
     }
   ]
 }

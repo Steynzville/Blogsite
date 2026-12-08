@@ -5519,6 +5519,24 @@
       "submitted_at": "2026-12-07T21:30:42.071Z",
       "sent_at": "2026-12-07T21:30:41.642Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716684766"
+    },
+    {
+      "creative_id": "veluce-product-designer-brief-builder-05-coastal-brief-table",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Designer Brief Builder",
+      "title": "Coastal Room Design: Build a Brief Before Buying Finishes",
+      "description": "Will the coastal look still work with the real room layout? Translate the palette into measurements, budget and functional requirements first. Explore Veluce Studio's Designer Brief Builder to organise room requirements, priorities, references and measurements.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/designer-brief-builder-05-coastal-brief-table.jpg",
+      "destination_url": "https://velucedesign.com/designer-brief-builder/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "local_date": "2026-12-08",
+      "source_blob_sha": "9c416d55e2863ecdb9367f561156b88c7ad7e8ab",
+      "source_path": "assets/pinterest-products/designer-brief-builder-05-coastal-brief-table.jpg",
+      "hook": "Will the coastal look still work with the real room layout?",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "status": "reserved",
+      "recorded_at": "2026-12-08T01:35:37.320Z"
     }
   ]
 }

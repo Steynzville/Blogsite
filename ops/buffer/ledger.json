@@ -5591,6 +5591,32 @@
       "submitted_at": "2026-12-08T15:35:57.107Z",
       "sent_at": "2026-12-08T15:35:56.703Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716689566"
+    },
+    {
+      "creative_id": "veluce-auto-20261208-6fb86b05ff01",
+      "workflow": "veluce_editorial",
+      "title": "How to Use a Veined Stone Vanity Without Making a Bathroom Busy",
+      "description": "Is the stone vanity competing with your mirror and cabinetry? Compare finishes in Veluce's natural-stone guide. Long floating veined-stone-look vanity, warm timber cabinetry, round mirror and softly illuminated shower surround. Compare appearance, maintenance and the behaviour of different natural.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-15.jpg",
+      "destination_url": "https://velucedesign.com/article/natural-stone-materials/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-08",
+      "topic": "natural-stone",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "5489165536610818379",
+        "name": "Luxury Modern Interior Design"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "6fb86b05ff012e361e618d8049bd6642abb2f506",
+      "source_path": "assets/pinterest/luxury-interior-15.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-08T15:36:41.183Z",
+      "github_run_id": "48095613162"
     }
   ]
 }

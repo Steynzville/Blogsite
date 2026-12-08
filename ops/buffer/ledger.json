@@ -5651,6 +5651,32 @@
       "submitted_at": "2026-12-08T15:37:31.691Z",
       "sent_at": "2026-12-08T15:37:31.437Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716689576"
+    },
+    {
+      "creative_id": "veluce-auto-20261208-644d93a4da64",
+      "workflow": "veluce_editorial",
+      "title": "How to Plan Dining-Chair Clearance on a Courtyard Patio",
+      "description": "Can guests pull out dining chairs without blocking your courtyard route? Read Veluce's patio furniture-layout guide. Rustic stone courtyard with wooden dining table, four dark chairs, Mediterranean arches, candles and potted olive trees. Compare how this detail works with seating, the walking route.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-05-courtyard-dining.jpg",
+      "destination_url": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "board_service_id": "296815500381471065",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-08",
+      "topic": "garden-patio-layout",
+      "board_name": "Garden & Patio Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "3423684660299283840",
+        "name": "Outdoor Living Spaces"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "644d93a4da6466ab144f13f22f2aed219499df1a",
+      "source_path": "assets/pinterest/patio-05-courtyard-dining.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-08T15:38:37.937Z",
+      "github_run_id": "48096014179"
     }
   ]
 }

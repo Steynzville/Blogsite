@@ -5681,6 +5681,24 @@
       "submitted_at": "2026-12-08T15:38:41.740Z",
       "sent_at": "2026-12-08T15:38:41.279Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716689588"
+    },
+    {
+      "creative_id": "veluce-product-luxury-lighting-formula-05-dramatic-stone-wall",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Luxury Lighting Formula",
+      "title": "Feature Wall Lighting: Reveal Texture Without Harsh Hotspots",
+      "description": "Does your stone feature wall look flat under ceiling lights? Try a controlled grazing or wash layer before adding more fixtures. Explore Veluce Studio's Luxury Lighting Formula to balance ambient, task and accent lighting.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/luxury-lighting-formula-05-dramatic-stone-wall.jpg",
+      "destination_url": "https://velucedesign.com/luxury-lighting-formula/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "local_date": "2026-12-09",
+      "source_blob_sha": "45a61e6211d34453bea2b8bba67143feb76db1f1",
+      "source_path": "assets/pinterest-products/luxury-lighting-formula-05-dramatic-stone-wall.jpg",
+      "hook": "Does your stone feature wall look flat under ceiling lights?",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "status": "reserved",
+      "recorded_at": "2026-12-08T23:18:56.628Z"
     }
   ]
 }

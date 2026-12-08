@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
-import {localDate,dimensions,chooseAsset,performanceScores,eligibleBoardsForTopic,chooseBoardPlacement,TOPICS,freshPostSpecificWorkImage,quarantineConfirmedLocalPreflight} from "../scripts/veluce/buffer-editorial-auto.mjs";
+import {localDate,dimensions,chooseAsset,performanceScores,eligibleBoardsForTopic,chooseBoardPlacement,TOPICS,freshPostSpecificWorkImage,quarantineConfirmedLocalPreflight,editorialDailySlots,recordFailedBufferDelivery} from "../scripts/veluce/buffer-editorial-auto.mjs";
 
 test("Only a proven local preflight rejection is released from the publication block",()=>{
   const entry={
@@ -18,6 +18,29 @@ test("Only a proven local preflight rejection is released from the publication b
 test("South African local day is used for four daily slots",()=>{
   assert.equal(localDate(new Date("2026-10-18T22:30:00Z")),"2026-10-19");
   assert.equal(localDate(new Date("2026-10-19T21:30:00Z")),"2026-10-19");
+});
+
+test("Only a confirmed undelivered Buffer error releases its editorial slot",()=>{
+  const day="2026-12-08";
+  const item={workflow:"veluce_editorial",status:"buffer_submitted",local_date:day,
+    buffer_post_id:"buffer-id",source_blob_sha:"original-image"};
+  const failed={id:"buffer-id",status:"error",sentAt:null,externalLink:null};
+  for(const post of [
+    {...failed,id:"different-post"},
+    {...failed,status:"sending"},
+    {...failed,sentAt:undefined},
+    {...failed,sentAt:"2026-12-08T03:27:58Z"},
+    {...failed,externalLink:"https://www.pinterest.com/pin/123"}
+  ]){
+    assert.equal(recordFailedBufferDelivery(item,post),false);
+    assert.equal(editorialDailySlots([item],day).length,1);
+  }
+  assert.equal(recordFailedBufferDelivery(item,failed),true);
+  assert.equal(item.status,"buffer_delivery_failed");
+  assert.equal(item.buffer_post_id,"buffer-id");
+  assert.equal(item.source_blob_sha,"original-image");
+  const sent=Array.from({length:4},()=>({...item,status:"sent_buffer_confirmed"}));
+  assert.equal(editorialDailySlots([item,...sent],day).length,4);
 });
 
 test("fresh-image cutover permits individually reviewed owner uploads without weakening Work generation checks",()=>{

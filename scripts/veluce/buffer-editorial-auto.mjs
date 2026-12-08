@@ -422,6 +422,11 @@ export function chooseBoardPlacement(topic,ledger,day,coverage,asset=null){
     suggested_section:suggested?{id:String(suggested.id),name:suggested.name}:null};
 }
 
+export function editorialDailySlots(ledger,day){
+  return ledger.filter(item=>item.workflow===EDITORIAL && item.local_date===day &&
+    item.status!=="buffer_delivery_failed");
+}
+
 export function chooseAsset(items,ledger,day,validPaths,performance={},coverage=null){
   const historical=new Set(ledger.map(x=>x.source_blob_sha).filter(Boolean));
   const images=new Set(ledger.map(x=>x.image_url).filter(Boolean));
@@ -434,7 +439,7 @@ export function chooseAsset(items,ledger,day,validPaths,performance={},coverage=
     if(pending.has(x.creative_id))return false;
     return true;
   });
-  const today=ledger.filter(x=>x.workflow===EDITORIAL && x.local_date===day);
+  const today=editorialDailySlots(ledger,day);
   // Controlled 25%-of-four daily exposure test for the popular LED-strip article:
   // prefer exactly one unused, approved LED creative per local publishing day;
   // leave the other three daily slots to the existing multi-topic rotation.
@@ -487,7 +492,8 @@ async function checkBuffer(postId,pin){
   if(post.metadata?.url!==pin.destination_url||post.metadata?.title!==pin.title||
       String(post.metadata?.board?.serviceId)!==String(pin.board_service_id))
     throw new Error("Buffer click-through, title or board mismatch for "+postId);
-  if(post.status==="error")throw new Error("Buffer reports an error for "+postId);
+  if(post.status==="error" && (post.sentAt || post.externalLink))
+    throw new Error("Buffer reports an error with possible delivery evidence for "+postId);
   return post;
 }
 async function recordCampaign(item){
@@ -519,12 +525,30 @@ export function quarantineConfirmedLocalPreflight(item){
   item.reconciled_at=new Date().toISOString();
   return true;
 }
+export function recordFailedBufferDelivery(item,post){
+  if(item.workflow!==EDITORIAL || item.status!=="buffer_submitted" ||
+    !item.buffer_post_id || item.buffer_post_id!==post.id ||
+    post.status!=="error" || post.sentAt!==null || post.externalLink!==null)
+    return false;
+  Object.assign(item,{
+    status:"buffer_delivery_failed",
+    reconciliation_note:"Buffer reported a delivery error with no send timestamp or Pinterest permalink.",
+    reconciled_at:new Date().toISOString()
+  });
+  return true;
+}
 async function reconcile(ledger){
   let touched=false;
   for(const item of ledger.posts??[]){
     if(quarantineConfirmedLocalPreflight(item)){touched=true;continue;}
     if(item.workflow!==EDITORIAL || item.status!=="buffer_submitted")continue;
     const post=await checkBuffer(item.buffer_post_id,item);
+    if(recordFailedBufferDelivery(item,post)){
+      console.log("::warning::Buffer delivery failed for "+item.buffer_post_id+"; released its daily slot and kept the creative in history.");
+      touched=true;
+      continue;
+    }
+    if(post.status==="error")throw new Error("Buffer delivery status is incomplete for "+item.buffer_post_id);
     if(post.status==="sent" && post.externalLink && post.sentAt){
       Object.assign(item,{status:"sent_buffer_confirmed",sent_at:post.sentAt,pinterest_url:post.externalLink});
       await recordCampaign(item);
@@ -560,7 +584,7 @@ async function run(mode){
     }
     entries.push({...v,...dim,sha});
   }
-  let todayCount=(ledger.posts??[]).filter(x=>x.workflow===EDITORIAL && x.local_date===today).length;
+  let todayCount=editorialDailySlots(ledger.posts??[],today).length;
   const selected=chooseAsset(entries,ledger.posts??[],today,new Set(entries.map(x=>x.path)),performance,coverage);
   console.log(JSON.stringify({mode,local_date:today,already_reserved_or_sent:todayCount,
     remaining:entries.filter(x=>!(ledger.posts??[]).some(p=>p.image_url===editorialAssetImageUrl(x))).length,
@@ -577,7 +601,7 @@ async function run(mode){
   // Any uncertain reservation must be recovered before starting more automatic submissions.
   if((ledger.posts??[]).some(x=>x.workflow===EDITORIAL && ["reserved","needs_reconciliation"].includes(x.status)))
     throw new Error("Earlier unresolved reservation: resolve by Buffer post ID before another post");
-  todayCount=(ledger.posts??[]).filter(x=>x.workflow===EDITORIAL&&x.local_date===today).length;
+  todayCount=editorialDailySlots(ledger.posts??[],today).length;
   if(todayCount>=LIMIT){console.log("Four editorial Pin submissions already reserved today.");return}
   const used=new Set((ledger.posts??[]).map(x=>x.image_url));
   const asset=chooseAsset(entries,ledger.posts??[],today,new Set(entries.map(x=>x.path)),performance,coverage);
@@ -617,6 +641,11 @@ async function run(mode){
     let sent=null;
     for(let n=0;n<6;n++){
       const post=await checkBuffer(result.id,pin);
+      if(post.status==="error"){
+        if(recordFailedBufferDelivery(item,post))
+          await persist(ledger,"ops(buffer): record failed editorial delivery "+result.id);
+        throw new Error("Buffer reports a delivery error for "+result.id);
+      }
       if(post.status==="sent" && post.sentAt && post.externalLink){sent=post;break}
       await new Promise(resolve=>setTimeout(resolve,4000));
     }

@@ -5576,7 +5576,7 @@
       "destination_url": "https://velucedesign.com/article/smart-home-lighting-control/",
       "board_service_id": "296815500381472108",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-12-08",
       "topic": "smart-lighting",
       "board_name": "Smart Home Ideas & Gadgets 🔥",
@@ -5586,7 +5586,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-08T15:35:53.821Z",
-      "github_run_id": "48095336368"
+      "github_run_id": "48095336368",
+      "buffer_post_id": "6b1823db6dfcee8b4c865ae5",
+      "submitted_at": "2026-12-08T15:35:57.107Z"
     }
   ]
 }

@@ -5535,8 +5535,10 @@
       "source_path": "assets/pinterest-products/designer-brief-builder-05-coastal-brief-table.jpg",
       "hook": "Will the coastal look still work with the real room layout?",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
-      "status": "reserved",
-      "recorded_at": "2026-12-08T01:35:37.320Z"
+      "status": "buffer_submitted",
+      "recorded_at": "2026-12-08T01:35:37.320Z",
+      "buffer_post_id": "6b175eebca111b1e8719cc4e",
+      "submitted_at": "2026-12-08T01:35:41.051Z"
     }
   ]
 }

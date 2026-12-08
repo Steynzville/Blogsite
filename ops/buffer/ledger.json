@@ -5601,7 +5601,7 @@
       "destination_url": "https://velucedesign.com/article/natural-stone-materials/",
       "board_service_id": "296815500381467884",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-12-08",
       "topic": "natural-stone",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
@@ -5616,7 +5616,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-08T15:36:41.183Z",
-      "github_run_id": "48095613162"
+      "github_run_id": "48095613162",
+      "buffer_post_id": "6b18240bf322af40dd6cdb7c",
+      "submitted_at": "2026-12-08T15:36:44.933Z"
     }
   ]
 }

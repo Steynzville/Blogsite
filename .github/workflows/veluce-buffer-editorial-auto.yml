@@ -35,6 +35,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # A waiting publish run must start at the latest ledger on main,
+          # after the previous publisher has released the concurrency lock.
+          ref: ${{ (github.event_name == 'schedule' || inputs.mode == 'publish') && 'main' || github.sha }}
           persist-credentials: true
           fetch-depth: 0
       - uses: actions/setup-node@v4

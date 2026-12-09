@@ -3836,6 +3836,21 @@
       "board_id": "296815500381472108",
       "buffer_post_id": "6b18a2f2b49ffbcc7061aa4d",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716693519",
+      "pin_id": "296815431716693519",
+      "published_at": "2026-12-09T03:29:38.110Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/garden-steps-05.jpg",
+      "title": "How to Light Garden Stairs Without Making Every Step Too Bright",
+      "description": "Are your garden steps easy to see without making every tread too bright? See Veluce's garden-pathway lighting guide. Wide limestone garden stairs with concealed warm step lighting, surrounding grasses and a timber pergola. Compare path edges, steps and approaches to plan comfortable guidance after.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b18cb2103621d5071621592",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

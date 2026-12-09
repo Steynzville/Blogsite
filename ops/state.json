@@ -3866,6 +3866,21 @@
       "board_id": "296815500381471065",
       "buffer_post_id": "6b18d6f3e1411cd08775d5ff",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716696913",
+      "pin_id": "296815431716696913",
+      "published_at": "2026-12-09T17:34:41.386Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/smart-home-lighting-control/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-pinterest-08-patio.jpg",
+      "title": "Smart Patio Lighting Scenes: Plan Warmth Without Glare",
+      "description": "Will your outdoor lighting scene make the steps visible without overlighting seating? See Veluce's guide to useful smart-lighting scenes. Dusk pergola lounge by pool with warm ceiling strips, tree lights, fire feature and conceptual smart-control phone. Compare the room's real needs, compatibility.",
+      "board": "Smart Home Ideas & Gadgets 🔥",
+      "board_id": "296815500381472108",
+      "buffer_post_id": "6b19912f4da183702addd4a9",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

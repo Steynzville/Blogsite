@@ -5823,7 +5823,7 @@
       "destination_url": "https://velucedesign.com/article/outdoor-rugs-defy-elements/",
       "board_service_id": "296815500381471065",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-12-10",
       "topic": "outdoor-rugs",
       "board_name": "Garden & Patio Ideas & Finds 🔥",
@@ -5840,7 +5840,9 @@
       "recorded_at": "2026-12-09T23:10:52.097Z",
       "github_run_id": "48427825867",
       "buffer_post_id": "6b19dffe98a36609c6c9e55f",
-      "submitted_at": "2026-12-09T23:10:56.341Z"
+      "submitted_at": "2026-12-09T23:10:56.341Z",
+      "sent_at": "2026-12-09T23:10:55.946Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716698430"
     }
   ]
 }

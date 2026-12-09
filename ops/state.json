@@ -3851,6 +3851,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b18cb2103621d5071621592",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716693757",
+      "pin_id": "296815431716693757",
+      "published_at": "2026-12-09T04:20:04.807Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-08-poolside-evening.jpg",
+      "title": "How to Position Poolside Loungers Without Blocking Walkways",
+      "description": "Can you walk past the pool loungers without squeezing along the water's edge? Read Veluce's patio furniture-layout guide. Stone pool terrace with two pale chaise lounges, olive trees, low warm garden lights and distant water view at sunset. Compare how this detail works with seating, the walking.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b18d6f3e1411cd08775d5ff",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

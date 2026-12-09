@@ -3821,6 +3821,21 @@
       "board_id": "296815500381471065",
       "buffer_post_id": "6b182480f322af40dd6d1f15",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716692628",
+      "pin_id": "296815431716692628",
+      "published_at": "2026-12-09T00:38:12.183Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-08-smart-bathroom-mirror.jpg",
+      "title": "Smart Bathroom Mirror Lighting: Choose Useful Task Light",
+      "description": "Is the glowing bathroom mirror bright enough for tasks without harsh glare? See Veluce's room-by-room smart-home planning guide. Calm stone bathroom with illuminated mirror, floating vanity and concealed warm lighting under cabinets. Compare the room's real needs, compatibility and everyday.",
+      "board": "Smart Home Ideas & Gadgets 🔥",
+      "board_id": "296815500381472108",
+      "buffer_post_id": "6b18a2f2b49ffbcc7061aa4d",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

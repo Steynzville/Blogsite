@@ -5875,7 +5875,7 @@
       "destination_url": "https://velucedesign.com/article/discreet-security-cameras/",
       "board_service_id": "296815500381472050",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-12-10",
       "topic": "security-cameras",
       "board_name": "Home Security Ideas & Setups",
@@ -5885,7 +5885,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-10T04:59:27.535Z",
-      "github_run_id": "48476048983"
+      "github_run_id": "48476048983",
+      "buffer_post_id": "6b1a31b2c0e3979f17c78553",
+      "submitted_at": "2026-12-10T04:59:31.473Z"
     }
   ]
 }

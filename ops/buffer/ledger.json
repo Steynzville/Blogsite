@@ -5865,6 +5865,27 @@
       "submitted_at": "2026-12-10T02:40:04.792Z",
       "sent_at": "2026-12-10T02:40:04.510Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716699384"
+    },
+    {
+      "creative_id": "veluce-auto-20261210-78527ac524d9",
+      "workflow": "veluce_editorial",
+      "title": "Where Do Indoor Cameras Help—and Where Should Privacy Win?",
+      "description": "Which spaces truly need indoor camera coverage? Explore placement and privacy in Veluce's guide. Family relaxing by fireplace on neutral sofa, with black-and-white indoor security camera on high corner shelf. Review the role of each camera before positioning one near family seating areas.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-security-alt-05.jpg",
+      "destination_url": "https://velucedesign.com/article/discreet-security-cameras/",
+      "board_service_id": "296815500381472050",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-10",
+      "topic": "security-cameras",
+      "board_name": "Home Security Ideas & Setups",
+      "source_blob_sha": "78527ac524d94f2ffdfdb56ec2945f3dea7e7091",
+      "source_path": "assets/pinterest/home-security-alt-05.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-10T04:59:27.535Z",
+      "github_run_id": "48476048983"
     }
   ]
 }

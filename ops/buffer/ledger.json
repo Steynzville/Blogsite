@@ -5859,10 +5859,12 @@
       "source_path": "assets/pinterest-products/room-procurement-system-06-coastal-sourcing-desk.jpg",
       "hook": "Are separate furniture and material purchases drifting apart?",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "recorded_at": "2026-12-10T02:40:01.003Z",
       "buffer_post_id": "6b1a1103a80305c0eb7108de",
-      "submitted_at": "2026-12-10T02:40:04.792Z"
+      "submitted_at": "2026-12-10T02:40:04.792Z",
+      "sent_at": "2026-12-10T02:40:04.510Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716699384"
     }
   ]
 }

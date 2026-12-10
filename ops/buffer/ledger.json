@@ -5843,6 +5843,24 @@
       "submitted_at": "2026-12-09T23:10:56.341Z",
       "sent_at": "2026-12-09T23:10:55.946Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716698430"
+    },
+    {
+      "creative_id": "veluce-product-room-procurement-system-06-coastal-sourcing-desk",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Room Procurement System",
+      "title": "Interior Sourcing: Check Every Room Finish Against the Palette",
+      "description": "Are separate furniture and material purchases drifting apart? Compare your shortlisted pieces against the room palette and total project budget. Explore Veluce Studio's Room Procurement System to compare samples, sizes, budgets and supplier details.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/room-procurement-system-06-coastal-sourcing-desk.jpg",
+      "destination_url": "https://velucedesign.com/room-procurement-system/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "local_date": "2026-12-10",
+      "source_blob_sha": "e3cabea48bfd8524230088d661263a27765f644b",
+      "source_path": "assets/pinterest-products/room-procurement-system-06-coastal-sourcing-desk.jpg",
+      "hook": "Are separate furniture and material purchases drifting apart?",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "status": "reserved",
+      "recorded_at": "2026-12-10T02:40:01.003Z"
     }
   ]
 }

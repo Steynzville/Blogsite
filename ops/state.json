@@ -3911,6 +3911,21 @@
       "board_id": "296815500381472050",
       "buffer_post_id": "6b1a31b2c0e3979f17c78553",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716700383",
+      "pin_id": "296815431716700383",
+      "published_at": "2026-12-10T07:27:29.252Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-06-pergola-evening.jpg",
+      "title": "How to Combine Pergola Lighting With a Central Fire Feature",
+      "description": "Is the pergola lighting competing with the flames instead of supporting them? See Veluce's fire-pit layout guide. Warm-lit timber pergola framing a rectangular fire table and curved lounge seating at blue hour. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b1a545fc0e3979f17d0a484",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

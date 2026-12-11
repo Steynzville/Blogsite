@@ -3994,16 +3994,10 @@
     "ci": "2026-09-28 local validation passed: TypeScript check, 7 tests, 26-article source audit, production build with 39 prerendered routes, operating-state validation. PR checks require GitHub confirmation after push."
   },
   "veluce_six_product_cover_rotation_v1": {
-    "cycle": 10,
-    "last_product": "Room Procurement System",
-    "completed_products": [
-      "Outdoor Lighting Blueprint",
-      "Luxury Outdoor Room Planner",
-      "Designer Brief Builder",
-      "Luxury Lighting Formula",
-      "Room Procurement System"
-    ],
-    "next_product": "Complete Home Design System",
+    "cycle": 11,
+    "last_product": "Complete Home Design System",
+    "completed_products": [],
+    "next_product": "Outdoor Lighting Blueprint",
     "history": [
       {
         "product": "Outdoor Lighting Blueprint",
@@ -5909,6 +5903,41 @@
           "Room Procurement System"
         ],
         "next_product": "Complete Home Design System"
+      },
+      {
+        "creative_id": "veluce-product-complete-home-design-system-06-warm-modern-manor",
+        "workflow": "veluce_six_product_cover_rotation_v1",
+        "product": "Complete Home Design System",
+        "cycle": 10,
+        "submission_date": "2026-12-11",
+        "status": "sent_buffer_confirmed",
+        "image_type": "owner-upload",
+        "image_dimensions": "1000x1500",
+        "image_filename": "complete-home-design-system-06-warm-modern-manor.jpg",
+        "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/complete-home-design-system-06-warm-modern-manor.jpg",
+        "hook": "Is your modern home full of beautiful but unrelated finishes?",
+        "title": "Warm Modern Home: Build a Palette That Connects Every Room",
+        "description": "Is your modern home full of beautiful but unrelated finishes? Make a whole-home palette and room-by-room decision list before another purchase. Explore Veluce Studio's Complete Home Design System to connect materials, layouts and lighting across rooms.",
+        "destination_url": "https://velucedesign.com/complete-home-design-system/",
+        "board": "2026 Warm Organic Home Aesthetic",
+        "board_service_id": "296815500381469139",
+        "buffer_post_id": "6b1b8b3a623bb285404bcda4",
+        "published_at": "2026-12-11",
+        "published_at_timestamp": "2026-12-11T05:33:47.917Z",
+        "pin_id": "296815431716705744",
+        "pin_url": "https://www.pinterest.com/pin/296815431716705744",
+        "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
+        "product_page_verified": true,
+        "independent_clickthrough_verified": false,
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint",
+          "Luxury Outdoor Room Planner",
+          "Designer Brief Builder",
+          "Luxury Lighting Formula",
+          "Room Procurement System",
+          "Complete Home Design System"
+        ],
+        "next_product": "Outdoor Lighting Blueprint"
       }
     ],
     "archived_history": [

@@ -5950,6 +5950,27 @@
       "submitted_at": "2026-12-10T08:35:40.593Z",
       "sent_at": "2026-12-10T08:35:40.300Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716700547"
+    },
+    {
+      "creative_id": "veluce-auto-20261211-5b88e40bd59a",
+      "workflow": "veluce_editorial",
+      "title": "How to Position Discreet Cameras Above a Modern Front Entrance",
+      "description": "Do both sides of your entrance appear in camera view? See Veluce's sightline guide. Evening exterior of stone-and-timber contemporary house with two visible eave cameras near front doors and warm illuminated approach. Check the angle beneath each eave against the doors, steps and walkway instead of.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-security-alt-08.jpg",
+      "destination_url": "https://velucedesign.com/article/discreet-security-cameras/",
+      "board_service_id": "296815500381471465",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-11",
+      "topic": "security-cameras",
+      "board_name": "Smart Home Security Systems",
+      "source_blob_sha": "5b88e40bd59ad6f488dfc6001aba3acf2ad12e7e",
+      "source_path": "assets/pinterest/home-security-alt-08.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-11T01:14:51.489Z",
+      "github_run_id": "48688468978"
     }
   ]
 }

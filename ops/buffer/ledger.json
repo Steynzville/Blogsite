@@ -5991,8 +5991,10 @@
       "source_path": "assets/pinterest-products/complete-home-design-system-06-warm-modern-manor.jpg",
       "hook": "Is your modern home full of beautiful but unrelated finishes?",
       "board_name": "2026 Warm Organic Home Aesthetic",
-      "status": "reserved",
-      "recorded_at": "2026-12-11T05:33:44.608Z"
+      "status": "buffer_submitted",
+      "recorded_at": "2026-12-11T05:33:44.608Z",
+      "buffer_post_id": "6b1b8b3a623bb285404bcda4",
+      "submitted_at": "2026-12-11T05:33:48.428Z"
     }
   ]
 }

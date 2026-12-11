@@ -3956,6 +3956,21 @@
       "board_id": "296815500381471465",
       "buffer_post_id": "6b1b4e8d898034b45229b79a",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716705964",
+      "pin_id": "296815431716705964",
+      "published_at": "2026-12-11T07:03:59.312Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/smart-access-control/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-01-welcome-entry.jpg",
+      "title": "Smart Front Door Ideas: Plan Access and the Arrival Route",
+      "description": "Could a smart doorbell miss the spot where visitors actually wait? See Veluce's smart-entry planning guide. Warm contemporary front entrance with a video doorbell, slim digital lock and softly lit planting. Compare the room's real needs, compatibility and everyday controls before choosing a system.",
+      "board": "Home Security Ideas & Setups",
+      "board_id": "296815500381472050",
+      "buffer_post_id": "6b1ba05d623bb2854051c45e",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

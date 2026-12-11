@@ -6007,7 +6007,7 @@
       "destination_url": "https://velucedesign.com/article/smart-access-control/",
       "board_service_id": "296815500381472050",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-12-11",
       "topic": "smart-access",
       "board_name": "Home Security Ideas & Setups",
@@ -6017,7 +6017,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-11T07:03:54.649Z",
-      "github_run_id": "48733207247"
+      "github_run_id": "48733207247",
+      "buffer_post_id": "6b1ba05d623bb2854051c45e",
+      "submitted_at": "2026-12-11T07:04:00.786Z"
     }
   ]
 }

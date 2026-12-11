@@ -6052,6 +6052,27 @@
       "submitted_at": "2026-12-11T09:00:55.663Z",
       "sent_at": "2026-12-11T09:00:55.028Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716706274"
+    },
+    {
+      "creative_id": "veluce-auto-20261211-1e4c3856cedb",
+      "workflow": "veluce_editorial",
+      "title": "How to Make a Straight Garden Walkway Feel Softer at Night",
+      "description": "Does your straight garden walkway feel too much like a runway at night? See Veluce's garden-pathway lighting guide. Long rectangular stepping-stone walkway lit by low-level bollards and surrounding garden planting. Compare path edges, steps and approaches to plan comfortable guidance after dark.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/garden-walkway-12.jpg",
+      "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "board_service_id": "296815500381477417",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-11",
+      "topic": "pathway-lighting",
+      "board_name": "Outdoor Lighting Ideas",
+      "source_blob_sha": "1e4c3856cedb24f78c5adbdd1059c46835818928",
+      "source_path": "assets/pinterest/garden-walkway-12.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-11T09:52:29.965Z",
+      "github_run_id": "48758182867"
     }
   ]
 }

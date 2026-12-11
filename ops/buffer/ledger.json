@@ -5975,6 +5975,24 @@
       "submitted_at": "2026-12-11T01:14:54.870Z",
       "sent_at": "2026-12-11T01:14:54.366Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716704569"
+    },
+    {
+      "creative_id": "veluce-product-complete-home-design-system-06-warm-modern-manor",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Complete Home Design System",
+      "title": "Warm Modern Home: Build a Palette That Connects Every Room",
+      "description": "Is your modern home full of beautiful but unrelated finishes? Make a whole-home palette and room-by-room decision list before another purchase. Explore Veluce Studio's Complete Home Design System to connect materials, layouts and lighting across rooms.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/complete-home-design-system-06-warm-modern-manor.jpg",
+      "destination_url": "https://velucedesign.com/complete-home-design-system/",
+      "board_service_id": "296815500381469139",
+      "publish_at": "now",
+      "local_date": "2026-12-11",
+      "source_blob_sha": "d5e00f666f5bd3014032c1130154bd0c6b670409",
+      "source_path": "assets/pinterest-products/complete-home-design-system-06-warm-modern-manor.jpg",
+      "hook": "Is your modern home full of beautiful but unrelated finishes?",
+      "board_name": "2026 Warm Organic Home Aesthetic",
+      "status": "reserved",
+      "recorded_at": "2026-12-11T05:33:44.608Z"
     }
   ]
 }

@@ -3971,6 +3971,21 @@
       "board_id": "296815500381472050",
       "buffer_post_id": "6b1ba05d623bb2854051c45e",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716706274",
+      "pin_id": "296815431716706274",
+      "published_at": "2026-12-11T09:00:55.028Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/outdoor-rugs-defy-elements/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-04-boho-rooftop-nook.jpg",
+      "title": "How to Choose a Rug for a Small Rooftop Patio Lounge",
+      "description": "Will a woven rug fit the rooftop seating zone without crowding its path? See Veluce's outdoor-rug sizing and material guide. Boho-style city rooftop lounge with timber sofa and chairs, circular rattan ottoman, natural woven-look rug and lanterns. Compare how this detail works with seating, the.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b1bbbc4e7ce130975e56e0c",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

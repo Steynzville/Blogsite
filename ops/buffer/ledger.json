@@ -6123,8 +6123,10 @@
       "source_path": "assets/pinterest-products/outdoor-lighting-blueprint-06-pergola-lighting.jpg",
       "hook": "Do your pergola lights illuminate dinner or just the roof above it?",
       "board_name": "Attainable Luxury Outdoor Lighting",
-      "status": "reserved",
-      "recorded_at": "2026-12-12T05:29:38.242Z"
+      "status": "buffer_submitted",
+      "recorded_at": "2026-12-12T05:29:38.242Z",
+      "buffer_post_id": "6b1cdbc4e4127730e1422a0d",
+      "submitted_at": "2026-12-12T05:29:42.787Z"
     }
   ]
 }

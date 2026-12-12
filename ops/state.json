@@ -4001,6 +4001,21 @@
       "board_id": "296815500381477417",
       "buffer_post_id": "6b1bc7e01b2fd3a98abc7457",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716710639",
+      "pin_id": "296815431716710639",
+      "published_at": "2026-12-12T01:16:25.435Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/luxury-interior-design-principles/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-18.jpg",
+      "title": "How to Make a Dining Room Feel Balanced Around a Central Table",
+      "description": "Does your dining table leave comfortable space to move around it? See Veluce's luxury interior-design guide. Oval timber and stone-look dining table with six upholstered chairs, long slender ceiling pendant and full-height windows. Explore how focal points, furniture scale and material balance.",
+      "board": "Modern Home Decor Ideas & Finds 🔥",
+      "board_id": "296815500381467884",
+      "buffer_post_id": "6b1ca068bc9ba00e323cd58d",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

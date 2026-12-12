@@ -4046,6 +4046,21 @@
       "board_id": "296815500381470714",
       "buffer_post_id": "6b1d10fbf30f22d706b8bdd8",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716712687",
+      "pin_id": "296815431716712687",
+      "published_at": "2026-12-12T10:19:03.271Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/discreet-security-cameras/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-security-alt-09.jpg",
+      "title": "How to Keep a Doorbell Camera Useful for Delivery Monitoring",
+      "description": "Will the doorbell camera see a package at your doorstep? See Veluce's camera-planning guide. Daytime black door with wall-mounted video doorbell and small cardboard parcel by welcome mat and flowering planter. Place the camera to capture the entry approach and likely delivery point without needless.",
+      "board": "Smart Home Security Systems",
+      "board_id": "296815500381471465",
+      "buffer_post_id": "6b1d1f96eb81417f37011ed1",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

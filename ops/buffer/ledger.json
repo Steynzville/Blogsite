@@ -6194,7 +6194,7 @@
       "destination_url": "https://velucedesign.com/article/discreet-security-cameras/",
       "board_service_id": "296815500381471465",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-12-12",
       "topic": "security-cameras",
       "board_name": "Smart Home Security Systems",
@@ -6206,7 +6206,9 @@
       "recorded_at": "2026-12-12T10:18:59.520Z",
       "github_run_id": "48962431239",
       "buffer_post_id": "6b1d1f96eb81417f37011ed1",
-      "submitted_at": "2026-12-12T10:19:04.352Z"
+      "submitted_at": "2026-12-12T10:19:04.352Z",
+      "sent_at": "2026-12-12T10:19:03.271Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716712687"
     }
   ]
 }

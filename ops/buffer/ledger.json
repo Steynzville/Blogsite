@@ -6129,6 +6129,27 @@
       "submitted_at": "2026-12-12T05:29:42.787Z",
       "sent_at": "2026-12-12T05:29:41.824Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716711454"
+    },
+    {
+      "creative_id": "veluce-auto-20261212-e152acea4435",
+      "workflow": "veluce_editorial",
+      "title": "How to Plan Nursery Smart Lighting Without Gadget Overload",
+      "description": "Will the nursery's night-time routine still work without the phone app? See Veluce's room-by-room smart-home planning guide. Neutral nursery with cot, gentle decorative wall lights, low side table and an illustrative connected-control screen. Compare the room's real needs, compatibility and.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-09-peaceful-nursery.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "board_service_id": "296815500381472108",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-12",
+      "topic": "smart-home-planning",
+      "board_name": "Smart Home Ideas & Gadgets 🔥",
+      "source_blob_sha": "e152acea4435ab30e8dc9a274c4044f087be1cdc",
+      "source_path": "assets/pinterest/smart-home-09-peaceful-nursery.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-12T07:00:37.222Z",
+      "github_run_id": "48944576590"
     }
   ]
 }

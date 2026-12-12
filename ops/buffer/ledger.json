@@ -6107,6 +6107,24 @@
       "submitted_at": "2026-12-12T01:16:25.774Z",
       "sent_at": "2026-12-12T01:16:25.435Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716710639"
+    },
+    {
+      "creative_id": "veluce-product-outdoor-lighting-blueprint-06-pergola-lighting",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Outdoor Lighting Blueprint",
+      "title": "Pergola Lighting Design: Layer Dining and Garden Glow",
+      "description": "Do your pergola lights illuminate dinner or just the roof above it? Balance task light over the table with warm accents in planting and paths. Explore Veluce Studio's Outdoor Lighting Blueprint to plan zones, reduce glare and choose fixtures with purpose.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/outdoor-lighting-blueprint-06-pergola-lighting.jpg",
+      "destination_url": "https://velucedesign.com/outdoor-lighting-blueprint/",
+      "board_service_id": "296815500381474397",
+      "publish_at": "now",
+      "local_date": "2026-12-12",
+      "source_blob_sha": "c93f262c21d5505909d1cda430758b299a5a386d",
+      "source_path": "assets/pinterest-products/outdoor-lighting-blueprint-06-pergola-lighting.jpg",
+      "hook": "Do your pergola lights illuminate dinner or just the roof above it?",
+      "board_name": "Attainable Luxury Outdoor Lighting",
+      "status": "reserved",
+      "recorded_at": "2026-12-12T05:29:38.242Z"
     }
   ]
 }

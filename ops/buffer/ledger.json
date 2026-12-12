@@ -6154,6 +6154,32 @@
       "submitted_at": "2026-12-12T07:00:42.140Z",
       "sent_at": "2026-12-12T07:00:41.423Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716712129"
+    },
+    {
+      "creative_id": "veluce-auto-20261212-171a154bdf7f",
+      "workflow": "veluce_editorial",
+      "title": "Small Baking Station: Keep the Counter Ready to Mix: Organize What You Use",
+      "description": "Can you roll dough and measure ingredients without clearing the whole countertop? See Veluce's kitchen-essentials and prep-zone guide. Flour jar, eggs, mixing bowl, rolling pin and wooden board form a sunlit kitchen baking station. See the practical storage and task-zone decisions behind this.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-05.jpg",
+      "destination_url": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "board_service_id": "296815500381470714",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-12",
+      "topic": "kitchen-essentials",
+      "board_name": "Kitchen Essentials & Must-Haves 🔥",
+      "suggested_section": {
+        "id": "3422804306357552576",
+        "name": "Everyday Kitchen Essentials"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "171a154bdf7f8df7639f33b5884fb63c62bfd9cd",
+      "source_path": "assets/pinterest/kitchen-essentials-05.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-12T09:16:41.383Z",
+      "github_run_id": "48956751957"
     }
   ]
 }

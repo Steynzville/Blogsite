@@ -4061,6 +4061,21 @@
       "board_id": "296815500381471465",
       "buffer_post_id": "6b1d1f96eb81417f37011ed1",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716715881",
+      "pin_id": "296815431716715881",
+      "published_at": "2026-12-12T23:47:24.530Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-in-layers-27.jpg",
+      "title": "How to Create Depth With Tree Uplights and Garden-Bed Lighting",
+      "description": "Can you see depth between the feature tree and the planting behind it? See Veluce's mature-tree uplighting guide. Spreading olive tree on a softly illuminated garden mound, ornamental grasses and warm background cypress lighting. Compare tree-up-lighting positions, bark texture and glare from the.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b1ddd072efac0defce5a7e0",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

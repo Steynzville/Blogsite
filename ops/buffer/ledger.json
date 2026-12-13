@@ -6316,6 +6316,27 @@
       "submitted_at": "2026-12-13T07:25:12.002Z",
       "sent_at": "2026-12-13T07:25:11.654Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716717223"
+    },
+    {
+      "creative_id": "veluce-auto-20261213-b3fd70110eb0",
+      "workflow": "veluce_editorial",
+      "title": "How to Plan Smart Entry Without Relying Only on an App",
+      "description": "Will your front door still be usable when the phone or Wi-Fi is unavailable? See Veluce's smart-entry planning guide. Modern dark front door with video doorbell and keypad smart lock, plus a phone showing an illustrative entry-control screen. Compare the room's real needs, compatibility and.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-01-welcoming-entry.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-access-control/",
+      "board_service_id": "296815500381472050",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-13",
+      "topic": "smart-access",
+      "board_name": "Home Security Ideas & Setups",
+      "source_blob_sha": "b3fd70110eb0c9f8a05b38b837addca4291097f9",
+      "source_path": "assets/pinterest/smart-home-01-welcoming-entry.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-13T08:12:20.669Z",
+      "github_run_id": "49085765390"
     }
   ]
 }

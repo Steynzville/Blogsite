@@ -4121,6 +4121,21 @@
       "board_id": "296815500381472050",
       "buffer_post_id": "6b1e5366bee0e9daaeca23c6",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716722185",
+      "pin_id": "296815431716722185",
+      "published_at": "2026-12-13T23:34:17.870Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/lantern-lit-olive-23.jpg",
+      "title": "Where Should Uplights Sit Around the Trunk of an Olive Tree?",
+      "description": "Are your olive-tree uplights too close to the trunk to show its shape? See Veluce's mature-tree uplighting guide. Close view of twisting olive trunk, low landscape uplighting, pebble ground cover and a metal garden lantern. Compare tree-up-lighting positions, bark texture and glare from the places.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b1f2b785764005428a940c1",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

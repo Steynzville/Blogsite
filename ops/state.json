@@ -4425,7 +4425,9 @@
         "verification_status": "Buffer authenticated metadata checked; SENT with sentAt/externalLink and exact destination match. Original image bytes matched GitHub blob; public HTTPS image/png at 1024x1536 verified. Live product page loaded. Independent Pinterest Visit Site check unavailable due prior browser denial.",
         "product_page_verified": true,
         "alt_text_saved": false,
-        "completed_products_this_cycle": ["Outdoor Lighting Blueprint"],
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
         "next_product": "Luxury Outdoor Room Planner"
       },
       {
@@ -4654,7 +4656,9 @@
         "verification_status": "Buffer sentAt/externalLink and exact destination confirmed; draft-first title/description/board/image checks passed. Public image/png retrieved at 1024x1536 and exact original Git blob matched. Product page HTTP 200. Independent Pinterest click-through unavailable.",
         "product_page_verified": true,
         "independent_clickthrough_verified": false,
-        "completed_products_this_cycle": ["Outdoor Lighting Blueprint"],
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
         "next_product": "Luxury Outdoor Room Planner"
       },
       {
@@ -4890,7 +4894,9 @@
         "verification_status": "Buffer sentAt/externalLink and exact destination confirmed; draft-first title/description/board/image checks passed. Public image/jpeg fully re-downloaded at 229211 bytes, SOI/EOI valid, PIL full decode at 1024x1536, SHA-256 1186f042d294aadded48e29f97a04eeaf84c7730ddbc3561f480ab742ed30e20, and fetched pixels visually inspected. Product page loaded and current 4-Axis Nightscape System content verified. Independent Pinterest click-through unavailable.",
         "product_page_verified": true,
         "independent_clickthrough_verified": false,
-        "completed_products_this_cycle": ["Outdoor Lighting Blueprint"],
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
         "next_product": "Luxury Outdoor Room Planner"
       },
       {
@@ -5106,7 +5112,9 @@
         "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
         "product_page_verified": true,
         "independent_clickthrough_verified": false,
-        "completed_products_this_cycle": ["Outdoor Lighting Blueprint"],
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
         "next_product": "Luxury Outdoor Room Planner"
       },
       {
@@ -5299,7 +5307,9 @@
         "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
         "product_page_verified": true,
         "independent_clickthrough_verified": false,
-        "completed_products_this_cycle": ["Outdoor Lighting Blueprint"],
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
         "next_product": "Luxury Outdoor Room Planner"
       },
       {
@@ -5492,7 +5502,9 @@
         "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
         "product_page_verified": true,
         "independent_clickthrough_verified": false,
-        "completed_products_this_cycle": ["Outdoor Lighting Blueprint"],
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
         "next_product": "Luxury Outdoor Room Planner"
       },
       {
@@ -5685,7 +5697,9 @@
         "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
         "product_page_verified": true,
         "independent_clickthrough_verified": false,
-        "completed_products_this_cycle": ["Outdoor Lighting Blueprint"],
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
         "next_product": "Luxury Outdoor Room Planner"
       },
       {
@@ -5878,7 +5892,9 @@
         "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
         "product_page_verified": true,
         "independent_clickthrough_verified": false,
-        "completed_products_this_cycle": ["Outdoor Lighting Blueprint"],
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
         "next_product": "Luxury Outdoor Room Planner"
       },
       {
@@ -6071,7 +6087,9 @@
         "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
         "product_page_verified": true,
         "independent_clickthrough_verified": false,
-        "completed_products_this_cycle": ["Outdoor Lighting Blueprint"],
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint"
+        ],
         "next_product": "Luxury Outdoor Room Planner"
       },
       {
@@ -6335,7 +6353,9 @@
         "selectionReason": "Two exact mature-tree Pins produced five native outbound clicks in the completed 14-20 November window, while GA4 showed mixed destination engagement. The article still used universal fixture counts, distances, angles and runtime promises, framed solar as the default and retained old product placements outside the catalogue approved for automated refreshes.",
         "affiliateMonetisation": {
           "contextualPlacementsAdded": 1,
-          "products": ["RGBW landscape spotlight (rgbw-landscape-spotlight)"],
+          "products": [
+            "RGBW landscape spotlight (rgbw-landscape-spotlight)"
+          ],
           "approvedInventoryUsed": true,
           "disclosureConfirmed": true,
           "complementaryRoles": true
@@ -7392,7 +7412,10 @@
           "Removed misleading fuel-specific BTU claims; updated metadata and buying advice"
         ],
         "affiliateMonetisation": {
-          "existingShortlinksRetained": ["fire-pit-cover", "fire-glass"],
+          "existingShortlinksRetained": [
+            "fire-pit-cover",
+            "fire-glass"
+          ],
           "exactExistingLinksPreserved": true,
           "independentProductEligibilityOrCommissionVerification": false,
           "disclosureConfirmedByBuildValidation": true,
@@ -7823,7 +7846,11 @@
         },
         "affiliateMonetisation": {
           "approvedExistingLinksRetained": 3,
-          "categories": ["motion night light", "picture light", "smart dimmer"],
+          "categories": [
+            "motion night light",
+            "picture light",
+            "smart dimmer"
+          ],
           "disclosureConfirmed": true,
           "complementaryVeluceProduct": "Luxury Lighting Formula"
         },
@@ -7907,7 +7934,11 @@
       },
       "affiliateMonetisation": {
         "approvedExistingLinksRetained": 3,
-        "categories": ["microfiber cloths", "silicone trivet", "stone cleaner"],
+        "categories": [
+          "microfiber cloths",
+          "silicone trivet",
+          "stone cleaner"
+        ],
         "disclosureConfirmed": true,
         "complementaryVeluceProduct": "Room Procurement System"
       },
@@ -7935,7 +7966,11 @@
         "layered-lighting-bedroom",
         "natural-stone-materials"
       ],
-      "prNumbers": [65, 67, 68],
+      "prNumbers": [
+        65,
+        67,
+        68
+      ],
       "mergeCommits": [
         "bdc5e453a96c3b7f98bb1a050b2419b32218b1c5",
         "c63a6a000f93feea7b799da198b7f3446b2aece3",

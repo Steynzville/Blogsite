@@ -4076,6 +4076,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b1ddd072efac0defce5a7e0",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716716972",
+      "pin_id": "296815431716716972",
+      "published_at": "2026-12-13T05:34:42.845Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/luxury-interior-design-principles/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-19.jpg",
+      "title": "What to Consider When Layering Lighting Over a Dining Table",
+      "description": "Does your dining pendant light the table without causing glare? See Veluce's luxury interior-design guide. Round stone-look dining table surrounded by cream chairs beneath a crystal-style ring chandelier, beside warm built-in shelving. Explore how focal points, furniture scale and material balance.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b1e2e71cc218f1d97875503",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

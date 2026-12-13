@@ -6271,7 +6271,7 @@
       "destination_url": "https://velucedesign.com/article/luxury-interior-design-principles/",
       "board_service_id": "296815500381469139",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-12-13",
       "topic": "interior-design",
       "board_name": "2026 Warm Organic Home Aesthetic",
@@ -6288,7 +6288,9 @@
       "recorded_at": "2026-12-13T05:34:39.718Z",
       "github_run_id": "49072282475",
       "buffer_post_id": "6b1e2e71cc218f1d97875503",
-      "submitted_at": "2026-12-13T05:34:43.205Z"
+      "submitted_at": "2026-12-13T05:34:43.205Z",
+      "sent_at": "2026-12-13T05:34:42.845Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716716972"
     }
   ]
 }

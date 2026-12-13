@@ -6291,6 +6291,27 @@
       "submitted_at": "2026-12-13T05:34:43.205Z",
       "sent_at": "2026-12-13T05:34:42.845Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716716972"
+    },
+    {
+      "creative_id": "veluce-auto-20261213-f5c63d1510d3",
+      "workflow": "veluce_editorial",
+      "title": "How to Combine Lanterns and String Lights on a Covered Patio",
+      "description": "Can lanterns and string lights make a covered patio usable after dark? Explore Veluce's layered pergola-lighting guide. Vine-covered timber courtyard roof over cream sofa and round table, suspended string lights, lanterns and olive trees at twilight. Compare how this detail works with seating, the.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-10-covered-courtyard-lanterns.jpg",
+      "destination_url": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
+      "board_service_id": "296815500381477417",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-13",
+      "topic": "pergola",
+      "board_name": "Outdoor Lighting Ideas",
+      "source_blob_sha": "f5c63d1510d3e49b75ccdafb61a772f2c25b3087",
+      "source_path": "assets/pinterest/patio-10-covered-courtyard-lanterns.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-13T07:25:08.504Z",
+      "github_run_id": "49081648911"
     }
   ]
 }

@@ -4115,11 +4115,12 @@
   },
   "veluce_six_product_cover_rotation_v1": {
     "cycle": 11,
-    "last_product": "Outdoor Lighting Blueprint",
+    "last_product": "Luxury Outdoor Room Planner",
     "completed_products": [
-      "Outdoor Lighting Blueprint"
+      "Outdoor Lighting Blueprint",
+      "Luxury Outdoor Room Planner"
     ],
-    "next_product": "Luxury Outdoor Room Planner",
+    "next_product": "Designer Brief Builder",
     "history": [
       {
         "product": "Outdoor Lighting Blueprint",
@@ -6090,6 +6091,37 @@
           "Outdoor Lighting Blueprint"
         ],
         "next_product": "Luxury Outdoor Room Planner"
+      },
+      {
+        "creative_id": "veluce-product-luxury-outdoor-room-planner-06-lakeside-terrace",
+        "workflow": "veluce_six_product_cover_rotation_v1",
+        "product": "Luxury Outdoor Room Planner",
+        "cycle": 11,
+        "submission_date": "2026-12-13",
+        "status": "sent_buffer_confirmed",
+        "image_type": "owner-upload",
+        "image_dimensions": "1000x1500",
+        "image_filename": "luxury-outdoor-room-planner-06-lakeside-terrace.jpg",
+        "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/luxury-outdoor-room-planner-06-lakeside-terrace.jpg",
+        "hook": "Does your terrace seating capture the view without blocking movement?",
+        "title": "Lakeside Terrace Design: Plan Seating for Views and Flow",
+        "description": "Does your terrace seating capture the view without blocking movement? Test lounge placement against exits, steps and the landscape focal point. Explore Veluce Studio's Luxury Outdoor Room Planner to measure furniture zones, circulation and outdoor-room flow.",
+        "destination_url": "https://velucedesign.com/luxury-outdoor-room-planner/",
+        "board": "Garden & Patio Ideas & Finds 🔥",
+        "board_service_id": "296815500381471065",
+        "buffer_post_id": "6b1e196a4e5641fbcc9d2095",
+        "published_at": "2026-12-13",
+        "published_at_timestamp": "2026-12-13T04:04:59.900Z",
+        "pin_id": "296815431716716667",
+        "pin_url": "https://www.pinterest.com/pin/296815431716716667",
+        "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
+        "product_page_verified": true,
+        "independent_clickthrough_verified": false,
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint",
+          "Luxury Outdoor Room Planner"
+        ],
+        "next_product": "Designer Brief Builder"
       }
     ],
     "archived_history": [

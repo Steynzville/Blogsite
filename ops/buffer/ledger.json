@@ -6423,6 +6423,32 @@
       "submitted_at": "2026-12-14T04:56:49.271Z",
       "sent_at": "2026-12-14T04:56:48.910Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716723707"
+    },
+    {
+      "creative_id": "veluce-auto-20261214-0e97ae520d37",
+      "workflow": "veluce_editorial",
+      "title": "How to Mix Wood and Stone in a Modern Dining Room",
+      "description": "Do the dining room's timber and stone finishes feel intentional? See Veluce's luxury interior-design guide. Large round dark timber dining table with light upholstered chairs, double-layered ring chandelier and warm timber shelving. Explore how focal points, furniture scale and material balance.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-20.jpg",
+      "destination_url": "https://velucedesign.com/article/luxury-interior-design-principles/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-14",
+      "topic": "interior-design",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "5489165536610818379",
+        "name": "Luxury Modern Interior Design"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "0e97ae520d37457d77a2dc8b0012cd54c44bb9dc",
+      "source_path": "assets/pinterest/luxury-interior-20.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-14T07:31:28.448Z",
+      "github_run_id": "49235894523"
     }
   ]
 }

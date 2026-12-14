@@ -6453,6 +6453,27 @@
       "submitted_at": "2026-12-14T07:31:33.623Z",
       "sent_at": "2026-12-14T07:31:32.237Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716724082"
+    },
+    {
+      "creative_id": "veluce-auto-20261214-b2fe67c39896",
+      "workflow": "veluce_editorial",
+      "title": "Where Should Entry-Step Lighting Go Before You Choose Fixtures?",
+      "description": "Can you see the entry steps without a harsh fixture at eye level? See Veluce's garden-pathway lighting guide. Modern home entry with floating stone steps, warm integrated lighting and illuminated trees. Compare path edges, steps and approaches to plan comfortable guidance after dark.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/home-entry-14.jpg",
+      "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "board_service_id": "296815500381477417",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-14",
+      "topic": "pathway-lighting",
+      "board_name": "Outdoor Lighting Ideas",
+      "source_blob_sha": "b2fe67c39896f74fb986439e3c510f04efa0ece1",
+      "source_path": "assets/pinterest/home-entry-14.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-14T08:46:10.274Z",
+      "github_run_id": "49247250660"
     }
   ]
 }

@@ -6371,6 +6371,24 @@
       "submitted_at": "2026-12-13T23:34:18.985Z",
       "sent_at": "2026-12-13T23:34:17.870Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716722185"
+    },
+    {
+      "creative_id": "veluce-product-designer-brief-builder-06-minimal-editorial-studio",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Designer Brief Builder",
+      "title": "How to Write a Minimal Interior Design Brief That Actually Works",
+      "description": "Could a simpler brief help you avoid vague design decisions? List the room's purpose, constraints and evidence needed to approve each selection. Explore Veluce Studio's Designer Brief Builder to organise room requirements, priorities, references and measurements.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/designer-brief-builder-06-minimal-editorial-studio.jpg",
+      "destination_url": "https://velucedesign.com/designer-brief-builder/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "local_date": "2026-12-14",
+      "source_blob_sha": "d1b186b868bebab902e765d676a0bdf74c1641d9",
+      "source_path": "assets/pinterest-products/designer-brief-builder-06-minimal-editorial-studio.jpg",
+      "hook": "Could a simpler brief help you avoid vague design decisions?",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "status": "reserved",
+      "recorded_at": "2026-12-14T03:31:30.597Z"
     }
   ]
 }

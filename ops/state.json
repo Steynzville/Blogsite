@@ -4136,6 +4136,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b1f2b785764005428a940c1",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716723707",
+      "pin_id": "296815431716723707",
+      "published_at": "2026-12-14T04:56:48.910Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-07-minimal-courtyard.jpg",
+      "title": "How to Make a Minimal Fire-Pit Courtyard Feel Inviting",
+      "description": "Does a minimal courtyard still feel inviting once the fire is off? See Veluce's fire-pit layout guide. Pale stone seating around a square fire feature with illuminated bench base and dark reflecting water. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b1f770f409ff95798b0903a",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

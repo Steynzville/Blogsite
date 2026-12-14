@@ -6387,8 +6387,10 @@
       "source_path": "assets/pinterest-products/designer-brief-builder-06-minimal-editorial-studio.jpg",
       "hook": "Could a simpler brief help you avoid vague design decisions?",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
-      "status": "reserved",
-      "recorded_at": "2026-12-14T03:31:30.597Z"
+      "status": "buffer_submitted",
+      "recorded_at": "2026-12-14T03:31:30.597Z",
+      "buffer_post_id": "6b1f63155764005428b8b94d",
+      "submitted_at": "2026-12-14T03:31:34.663Z"
     }
   ]
 }

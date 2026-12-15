@@ -4226,6 +4226,21 @@
       "board_id": "296815500381470701",
       "buffer_post_id": "6b2144ca994ccb7881784ba9",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716732439",
+      "pin_id": "296815431716732439",
+      "published_at": "2026-12-15T14:49:48.450Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/let-the-garden-glow-16.jpg",
+      "title": "How to Layer Tree Uplighting With a Curved Garden Border",
+      "description": "Do the tree uplights and curved border lights have different jobs? See Veluce's mature-tree uplighting guide. Spreading olive tree with illuminated canopy and softly glowing curve around a lawn and planted flower bed at dusk. Compare tree-up-lighting positions, bark texture and glare from the.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b21538b844a1085c3b0049e",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

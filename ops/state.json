@@ -4235,13 +4235,14 @@
   },
   "veluce_six_product_cover_rotation_v1": {
     "cycle": 11,
-    "last_product": "Designer Brief Builder",
+    "last_product": "Luxury Lighting Formula",
     "completed_products": [
       "Outdoor Lighting Blueprint",
       "Luxury Outdoor Room Planner",
-      "Designer Brief Builder"
+      "Designer Brief Builder",
+      "Luxury Lighting Formula"
     ],
-    "next_product": "Luxury Lighting Formula",
+    "next_product": "Room Procurement System",
     "history": [
       {
         "product": "Outdoor Lighting Blueprint",
@@ -6275,6 +6276,39 @@
           "Designer Brief Builder"
         ],
         "next_product": "Luxury Lighting Formula"
+      },
+      {
+        "creative_id": "veluce-product-luxury-lighting-formula-06-alabaster-dining-room",
+        "workflow": "veluce_six_product_cover_rotation_v1",
+        "product": "Luxury Lighting Formula",
+        "cycle": 11,
+        "submission_date": "2026-12-15",
+        "status": "sent_buffer_confirmed",
+        "image_type": "owner-upload",
+        "image_dimensions": "1000x1500",
+        "image_filename": "luxury-lighting-formula-06-alabaster-dining-room.jpg",
+        "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/luxury-lighting-formula-06-alabaster-dining-room.jpg",
+        "hook": "Is your dining light doing too many jobs at once?",
+        "title": "Layered Dining Lighting: Avoid One Overbright Centrepiece",
+        "description": "Is your dining light doing too many jobs at once? Give the tabletop useful light and let indirect layers define the rest of the room. Explore Veluce Studio's Luxury Lighting Formula to balance ambient, task and accent lighting.",
+        "destination_url": "https://velucedesign.com/luxury-lighting-formula/",
+        "board": "Modern Home Decor Ideas & Finds 🔥",
+        "board_service_id": "296815500381467884",
+        "buffer_post_id": "6b210c8bafd874d9d05b7991",
+        "published_at": "2026-12-15",
+        "published_at_timestamp": "2026-12-15T09:46:52.193Z",
+        "pin_id": "296815431716731103",
+        "pin_url": "https://www.pinterest.com/pin/296815431716731103",
+        "verification_status": "Buffer sentAt and Pinterest externalLink confirmed, exact product URL, title, board, and one image verified",
+        "product_page_verified": true,
+        "independent_clickthrough_verified": false,
+        "completed_products_this_cycle": [
+          "Outdoor Lighting Blueprint",
+          "Luxury Outdoor Room Planner",
+          "Designer Brief Builder",
+          "Luxury Lighting Formula"
+        ],
+        "next_product": "Room Procurement System"
       }
     ],
     "archived_history": [

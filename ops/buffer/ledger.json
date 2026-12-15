@@ -6488,7 +6488,7 @@
       "destination_url": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
       "board_service_id": "296815500381469139",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-12-15",
       "topic": "pergola",
       "board_name": "2026 Warm Organic Home Aesthetic",
@@ -6503,7 +6503,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-15T04:39:12.073Z",
-      "github_run_id": "49464669896"
+      "github_run_id": "49464669896",
+      "buffer_post_id": "6b20c47256bbeac7780763d9",
+      "submitted_at": "2026-12-15T04:39:14.983Z"
     }
   ]
 }

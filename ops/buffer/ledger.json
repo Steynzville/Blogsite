@@ -6524,8 +6524,10 @@
       "source_path": "assets/pinterest-products/luxury-lighting-formula-06-alabaster-dining-room.jpg",
       "hook": "Is your dining light doing too many jobs at once?",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
-      "status": "reserved",
-      "recorded_at": "2026-12-15T09:46:49.091Z"
+      "status": "buffer_submitted",
+      "recorded_at": "2026-12-15T09:46:49.091Z",
+      "buffer_post_id": "6b210c8bafd874d9d05b7991",
+      "submitted_at": "2026-12-15T09:46:51.523Z"
     }
   ]
 }

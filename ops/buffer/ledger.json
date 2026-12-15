@@ -6478,6 +6478,32 @@
       "submitted_at": "2026-12-14T08:46:14.157Z",
       "sent_at": "2026-12-14T08:46:13.805Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716724277"
+    },
+    {
+      "creative_id": "veluce-auto-20261215-375753fe0851",
+      "workflow": "veluce_editorial",
+      "title": "How to Layer Pendant Lighting Under a Coastal Pergola",
+      "description": "Are woven pendants enough to light a coastal pergola once daylight fades? Explore Veluce's layered pergola-lighting guide. Bright coastal pergola with pale timber slats, woven pendant lanterns, white lounge seating, gauzy curtains and sea view. Compare how this detail works with seating, the.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-05-coastal-pergola.jpg",
+      "destination_url": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
+      "board_service_id": "296815500381469139",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-15",
+      "topic": "pergola",
+      "board_name": "2026 Warm Organic Home Aesthetic",
+      "suggested_section": {
+        "id": "3487152833194786112",
+        "name": "Architectural Lighting & Outdoor Glow"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "375753fe0851ee38742f23f78b2c7e39472985e8",
+      "source_path": "assets/pinterest/patio-decor-05-coastal-pergola.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-15T04:39:12.073Z",
+      "github_run_id": "49464669896"
     }
   ]
 }

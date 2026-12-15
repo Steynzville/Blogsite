@@ -6508,6 +6508,24 @@
       "submitted_at": "2026-12-15T04:39:14.983Z",
       "sent_at": "2026-12-15T04:39:15.660Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716730287"
+    },
+    {
+      "creative_id": "veluce-product-luxury-lighting-formula-06-alabaster-dining-room",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "product": "Luxury Lighting Formula",
+      "title": "Layered Dining Lighting: Avoid One Overbright Centrepiece",
+      "description": "Is your dining light doing too many jobs at once? Give the tabletop useful light and let indirect layers define the rest of the room. Explore Veluce Studio's Luxury Lighting Formula to balance ambient, task and accent lighting.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest-products/luxury-lighting-formula-06-alabaster-dining-room.jpg",
+      "destination_url": "https://velucedesign.com/luxury-lighting-formula/",
+      "board_service_id": "296815500381467884",
+      "publish_at": "now",
+      "local_date": "2026-12-15",
+      "source_blob_sha": "09590a88c61b6f461275fd80decd07f8458e0f01",
+      "source_path": "assets/pinterest-products/luxury-lighting-formula-06-alabaster-dining-room.jpg",
+      "hook": "Is your dining light doing too many jobs at once?",
+      "board_name": "Modern Home Decor Ideas & Finds 🔥",
+      "status": "reserved",
+      "recorded_at": "2026-12-15T09:46:49.091Z"
     }
   ]
 }

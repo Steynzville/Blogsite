@@ -6530,6 +6530,32 @@
       "submitted_at": "2026-12-15T09:46:51.523Z",
       "sent_at": "2026-12-15T09:46:52.193Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716731103"
+    },
+    {
+      "creative_id": "veluce-auto-20261215-005e4368a9af",
+      "workflow": "veluce_editorial",
+      "title": "How to Zone a Mediterranean Courtyard for Lounging and Dining",
+      "description": "Can one courtyard hold both a sofa lounge and dining table without crowding? Read Veluce's patio furniture-layout guide. Mediterranean stone courtyard with striped outdoor sofa, rustic coffee table, small dining table, olive tree and flowering bougainvillea. Compare how this detail works with.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-01-olive-courtyard.jpg",
+      "destination_url": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "board_service_id": "296815500381471065",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-15",
+      "topic": "garden-patio-layout",
+      "board_name": "Garden & Patio Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "3423684660299283840",
+        "name": "Outdoor Living Spaces"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "005e4368a9afeeeeffef436161ab0be3260b73cc",
+      "source_path": "assets/pinterest/patio-decor-01-olive-courtyard.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-15T11:19:01.459Z",
+      "github_run_id": "49527874892"
     }
   ]
 }

@@ -6615,6 +6615,27 @@
       "submitted_at": "2026-12-15T14:49:47.657Z",
       "sent_at": "2026-12-15T14:49:48.450Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716732439"
+    },
+    {
+      "creative_id": "veluce-auto-20261216-0aeea2de3ffe",
+      "workflow": "veluce_editorial",
+      "title": "Voice Assistant Dining Room: Which Tasks Are Worth Automating?",
+      "description": "Could one dependable dinner-lighting routine be more useful than more voice commands? See Veluce's room-by-room smart-home planning guide. Elegant dining room with warm pendants, plants, small voice assistant and phone dashboard on a sideboard. Compare the room's real needs, compatibility and.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-10-voice-assistant-dining.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "board_service_id": "296815500381472108",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-16",
+      "topic": "smart-home-planning",
+      "board_name": "Smart Home Ideas & Gadgets 🔥",
+      "source_blob_sha": "0aeea2de3ffe6fcd2c860ba03c8d4a44b8073908",
+      "source_path": "assets/pinterest/smart-home-10-voice-assistant-dining.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-15T23:59:15.360Z",
+      "github_run_id": "49678995373"
     }
   ]
 }

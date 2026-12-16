@@ -6695,6 +6695,27 @@
       "submitted_at": "2026-12-16T06:56:53.857Z",
       "sent_at": "2026-12-16T06:56:54.423Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716736596"
+    },
+    {
+      "creative_id": "veluce-auto-20261216-69cb3d0277e4",
+      "workflow": "veluce_editorial",
+      "title": "Smart Front Entrance Planning: Check Locks and Doorbell Sightlines",
+      "description": "Can visitors reach your smart entry controls without standing outside camera view? See Veluce's smart-entry planning guide. Contemporary front door at dusk with video doorbell, slim lock, warm lights and a mobile lock-control illustration. Compare the room's real needs, compatibility and everyday.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-pinterest-01-entryway.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-access-control/",
+      "board_service_id": "296815500381472108",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-16",
+      "topic": "smart-access",
+      "board_name": "Smart Home Ideas & Gadgets 🔥",
+      "source_blob_sha": "69cb3d0277e4ebc0d14b84b7a451b61b779ccdd9",
+      "source_path": "assets/pinterest/smart-home-pinterest-01-entryway.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-16T08:25:08.961Z",
+      "github_run_id": "49752997893"
     }
   ]
 }

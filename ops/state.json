@@ -4256,6 +4256,21 @@
       "board_id": "296815500381472108",
       "buffer_post_id": "6b21d45596e59724dcbd1602",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716735835",
+      "pin_id": "296815431716735835",
+      "published_at": "2026-12-16T03:32:04.807Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-01-urban-balcony-twilight.jpg",
+      "title": "How to Arrange Bistro Seating on a Plant-Filled City Balcony",
+      "description": "Does this compact bistro arrangement leave a clear route to the balcony door? Read Veluce's patio furniture-layout guide. Urban balcony at blue hour with small black bistro table, two folding chairs, hanging flowers, lanterns and city skyline. Compare how this detail works with seating, the walking.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b2206333bd148c2c9a6b57f",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

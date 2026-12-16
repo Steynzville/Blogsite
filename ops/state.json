@@ -4301,6 +4301,21 @@
       "board_id": "296815500381472108",
       "buffer_post_id": "6b224ae6c59c0f0fa90f973e",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716740471",
+      "pin_id": "296815431716740471",
+      "published_at": "2026-12-16T22:08:24.847Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-08-garden-path.jpg",
+      "title": "How to Design the Walkway Leading to a Garden Fire Pit",
+      "description": "Can guests find the garden fire pit along a clear, softly lit route? See Veluce's fire-pit layout guide. Curved steps and warm path lighting leading to a round fire bowl in a planted conversation nook. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b230bd755ab2eb5f022d36f",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

@@ -6730,7 +6730,7 @@
       "destination_url": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
       "board_service_id": "296815500381469139",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-12-17",
       "topic": "fire-pit",
       "board_name": "2026 Warm Organic Home Aesthetic",
@@ -6747,7 +6747,9 @@
       "recorded_at": "2026-12-16T22:08:21.137Z",
       "github_run_id": "49917060319",
       "buffer_post_id": "6b230bd755ab2eb5f022d36f",
-      "submitted_at": "2026-12-16T22:08:23.853Z"
+      "submitted_at": "2026-12-16T22:08:23.853Z",
+      "sent_at": "2026-12-16T22:08:24.847Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716740471"
     }
   ]
 }

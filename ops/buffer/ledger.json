@@ -6640,6 +6640,32 @@
       "submitted_at": "2026-12-15T23:59:18.212Z",
       "sent_at": "2026-12-15T23:59:19.555Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716735264"
+    },
+    {
+      "creative_id": "veluce-auto-20261216-f5191d4471f5",
+      "workflow": "veluce_editorial",
+      "title": "How to Arrange Bistro Seating on a Plant-Filled City Balcony",
+      "description": "Does this compact bistro arrangement leave a clear route to the balcony door? Read Veluce's patio furniture-layout guide. Urban balcony at blue hour with small black bistro table, two folding chairs, hanging flowers, lanterns and city skyline. Compare how this detail works with seating, the walking.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-01-urban-balcony-twilight.jpg",
+      "destination_url": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "board_service_id": "296815500381471065",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-16",
+      "topic": "garden-patio-layout",
+      "board_name": "Garden & Patio Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "3423684660299283840",
+        "name": "Outdoor Living Spaces"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "f5191d4471f579fe532418e64a7c63a5473245cb",
+      "source_path": "assets/pinterest/patio-decor-01-urban-balcony-twilight.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-16T03:32:00.824Z",
+      "github_run_id": "49710732795"
     }
   ]
 }

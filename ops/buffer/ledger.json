@@ -6750,6 +6750,32 @@
       "submitted_at": "2026-12-16T22:08:23.853Z",
       "sent_at": "2026-12-16T22:08:24.847Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716740471"
+    },
+    {
+      "creative_id": "veluce-auto-20261217-69d845d6ae70",
+      "workflow": "veluce_editorial",
+      "title": "How to Choose a Rug That Fits Coastal Veranda Seating",
+      "description": "Will this natural-look patio rug suit the weather exposure on a coastal veranda? See Veluce's outdoor-rug sizing and material guide. Pale coastal veranda with blue-striped outdoor sofa, wicker accent pieces, woven flatweave-look rug and ocean view under a white pergola. Compare how this detail.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-05-coastal-blue-veranda.jpg",
+      "destination_url": "https://velucedesign.com/article/outdoor-rugs-defy-elements/",
+      "board_service_id": "296815500381471065",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-17",
+      "topic": "outdoor-rugs",
+      "board_name": "Garden & Patio Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "3498557460711772992",
+        "name": "Garden & Patio Decor"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "69d845d6ae7002354e2265fac732bde7d2b33a40",
+      "source_path": "assets/pinterest/patio-decor-05-coastal-blue-veranda.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-16T23:52:32.875Z",
+      "github_run_id": "49935770455"
     }
   ]
 }

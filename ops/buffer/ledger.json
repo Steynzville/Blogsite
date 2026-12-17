@@ -6780,6 +6780,32 @@
       "submitted_at": "2026-12-16T23:52:35.553Z",
       "sent_at": "2026-12-16T23:52:36.179Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716741139"
+    },
+    {
+      "creative_id": "veluce-auto-20261217-bab528ef7f21",
+      "workflow": "veluce_editorial",
+      "title": "Kitchen Sink Organization: Keep the Wash Zone Clear: Organize What You Use",
+      "description": "Is your sink-side storage blocking the space you need for washing up? See Veluce's kitchen-essentials and prep-zone guide. Warm kitchen sink with bronze faucet, neatly folded towel, ceramic crock, open shelves and potted herbs. See the practical storage and task-zone decisions behind this kitchen.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-06.jpg",
+      "destination_url": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "board_service_id": "296815500381470714",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-17",
+      "topic": "kitchen-essentials",
+      "board_name": "Kitchen Essentials & Must-Haves 🔥",
+      "suggested_section": {
+        "id": "3422804306357552576",
+        "name": "Everyday Kitchen Essentials"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "bab528ef7f218fface020f486f1bf7d190dbbdf1",
+      "source_path": "assets/pinterest/kitchen-essentials-06.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-17T01:06:01.135Z",
+      "github_run_id": "49947449599"
     }
   ]
 }

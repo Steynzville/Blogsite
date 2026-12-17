@@ -6840,6 +6840,27 @@
       "submitted_at": "2026-12-17T10:44:11.523Z",
       "sent_at": "2026-12-17T10:44:12.396Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716743724"
+    },
+    {
+      "creative_id": "veluce-auto-20261218-b83f7390b495",
+      "workflow": "veluce_editorial",
+      "title": "Garden Security Camera Placement: Check the Arrival View",
+      "description": "Does the garden camera see the entrance or mostly the landscaping? See Veluce's discreet-camera placement guide. Contemporary evening entry garden with visible soffit camera, wall lights and a phone previewing the approach. Compare the room's real needs, compatibility and everyday controls before.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-07-garden-security.jpg",
+      "destination_url": "https://velucedesign.com/article/discreet-security-cameras/",
+      "board_service_id": "296815500381471465",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-18",
+      "topic": "security-cameras",
+      "board_name": "Smart Home Security Systems",
+      "source_blob_sha": "b83f7390b4952b688acd44ce180f2a833072a749",
+      "source_path": "assets/pinterest/smart-home-07-garden-security.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-17T23:06:32.484Z",
+      "github_run_id": "50179618053"
     }
   ]
 }

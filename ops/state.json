@@ -4346,6 +4346,21 @@
       "board_id": "296815500381470714",
       "buffer_post_id": "6b23357b5124c03760f39241",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716743724",
+      "pin_id": "296815431716743724",
+      "published_at": "2026-12-17T10:44:12.396Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-06-garden-dining-pergola.jpg",
+      "title": "How to Light a Pergola Dining Table Without Losing Garden Atmosphere",
+      "description": "Do the pergola string lights illuminate the dining table or just the vines? Explore Veluce's layered pergola-lighting guide. Flower-covered garden dining pergola with string lights, wooden dining table, woven armchairs and glowing evening lanterns. Compare how this detail works with seating, the.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b23bcfb8ac6840cdb168f07",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

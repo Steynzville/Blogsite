@@ -6820,7 +6820,7 @@
       "destination_url": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
       "board_service_id": "296815500381474397",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-12-17",
       "topic": "pergola",
       "board_name": "Attainable Luxury Outdoor Lighting",
@@ -6837,7 +6837,9 @@
       "recorded_at": "2026-12-17T10:44:09.261Z",
       "github_run_id": "50034420846",
       "buffer_post_id": "6b23bcfb8ac6840cdb168f07",
-      "submitted_at": "2026-12-17T10:44:11.523Z"
+      "submitted_at": "2026-12-17T10:44:11.523Z",
+      "sent_at": "2026-12-17T10:44:12.396Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716743724"
     }
   ]
 }

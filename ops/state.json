@@ -4376,6 +4376,21 @@
       "board_id": "296815500381471465",
       "buffer_post_id": "6b246afa4487d8c9690786bd",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716749744",
+      "pin_id": "296815431716749744",
+      "published_at": "2026-12-18T10:15:39.816Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/outdoor-rugs-defy-elements/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-08-desert-modern-patio.jpg",
+      "title": "How to Choose an Outdoor Rug for a Desert-Inspired Patio",
+      "description": "Will the pale woven-look rug suit this exposed stone patio surface? See Veluce's outdoor-rug sizing and material guide. Desert-modern covered terrace with pale sofa, terracotta cushions, woven pendant lights, broad natural-look rug and cactus landscaping. Compare how this detail works with seating.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b2507ca528dc8e76845a505",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

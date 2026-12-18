@@ -4406,6 +4406,21 @@
       "board_id": "296815500381477417",
       "buffer_post_id": "6b25474a02443b01c3e95ad0",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716751717",
+      "pin_id": "296815431716751717",
+      "published_at": "2026-12-18T18:44:43.262Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-pinterest-03-kitchen.jpg",
+      "title": "Connected Kitchen Essentials: Do Smart Screens Improve the Routine?",
+      "description": "Does a connected kitchen screen help the cook or distract from preparation? See Veluce's room-by-room smart-home planning guide. Bright timber and cream kitchen with integrated appliance display, smart speaker and phone scene controls. Compare the room's real needs, compatibility and everyday.",
+      "board": "Smart Home Ideas & Gadgets 🔥",
+      "board_id": "296815500381472108",
+      "buffer_post_id": "6b257f19e7c97fdf6b2aa549",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

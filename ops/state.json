@@ -4391,6 +4391,21 @@
       "board_id": "296815500381471065",
       "buffer_post_id": "6b2507ca528dc8e76845a505",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716750726",
+      "pin_id": "296815431716750726",
+      "published_at": "2026-12-18T14:51:46.468Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/japanese-maple-retreat-12.jpg",
+      "title": "How to Light a Courtyard Walkway Without Overpowering a Maple Tree",
+      "description": "Is the lit courtyard walkway overpowering the red maple beside it? See Veluce's garden-pathway lighting guide. Red Japanese maple beside broad stone stepping paths outlined by warm low-level light in a dark courtyard. Look at walking routes, step edges and the balance between guidance and darkness.",
+      "board": "Outdoor Lighting Ideas",
+      "board_id": "296815500381477417",
+      "buffer_post_id": "6b25474a02443b01c3e95ad0",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

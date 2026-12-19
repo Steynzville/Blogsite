@@ -4481,6 +4481,21 @@
       "board_id": "296815500381472108",
       "buffer_post_id": "6b26c921ba690c34a1ee4954",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716759388",
+      "pin_id": "296815431716759388",
+      "published_at": "2026-12-19T22:33:46.769Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/nature-accented-07.jpg",
+      "title": "How to Uplight a Feature Tree While Keeping Garden Layers Distinct",
+      "description": "Does your garden have one focal tree or too many competing lights? See Veluce's mature-tree uplighting guide. Mature olive tree and ornamental grasses beside an illuminated planted lawn border with softly lit cypress backdrop. Compare tree-up-lighting positions, bark texture and glare from the.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b270649c7a6e541bdf3f7b5",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

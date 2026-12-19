@@ -4466,6 +4466,21 @@
       "board_id": "296815500381469139",
       "buffer_post_id": "6b268cb59083c9d1d6ad8824",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716758075",
+      "pin_id": "296815431716758075",
+      "published_at": "2026-12-19T18:12:50.164Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-pinterest-05-bathroom.jpg",
+      "title": "Smart Bathroom Design: Keep Lighting Controls Safe Around Water: Plan the Room Before the App",
+      "description": "Could bathroom automation be simpler with a useful mirror and evening scene? See Veluce's room-by-room smart-home planning guide. Warm stone bathroom with freestanding tub, shower area, wall-mounted smart screen and soft indirect lighting. Compare the room's real needs, compatibility and everyday.",
+      "board": "Smart Home Ideas & Gadgets 🔥",
+      "board_id": "296815500381472108",
+      "buffer_post_id": "6b26c921ba690c34a1ee4954",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

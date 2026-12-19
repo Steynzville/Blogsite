@@ -4436,6 +4436,21 @@
       "board_id": "296815500381470701",
       "buffer_post_id": "6b25bc7bdf824b962d16ba8b",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716755442",
+      "pin_id": "296815431716755442",
+      "published_at": "2026-12-19T09:49:36.903Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/luxury-interior-design-principles/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-25.jpg",
+      "title": "How to Make a Reading Corner Feel Connected to the Main Room",
+      "description": "Does your reading nook feel part of the room or an afterthought? See Veluce's luxury interior-design guide. Soft cream curved lounge chair, small round stone side table and warm built-in timber bookshelves beside a picture window. Explore how focal points, furniture scale and material balance.",
+      "board": "Modern Home Decor Ideas & Finds 🔥",
+      "board_id": "296815500381467884",
+      "buffer_post_id": "6b26532fa35e6e409db58fb8",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

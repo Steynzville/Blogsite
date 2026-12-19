@@ -7000,6 +7000,32 @@
       "submitted_at": "2026-12-19T09:49:36.115Z",
       "sent_at": "2026-12-19T09:49:36.903Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716755442"
+    },
+    {
+      "creative_id": "veluce-auto-20261219-5f8d15e3fd9d",
+      "workflow": "veluce_editorial",
+      "title": "How to Organise Rooftop Seating Around a Linear Fire Pit",
+      "description": "Is there a comfortable route around your rooftop fire table and lounge? See Veluce's fire-pit layout guide. Long fire table in a rooftop sectional seating area with city skyline and low warm terrace lighting. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-09-rooftop-terrace.jpg",
+      "destination_url": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "board_service_id": "296815500381469139",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-19",
+      "topic": "fire-pit",
+      "board_name": "2026 Warm Organic Home Aesthetic",
+      "suggested_section": {
+        "id": "5488316390083463495",
+        "name": "My Moodboard"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "5f8d15e3fd9d4a0d5ee06c78f8f6ec7628f21c3c",
+      "source_path": "assets/pinterest/fire-pit-09-rooftop-terrace.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-19T13:54:59.693Z",
+      "github_run_id": "50495612128"
     }
   ]
 }

@@ -4496,6 +4496,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b270649c7a6e541bdf3f7b5",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716761990",
+      "pin_id": "296815431716761990",
+      "published_at": "2026-12-20T09:52:46.474Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/luxury-interior-design-principles/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-26.jpg",
+      "title": "How to Use a Console and Mirror to Give an Entryway a Focal Point",
+      "description": "Does your entry console give visitors a clear first focal point? See Veluce's luxury interior-design guide. Warm entry hallway with large round mirror above a pale stone console, timber wall panelling and a cushioned bench. Explore how focal points, furniture scale and material balance create.",
+      "board": "Modern Home Decor Ideas & Finds 🔥",
+      "board_id": "296815500381467884",
+      "buffer_post_id": "6b27a56d425e7504c496ad1a",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

@@ -7140,6 +7140,32 @@
       "submitted_at": "2026-12-20T14:09:17.157Z",
       "sent_at": "2026-12-20T14:09:17.878Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716762708"
+    },
+    {
+      "creative_id": "veluce-auto-20261220-f6a59ccf75c5",
+      "workflow": "veluce_editorial",
+      "title": "How to Keep a Courtyard Dining Zone Separate From the Lounge",
+      "description": "Can diners move around this courtyard without interrupting the nearby sofa? Read Veluce's patio furniture-layout guide. Sunny Mediterranean courtyard with round wrought-iron dining set, white flowers, patterned paving, bougainvillea and lounge seating nearby. Compare how this detail works with.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-02-mediterranean-courtyard.jpg",
+      "destination_url": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "board_service_id": "296815500381471065",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-20",
+      "topic": "garden-patio-layout",
+      "board_name": "Garden & Patio Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "3423684660299283840",
+        "name": "Outdoor Living Spaces"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "f6a59ccf75c5e3857842aa7d98e78abbcb2ba73a",
+      "source_path": "assets/pinterest/patio-decor-02-mediterranean-courtyard.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-20T18:14:21.256Z",
+      "github_run_id": "50661681009"
     }
   ]
 }

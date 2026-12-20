@@ -7095,7 +7095,7 @@
       "destination_url": "https://velucedesign.com/article/luxury-interior-design-principles/",
       "board_service_id": "296815500381467884",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-12-20",
       "topic": "interior-design",
       "board_name": "Modern Home Decor Ideas & Finds 🔥",
@@ -7110,7 +7110,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-20T09:52:43.664Z",
-      "github_run_id": "50609927239"
+      "github_run_id": "50609927239",
+      "buffer_post_id": "6b27a56d425e7504c496ad1a",
+      "submitted_at": "2026-12-20T09:52:45.785Z"
     }
   ]
 }

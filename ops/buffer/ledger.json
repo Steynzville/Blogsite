@@ -7170,6 +7170,32 @@
       "submitted_at": "2026-12-20T18:14:24.323Z",
       "sent_at": "2026-12-20T18:14:24.885Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716764202"
+    },
+    {
+      "creative_id": "veluce-auto-20261221-03045220a75a",
+      "workflow": "veluce_editorial",
+      "title": "How to Light a Garden Curve and Keep the Planting in Shadow",
+      "description": "Could lighting the path bend while leaving shrubs darker create depth? See Veluce's garden-pathway lighting guide. Sinuous illuminated garden path with mature trees, low shrubs and warm perimeter lighting. Compare path edges, steps and approaches to plan comfortable guidance after dark.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-garden-08.jpg",
+      "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "board_service_id": "296815500381474397",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-21",
+      "topic": "pathway-lighting",
+      "board_name": "Attainable Luxury Outdoor Lighting",
+      "suggested_section": {
+        "id": "3556835137344193344",
+        "name": "Pure Inspiration"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "03045220a75a868b94264305c1d17b966585d6b0",
+      "source_path": "assets/pinterest/landscape-garden-08.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-20T22:52:01.977Z",
+      "github_run_id": "50691043248"
     }
   ]
 }

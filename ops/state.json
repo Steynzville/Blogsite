@@ -4511,6 +4511,21 @@
       "board_id": "296815500381467884",
       "buffer_post_id": "6b27a56d425e7504c496ad1a",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716762708",
+      "pin_id": "296815431716762708",
+      "published_at": "2026-12-20T14:09:17.878Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-10-tropical-patio-lounge.jpg",
+      "title": "How to Layer Warm Lighting in a Tropical Pergola Lounge",
+      "description": "Can the pergola lights illuminate seating without washing out tropical plants? Explore Veluce's layered pergola-lighting guide. Tropical sunset patio under timber pergola with warm festoon lights, rattan seating, lanterns, potted palms and small round coffee table. Compare how this detail works.",
+      "board": "Outdoor Lighting Ideas",
+      "board_id": "296815500381477417",
+      "buffer_post_id": "6b27e18cc7a6e541bd3e7231",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

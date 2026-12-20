@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "review_date": "2026-12-13",
+  "review_date": "2026-12-20",
   "period_days": 28,
-  "window_start": "2026-11-15",
-  "window_end": "2026-12-13",
+  "window_start": "2026-11-22",
+  "window_end": "2026-12-20",
   "source": "Buffer GraphQL personal-account post metrics + verified Veluce publishing ledger",
   "metric_definitions": {
     "impressions": "Buffer-reported post impressions",
@@ -11,17 +11,17 @@
     "native_outbound_clicks": "unavailable in this source; native Pinterest authorized review required"
   },
   "coverage": {
-    "verified_posts": 135,
-    "with_impressions_and_clicks": 135,
+    "verified_posts": 131,
+    "with_impressions_and_clicks": 131,
     "missing_impressions_or_clicks": 0
   },
   "by_cohort": [
     {
       "group": "editorial/bedroom-layered",
-      "posts": 4,
-      "impressions": 50,
+      "posts": 3,
+      "impressions": 42,
       "buffer_clicks": 3,
-      "observed_posts": 4,
+      "observed_posts": 3,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381470761"
@@ -29,10 +29,10 @@
     },
     {
       "group": "editorial/fire-pit",
-      "posts": 6,
-      "impressions": 330,
-      "buffer_clicks": 5,
-      "observed_posts": 6,
+      "posts": 8,
+      "impressions": 770,
+      "buffer_clicks": 15,
+      "observed_posts": 8,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381469139",
@@ -41,10 +41,10 @@
     },
     {
       "group": "editorial/garden-patio-layout",
-      "posts": 5,
-      "impressions": 2688,
-      "buffer_clicks": 100,
-      "observed_posts": 5,
+      "posts": 6,
+      "impressions": 8051,
+      "buffer_clicks": 224,
+      "observed_posts": 6,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381471065"
@@ -52,56 +52,34 @@
     },
     {
       "group": "editorial/interior-design",
-      "posts": 7,
-      "impressions": 45,
+      "posts": 9,
+      "impressions": 58,
       "buffer_clicks": 3,
-      "observed_posts": 7,
+      "observed_posts": 9,
       "missing_metric_posts": 0,
       "board_ids": [
-        "296815500381469139",
-        "296815500381467884"
-      ]
-    },
-    {
-      "group": "editorial/kitchen-countertops",
-      "posts": 1,
-      "impressions": 13,
-      "buffer_clicks": 0,
-      "observed_posts": 1,
-      "missing_metric_posts": 0,
-      "board_ids": [
-        "296815500381470714"
+        "296815500381467884",
+        "296815500381469139"
       ]
     },
     {
       "group": "editorial/kitchen-essentials",
-      "posts": 7,
-      "impressions": 73,
+      "posts": 9,
+      "impressions": 91,
       "buffer_clicks": 1,
-      "observed_posts": 7,
+      "observed_posts": 9,
       "missing_metric_posts": 0,
       "board_ids": [
-        "296815500381470714",
-        "296815500381470701"
-      ]
-    },
-    {
-      "group": "editorial/kitchen-layout",
-      "posts": 1,
-      "impressions": 23,
-      "buffer_clicks": 1,
-      "observed_posts": 1,
-      "missing_metric_posts": 0,
-      "board_ids": [
+        "296815500381470701",
         "296815500381470714"
       ]
     },
     {
       "group": "editorial/led-deck-strips",
-      "posts": 13,
-      "impressions": 7535,
-      "buffer_clicks": 207,
-      "observed_posts": 13,
+      "posts": 6,
+      "impressions": 6200,
+      "buffer_clicks": 163,
+      "observed_posts": 6,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381477417",
@@ -110,10 +88,10 @@
     },
     {
       "group": "editorial/natural-stone",
-      "posts": 5,
-      "impressions": 17579,
-      "buffer_clicks": 599,
-      "observed_posts": 5,
+      "posts": 4,
+      "impressions": 30146,
+      "buffer_clicks": 1056,
+      "observed_posts": 4,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381467884",
@@ -122,60 +100,48 @@
     },
     {
       "group": "editorial/outdoor-rugs",
-      "posts": 5,
-      "impressions": 343,
-      "buffer_clicks": 3,
-      "observed_posts": 5,
+      "posts": 6,
+      "impressions": 782,
+      "buffer_clicks": 15,
+      "observed_posts": 6,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381471065"
-      ]
-    },
-    {
-      "group": "editorial/outdoor-wall-grazing",
-      "posts": 1,
-      "impressions": 1755,
-      "buffer_clicks": 32,
-      "observed_posts": 1,
-      "missing_metric_posts": 0,
-      "board_ids": [
-        "296815500381469139"
       ]
     },
     {
       "group": "editorial/pathway-lighting",
-      "posts": 6,
-      "impressions": 225,
+      "posts": 8,
+      "impressions": 67,
       "buffer_clicks": 2,
-      "observed_posts": 6,
+      "observed_posts": 8,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381477417",
-        "296815500381474397",
-        "296815500381469139",
-        "296815500381471065"
-      ]
-    },
-    {
-      "group": "editorial/pergola",
-      "posts": 6,
-      "impressions": 1161,
-      "buffer_clicks": 22,
-      "observed_posts": 6,
-      "missing_metric_posts": 0,
-      "board_ids": [
-        "296815500381477417",
-        "296815500381471065",
         "296815500381474397",
         "296815500381469139"
       ]
     },
     {
+      "group": "editorial/pergola",
+      "posts": 7,
+      "impressions": 1358,
+      "buffer_clicks": 23,
+      "observed_posts": 7,
+      "missing_metric_posts": 0,
+      "board_ids": [
+        "296815500381474397",
+        "296815500381469139",
+        "296815500381477417",
+        "296815500381471065"
+      ]
+    },
+    {
       "group": "editorial/perimeter-security",
-      "posts": 6,
-      "impressions": 371,
-      "buffer_clicks": 1,
-      "observed_posts": 6,
+      "posts": 5,
+      "impressions": 529,
+      "buffer_clicks": 5,
+      "observed_posts": 5,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381471465"
@@ -183,10 +149,10 @@
     },
     {
       "group": "editorial/security-cameras",
-      "posts": 9,
-      "impressions": 507,
-      "buffer_clicks": 13,
-      "observed_posts": 9,
+      "posts": 8,
+      "impressions": 265,
+      "buffer_clicks": 3,
+      "observed_posts": 8,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381471465",
@@ -196,21 +162,22 @@
     {
       "group": "editorial/smart-access",
       "posts": 8,
-      "impressions": 1122,
-      "buffer_clicks": 20,
+      "impressions": 1162,
+      "buffer_clicks": 23,
       "observed_posts": 8,
       "missing_metric_posts": 0,
       "board_ids": [
+        "296815500381472108",
         "296815500381472050",
         "296815500381471465"
       ]
     },
     {
       "group": "editorial/smart-blinds",
-      "posts": 3,
-      "impressions": 109,
-      "buffer_clicks": 0,
-      "observed_posts": 3,
+      "posts": 2,
+      "impressions": 133,
+      "buffer_clicks": 1,
+      "observed_posts": 2,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381472108",
@@ -219,10 +186,10 @@
     },
     {
       "group": "editorial/smart-home-planning",
-      "posts": 6,
-      "impressions": 444,
-      "buffer_clicks": 12,
-      "observed_posts": 6,
+      "posts": 8,
+      "impressions": 132,
+      "buffer_clicks": 3,
+      "observed_posts": 8,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381472108"
@@ -230,10 +197,10 @@
     },
     {
       "group": "editorial/smart-lighting",
-      "posts": 6,
-      "impressions": 771,
-      "buffer_clicks": 11,
-      "observed_posts": 6,
+      "posts": 5,
+      "impressions": 1002,
+      "buffer_clicks": 20,
+      "observed_posts": 5,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381472108",
@@ -242,10 +209,10 @@
     },
     {
       "group": "editorial/tree-uplighting",
-      "posts": 5,
-      "impressions": 965,
-      "buffer_clicks": 15,
-      "observed_posts": 5,
+      "posts": 8,
+      "impressions": 1352,
+      "buffer_clicks": 24,
+      "observed_posts": 8,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381474397",
@@ -255,10 +222,10 @@
     },
     {
       "group": "product/Complete Home Design System",
-      "posts": 4,
-      "impressions": 71,
-      "buffer_clicks": 5,
-      "observed_posts": 4,
+      "posts": 3,
+      "impressions": 75,
+      "buffer_clicks": 3,
+      "observed_posts": 3,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381469139",
@@ -268,8 +235,8 @@
     {
       "group": "product/Designer Brief Builder",
       "posts": 4,
-      "impressions": 71,
-      "buffer_clicks": 6,
+      "impressions": 80,
+      "buffer_clicks": 4,
       "observed_posts": 4,
       "missing_metric_posts": 0,
       "board_ids": [
@@ -279,8 +246,8 @@
     {
       "group": "product/Luxury Lighting Formula",
       "posts": 4,
-      "impressions": 104,
-      "buffer_clicks": 6,
+      "impressions": 62,
+      "buffer_clicks": 3,
       "observed_posts": 4,
       "missing_metric_posts": 0,
       "board_ids": [
@@ -290,10 +257,10 @@
     },
     {
       "group": "product/Luxury Outdoor Room Planner",
-      "posts": 5,
-      "impressions": 131,
-      "buffer_clicks": 13,
-      "observed_posts": 5,
+      "posts": 4,
+      "impressions": 158,
+      "buffer_clicks": 11,
+      "observed_posts": 4,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381471065"
@@ -301,10 +268,10 @@
     },
     {
       "group": "product/Outdoor Lighting Blueprint",
-      "posts": 4,
-      "impressions": 76,
-      "buffer_clicks": 4,
-      "observed_posts": 4,
+      "posts": 3,
+      "impressions": 58,
+      "buffer_clicks": 2,
+      "observed_posts": 3,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381474397",
@@ -313,10 +280,10 @@
     },
     {
       "group": "product/Room Procurement System",
-      "posts": 4,
-      "impressions": 90,
-      "buffer_clicks": 3,
-      "observed_posts": 4,
+      "posts": 3,
+      "impressions": 108,
+      "buffer_clicks": 2,
+      "observed_posts": 3,
       "missing_metric_posts": 0,
       "board_ids": [
         "296815500381467884"
@@ -325,390 +292,6 @@
   ],
   "posts": [
     {
-      "buffer_post_id": "6afa348260a910801c516c1a",
-      "workflow": "veluce_editorial",
-      "topic": "led-deck-strips",
-      "product": null,
-      "board_id": "296815500381477417",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716538628",
-      "posted_at": "2026-11-15T22:38:59.950Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.372Z",
-      "impressions": 263,
-      "buffer_clicks": 2
-    },
-    {
-      "buffer_post_id": "6afa40bda869c35e5ba375e1",
-      "workflow": "veluce_editorial",
-      "topic": "natural-stone",
-      "product": null,
-      "board_id": "296815500381467884",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716538875",
-      "posted_at": "2026-11-15T23:31:11.207Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.527Z",
-      "impressions": 579,
-      "buffer_clicks": 43
-    },
-    {
-      "buffer_post_id": "6afaf58d8941ae4e48e4faf6",
-      "workflow": "veluce_editorial",
-      "topic": "kitchen-countertops",
-      "product": null,
-      "board_id": "296815500381470714",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716542657",
-      "posted_at": "2026-11-16T12:22:38.487Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.875Z",
-      "impressions": 13,
-      "buffer_clicks": 0
-    },
-    {
-      "buffer_post_id": "6afb45b0d1e269de78f6b05e",
-      "workflow": "veluce_editorial",
-      "topic": "smart-blinds",
-      "product": null,
-      "board_id": "296815500381470761",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716544252",
-      "posted_at": "2026-11-16T18:04:34.005Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.531Z",
-      "impressions": 7,
-      "buffer_clicks": 0
-    },
-    {
-      "buffer_post_id": "6afb7a14fecb3052f0b8b2b3",
-      "workflow": "veluce_six_product_cover_rotation_v1",
-      "topic": null,
-      "product": "Luxury Outdoor Room Planner",
-      "board_id": "296815500381471065",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716545603",
-      "posted_at": "2026-11-16T21:48:05.935Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.463Z",
-      "impressions": 10,
-      "buffer_clicks": 2
-    },
-    {
-      "buffer_post_id": "6afb8f2285dca6b14a071f41",
-      "workflow": "veluce_editorial",
-      "topic": "led-deck-strips",
-      "product": null,
-      "board_id": "296815500381474397",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716546166",
-      "posted_at": "2026-11-16T23:17:55.220Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.215Z",
-      "impressions": 23,
-      "buffer_clicks": 1
-    },
-    {
-      "buffer_post_id": "6afbb19ff83aaca8f39fe4cb",
-      "workflow": "veluce_editorial",
-      "topic": "pergola",
-      "product": null,
-      "board_id": "296815500381469139",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716547022",
-      "posted_at": "2026-11-17T01:45:05.887Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.696Z",
-      "impressions": 58,
-      "buffer_clicks": 2
-    },
-    {
-      "buffer_post_id": "6afbbe0185dca6b14a16b416",
-      "workflow": "veluce_editorial",
-      "topic": "smart-lighting",
-      "product": null,
-      "board_id": "296815500381472108",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716547378",
-      "posted_at": "2026-11-17T02:37:54.896Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.429Z",
-      "impressions": 132,
-      "buffer_clicks": 1
-    },
-    {
-      "buffer_post_id": "6afc4bbdbdb250961b94395f",
-      "workflow": "veluce_editorial",
-      "topic": "outdoor-wall-grazing",
-      "product": null,
-      "board_id": "296815500381469139",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716549407",
-      "posted_at": "2026-11-17T12:42:39.210Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.166Z",
-      "impressions": 1755,
-      "buffer_clicks": 32
-    },
-    {
-      "buffer_post_id": "6afcbb51ea84dfa92544d016",
-      "workflow": "veluce_six_product_cover_rotation_v1",
-      "topic": null,
-      "product": "Designer Brief Builder",
-      "board_id": "296815500381467884",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716552015",
-      "posted_at": "2026-11-17T20:38:43.247Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.552Z",
-      "impressions": 15,
-      "buffer_clicks": 3
-    },
-    {
-      "buffer_post_id": "6afcd0c92c5bd1de81420c2f",
-      "workflow": "veluce_editorial",
-      "topic": "led-deck-strips",
-      "product": null,
-      "board_id": "296815500381477417",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716552493",
-      "posted_at": "2026-11-17T22:10:18.704Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.907Z",
-      "impressions": 30,
-      "buffer_clicks": 0
-    },
-    {
-      "buffer_post_id": "6afcf579f0c5ce9361afb576",
-      "workflow": "veluce_editorial",
-      "topic": "smart-home-planning",
-      "product": null,
-      "board_id": "296815500381472108",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716553112",
-      "posted_at": "2026-11-18T00:46:51.043Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.379Z",
-      "impressions": 367,
-      "buffer_clicks": 9
-    },
-    {
-      "buffer_post_id": "6afd04dc39777dd13e0a0858",
-      "workflow": "veluce_editorial",
-      "topic": "garden-patio-layout",
-      "product": null,
-      "board_id": "296815500381471065",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716553446",
-      "posted_at": "2026-11-18T01:52:29.569Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.591Z",
-      "impressions": 150,
-      "buffer_clicks": 4
-    },
-    {
-      "buffer_post_id": "6afd9b5ff712d4c5a24017f9",
-      "workflow": "veluce_editorial",
-      "topic": "pathway-lighting",
-      "product": null,
-      "board_id": "296815500381471065",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716555873",
-      "posted_at": "2026-11-18T12:34:40.314Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.566Z",
-      "impressions": 186,
-      "buffer_clicks": 1
-    },
-    {
-      "buffer_post_id": "6afe06a461c30f01f6ce9fc8",
-      "workflow": "veluce_six_product_cover_rotation_v1",
-      "topic": null,
-      "product": "Luxury Lighting Formula",
-      "board_id": "296815500381467884",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716558129",
-      "posted_at": "2026-11-18T20:12:21.593Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.516Z",
-      "impressions": 87,
-      "buffer_clicks": 3
-    },
-    {
-      "buffer_post_id": "6afe3cec01ba7c5e79215837",
-      "workflow": "veluce_editorial",
-      "topic": "led-deck-strips",
-      "product": null,
-      "board_id": "296815500381474397",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716559580",
-      "posted_at": "2026-11-19T00:04:03.573Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.127Z",
-      "impressions": 2049,
-      "buffer_clicks": 56
-    },
-    {
-      "buffer_post_id": "6afe513059eff0b616cf30b4",
-      "workflow": "veluce_editorial",
-      "topic": "fire-pit",
-      "product": null,
-      "board_id": "296815500381471065",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716560033",
-      "posted_at": "2026-11-19T01:30:25.695Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.291Z",
-      "impressions": 44,
-      "buffer_clicks": 0
-    },
-    {
-      "buffer_post_id": "6afeeab25eafbd656fdcc985",
-      "workflow": "veluce_editorial",
-      "topic": "outdoor-rugs",
-      "product": null,
-      "board_id": "296815500381471065",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716562326",
-      "posted_at": "2026-11-19T12:25:24.047Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.223Z",
-      "impressions": 191,
-      "buffer_clicks": 2
-    },
-    {
-      "buffer_post_id": "6aff2d599556d6ec850d28aa",
-      "workflow": "veluce_editorial",
-      "topic": "security-cameras",
-      "product": null,
-      "board_id": "296815500381472050",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716563694",
-      "posted_at": "2026-11-19T17:09:47.102Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.301Z",
-      "impressions": 235,
-      "buffer_clicks": 9
-    },
-    {
-      "buffer_post_id": "6aff58b3afe79203125ccbc4",
-      "workflow": "veluce_six_product_cover_rotation_v1",
-      "topic": null,
-      "product": "Room Procurement System",
-      "board_id": "296815500381467884",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716564716",
-      "posted_at": "2026-11-19T20:14:45.296Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.844Z",
-      "impressions": 8,
-      "buffer_clicks": 1
-    },
-    {
-      "buffer_post_id": "6aff726b7020505f2dec3be2",
-      "workflow": "veluce_editorial",
-      "topic": "led-deck-strips",
-      "product": null,
-      "board_id": "296815500381477417",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716565382",
-      "posted_at": "2026-11-19T22:04:28.598Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.725Z",
-      "impressions": 32,
-      "buffer_clicks": 0
-    },
-    {
-      "buffer_post_id": "6aff93c47b0a126ceb943b36",
-      "workflow": "veluce_editorial",
-      "topic": "smart-access",
-      "product": null,
-      "board_id": "296815500381471465",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716566222",
-      "posted_at": "2026-11-20T00:26:45.762Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.605Z",
-      "impressions": 72,
-      "buffer_clicks": 0
-    },
-    {
-      "buffer_post_id": "6affa1ea738ce4635f77c7c4",
-      "workflow": "veluce_editorial",
-      "topic": "security-cameras",
-      "product": null,
-      "board_id": "296815500381472050",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716566470",
-      "posted_at": "2026-11-20T01:27:07.792Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.536Z",
-      "impressions": 147,
-      "buffer_clicks": 2
-    },
-    {
-      "buffer_post_id": "6b003c695d9549971ca3bd1d",
-      "workflow": "veluce_editorial",
-      "topic": "perimeter-security",
-      "product": null,
-      "board_id": "296815500381471465",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716568924",
-      "posted_at": "2026-11-20T12:26:18.789Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.884Z",
-      "impressions": 117,
-      "buffer_clicks": 0
-    },
-    {
-      "buffer_post_id": "6b00a3e6e3772ee0cf6105d4",
-      "workflow": "veluce_six_product_cover_rotation_v1",
-      "topic": null,
-      "product": "Complete Home Design System",
-      "board_id": "296815500381467884",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716571313",
-      "posted_at": "2026-11-20T19:47:51.987Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.526Z",
-      "impressions": 19,
-      "buffer_clicks": 3
-    },
-    {
-      "buffer_post_id": "6b00dc7fd9cbb430a1063b0c",
-      "workflow": "veluce_editorial",
-      "topic": "led-deck-strips",
-      "product": null,
-      "board_id": "296815500381474397",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716572703",
-      "posted_at": "2026-11-20T23:49:20.234Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.142Z",
-      "impressions": 26,
-      "buffer_clicks": 1
-    },
-    {
-      "buffer_post_id": "6b00ec8020a2d09a0ac2487a",
-      "workflow": "veluce_editorial",
-      "topic": "kitchen-essentials",
-      "product": null,
-      "board_id": "296815500381470701",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716572881",
-      "posted_at": "2026-11-21T00:57:37.955Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.652Z",
-      "impressions": 11,
-      "buffer_clicks": 0
-    },
-    {
-      "buffer_post_id": "6b0187ab8bd84d5966e4f1bf",
-      "workflow": "veluce_editorial",
-      "topic": "interior-design",
-      "product": null,
-      "board_id": "296815500381467884",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716575335",
-      "posted_at": "2026-11-21T11:59:40.392Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.494Z",
-      "impressions": 9,
-      "buffer_clicks": 0
-    },
-    {
-      "buffer_post_id": "6b01bf970247969092e4228b",
-      "workflow": "veluce_editorial",
-      "topic": "bedroom-layered",
-      "product": null,
-      "board_id": "296815500381470761",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716576387",
-      "posted_at": "2026-11-21T15:58:17.121Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.687Z",
-      "impressions": 13,
-      "buffer_clicks": 0
-    },
-    {
-      "buffer_post_id": "6b01e8af8bd84d59660f4f09",
-      "workflow": "veluce_six_product_cover_rotation_v1",
-      "topic": null,
-      "product": "Outdoor Lighting Blueprint",
-      "board_id": "296815500381477417",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716577406",
-      "posted_at": "2026-11-21T18:53:37.216Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.600Z",
-      "impressions": 34,
-      "buffer_clicks": 2
-    },
-    {
-      "buffer_post_id": "6b02217d846b0ee90743474d",
-      "workflow": "veluce_editorial",
-      "topic": "led-deck-strips",
-      "product": null,
-      "board_id": "296815500381474397",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716578828",
-      "posted_at": "2026-11-21T22:55:58.925Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.467Z",
-      "impressions": 1464,
-      "buffer_clicks": 36
-    },
-    {
-      "buffer_post_id": "6b022f9402479690920e7bcf",
-      "workflow": "veluce_editorial",
-      "topic": "kitchen-layout",
-      "product": null,
-      "board_id": "296815500381470714",
-      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716579122",
-      "posted_at": "2026-11-21T23:56:05.371Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.374Z",
-      "impressions": 23,
-      "buffer_clicks": 1
-    },
-    {
       "buffer_post_id": "6b02dc880247969092498a8f",
       "workflow": "veluce_editorial",
       "topic": "tree-uplighting",
@@ -716,9 +299,9 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716582140",
       "posted_at": "2026-11-22T12:14:02.369Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.532Z",
-      "impressions": 928,
-      "buffer_clicks": 15
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 1233,
+      "buffer_clicks": 22
     },
     {
       "buffer_post_id": "6b0311a3d5eabfb8ccbdddac",
@@ -728,9 +311,9 @@
       "board_id": "296815500381472050",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716583206",
       "posted_at": "2026-11-22T16:00:36.719Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.928Z",
-      "impressions": 891,
-      "buffer_clicks": 18
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 965,
+      "buffer_clicks": 20
     },
     {
       "buffer_post_id": "6b033f0ad864a01105eb2d06",
@@ -740,8 +323,8 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716584506",
       "posted_at": "2026-11-22T19:14:19.292Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.727Z",
-      "impressions": 109,
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 134,
       "buffer_clicks": 10
     },
     {
@@ -752,9 +335,9 @@
       "board_id": "296815500381477417",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716586610",
       "posted_at": "2026-11-22T23:25:58.585Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.658Z",
-      "impressions": 2878,
-      "buffer_clicks": 93
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 3706,
+      "buffer_clicks": 118
     },
     {
       "buffer_post_id": "6b0388edcc364169c198b91f",
@@ -764,9 +347,9 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716587235",
       "posted_at": "2026-11-23T00:29:34.808Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.699Z",
-      "impressions": 16975,
-      "buffer_clicks": 554
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 30114,
+      "buffer_clicks": 1054
     },
     {
       "buffer_post_id": "6b04465e9a08ec49a631a51b",
@@ -776,8 +359,8 @@
       "board_id": "296815500381470761",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716590495",
       "posted_at": "2026-11-23T13:57:51.385Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.649Z",
-      "impressions": 10,
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 13,
       "buffer_clicks": 0
     },
     {
@@ -788,8 +371,8 @@
       "board_id": "296815500381471465",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716592765",
       "posted_at": "2026-11-23T19:56:26.900Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.758Z",
-      "impressions": 152,
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 165,
       "buffer_clicks": 0
     },
     {
@@ -800,8 +383,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716594645",
       "posted_at": "2026-11-23T23:36:22.998Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.485Z",
-      "impressions": 49,
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 54,
       "buffer_clicks": 2
     },
     {
@@ -812,7 +395,7 @@
       "board_id": "296815500381474397",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716595687",
       "posted_at": "2026-11-24T01:36:05.618Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.609Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
       "impressions": 13,
       "buffer_clicks": 2
     },
@@ -824,9 +407,9 @@
       "board_id": "296815500381472108",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716596655",
       "posted_at": "2026-11-24T03:53:42.199Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.597Z",
-      "impressions": 626,
-      "buffer_clicks": 10
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 984,
+      "buffer_clicks": 20
     },
     {
       "buffer_post_id": "6b0512386734c08a26b01a0f",
@@ -836,9 +419,9 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716596921",
       "posted_at": "2026-11-24T04:27:37.246Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.452Z",
-      "impressions": 1086,
-      "buffer_clicks": 20
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 1287,
+      "buffer_clicks": 23
     },
     {
       "buffer_post_id": "6b059f4ec629c9c8d328e126",
@@ -848,7 +431,7 @@
       "board_id": "296815500381470701",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716599088",
       "posted_at": "2026-11-24T14:29:35.493Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.732Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
       "impressions": 17,
       "buffer_clicks": 0
     },
@@ -860,8 +443,8 @@
       "board_id": "296815500381470761",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716601838",
       "posted_at": "2026-11-24T22:06:30.710Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.218Z",
-      "impressions": 6,
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 7,
       "buffer_clicks": 2
     },
     {
@@ -872,9 +455,9 @@
       "board_id": "296815500381477417",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716602305",
       "posted_at": "2026-11-24T23:26:42.273Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.693Z",
-      "impressions": 163,
-      "buffer_clicks": 3
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 213,
+      "buffer_clicks": 5
     },
     {
       "buffer_post_id": "6b06420fc4ff71faa8283f2b",
@@ -884,8 +467,8 @@
       "board_id": "296815500381472108",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716603250",
       "posted_at": "2026-11-25T02:04:01.618Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.780Z",
-      "impressions": 60,
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 92,
       "buffer_clicks": 3
     },
     {
@@ -896,8 +479,8 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716603601",
       "posted_at": "2026-11-25T03:10:37.548Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.557Z",
-      "impressions": 22,
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 24,
       "buffer_clicks": 0
     },
     {
@@ -908,9 +491,9 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716606287",
       "posted_at": "2026-11-25T13:49:09.971Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.590Z",
-      "impressions": 2498,
-      "buffer_clicks": 96
+      "metrics_updated_at": "2026-12-19T23:25:10.383Z",
+      "impressions": 7871,
+      "buffer_clicks": 220
     },
     {
       "buffer_post_id": "6b0768ddb96dd8d3516c8fa0",
@@ -920,9 +503,9 @@
       "board_id": "296815500381474397",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716609402",
       "posted_at": "2026-11-25T23:01:54.120Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.549Z",
-      "impressions": 461,
-      "buffer_clicks": 9
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 2084,
+      "buffer_clicks": 34
     },
     {
       "buffer_post_id": "6b078e739f6dda31ccb33ad4",
@@ -932,9 +515,9 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716610074",
       "posted_at": "2026-11-26T01:42:12.622Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.634Z",
-      "impressions": 234,
-      "buffer_clicks": 5
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 601,
+      "buffer_clicks": 13
     },
     {
       "buffer_post_id": "6b07992eb8e2338b8581d881",
@@ -944,9 +527,9 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716610271",
       "posted_at": "2026-11-26T02:27:59.512Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.446Z",
-      "impressions": 117,
-      "buffer_clicks": 1
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 405,
+      "buffer_clicks": 6
     },
     {
       "buffer_post_id": "6b083422a9849181fe536a58",
@@ -956,8 +539,8 @@
       "board_id": "296815500381472050",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716612373",
       "posted_at": "2026-11-26T13:29:07.450Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.305Z",
-      "impressions": 15,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 50,
       "buffer_clicks": 1
     },
     {
@@ -968,8 +551,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716614689",
       "posted_at": "2026-11-26T21:09:35.063Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.322Z",
-      "impressions": 77,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 102,
       "buffer_clicks": 1
     },
     {
@@ -980,8 +563,8 @@
       "board_id": "296815500381477417",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716615195",
       "posted_at": "2026-11-26T22:54:56.651Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.665Z",
-      "impressions": 107,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 146,
       "buffer_clicks": 3
     },
     {
@@ -992,9 +575,9 @@
       "board_id": "296815500381471465",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716615722",
       "posted_at": "2026-11-27T01:35:41.564Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.606Z",
-      "impressions": 73,
-      "buffer_clicks": 1
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 120,
+      "buffer_clicks": 2
     },
     {
       "buffer_post_id": "6b08e9ff70e2a88e2ced5e81",
@@ -1004,7 +587,7 @@
       "board_id": "296815500381472050",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716615880",
       "posted_at": "2026-11-27T02:25:04.710Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.440Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
       "impressions": 11,
       "buffer_clicks": 0
     },
@@ -1016,8 +599,8 @@
       "board_id": "296815500381471465",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716617866",
       "posted_at": "2026-11-27T13:25:37.709Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.723Z",
-      "impressions": 48,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 65,
       "buffer_clicks": 0
     },
     {
@@ -1028,8 +611,8 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716619845",
       "posted_at": "2026-11-27T20:53:07.692Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.709Z",
-      "impressions": 44,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 47,
       "buffer_clicks": 1
     },
     {
@@ -1040,8 +623,8 @@
       "board_id": "296815500381477417",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716620284",
       "posted_at": "2026-11-27T22:37:12.359Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.351Z",
-      "impressions": 26,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 38,
       "buffer_clicks": 1
     },
     {
@@ -1052,8 +635,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716620923",
       "posted_at": "2026-11-28T01:15:45.816Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.499Z",
-      "impressions": 22,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 23,
       "buffer_clicks": 1
     },
     {
@@ -1064,8 +647,8 @@
       "board_id": "296815500381470761",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716621297",
       "posted_at": "2026-11-28T02:11:54.308Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.651Z",
-      "impressions": 14,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 16,
       "buffer_clicks": 0
     },
     {
@@ -1076,8 +659,8 @@
       "board_id": "296815500381470714",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716623308",
       "posted_at": "2026-11-28T12:38:53.657Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.359Z",
-      "impressions": 42,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 53,
       "buffer_clicks": 1
     },
     {
@@ -1088,7 +671,7 @@
       "board_id": "296815500381474397",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716625452",
       "posted_at": "2026-11-28T19:43:39.533Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.075Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
       "impressions": 34,
       "buffer_clicks": 1
     },
@@ -1100,8 +683,8 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716626893",
       "posted_at": "2026-11-28T23:29:02.683Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.543Z",
-      "impressions": 23,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 26,
       "buffer_clicks": 0
     },
     {
@@ -1112,8 +695,8 @@
       "board_id": "296815500381472050",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716627332",
       "posted_at": "2026-11-29T00:49:44.153Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.318Z",
-      "impressions": 43,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 54,
       "buffer_clicks": 2
     },
     {
@@ -1124,8 +707,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716630237",
       "posted_at": "2026-11-29T12:53:39.750Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.628Z",
-      "impressions": 5,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 6,
       "buffer_clicks": 1
     },
     {
@@ -1136,8 +719,8 @@
       "board_id": "296815500381470761",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716631570",
       "posted_at": "2026-11-29T16:48:19.942Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.083Z",
-      "impressions": 5,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 6,
       "buffer_clicks": 1
     },
     {
@@ -1148,7 +731,7 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716633029",
       "posted_at": "2026-11-29T20:09:12.341Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.520Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
       "impressions": 7,
       "buffer_clicks": 1
     },
@@ -1160,7 +743,7 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716634385",
       "posted_at": "2026-11-29T23:50:35.558Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.742Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
       "impressions": 11,
       "buffer_clicks": 1
     },
@@ -1172,9 +755,9 @@
       "board_id": "296815500381472108",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716634929",
       "posted_at": "2026-11-30T01:38:24.743Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.718Z",
-      "impressions": 92,
-      "buffer_clicks": 0
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 120,
+      "buffer_clicks": 1
     },
     {
       "buffer_post_id": "6b0d8cf85a1b3028cd75363d",
@@ -1184,8 +767,8 @@
       "board_id": "296815500381471465",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716637963",
       "posted_at": "2026-11-30T14:49:29.331Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.964Z",
-      "impressions": 10,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 23,
       "buffer_clicks": 1
     },
     {
@@ -1196,7 +779,7 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716639813",
       "posted_at": "2026-11-30T20:56:13.163Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.393Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
       "impressions": 4,
       "buffer_clicks": 0
     },
@@ -1208,8 +791,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716641446",
       "posted_at": "2026-12-01T01:29:12.921Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.615Z",
-      "impressions": 3,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 8,
       "buffer_clicks": 1
     },
     {
@@ -1220,7 +803,7 @@
       "board_id": "296815500381472108",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716642319",
       "posted_at": "2026-12-01T04:36:38.197Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.429Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
       "impressions": 1,
       "buffer_clicks": 0
     },
@@ -1232,8 +815,8 @@
       "board_id": "296815500381474397",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716643070",
       "posted_at": "2026-12-01T08:26:28.863Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.515Z",
-      "impressions": 7,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 21,
       "buffer_clicks": 0
     },
     {
@@ -1244,7 +827,7 @@
       "board_id": "296815500381470701",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716643169",
       "posted_at": "2026-12-01T09:05:49.608Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.448Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
       "impressions": 1,
       "buffer_clicks": 0
     },
@@ -1256,7 +839,7 @@
       "board_id": "296815500381477417",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716646424",
       "posted_at": "2026-12-01T22:10:33.400Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.703Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
       "impressions": 4,
       "buffer_clicks": 0
     },
@@ -1268,9 +851,9 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716648808",
       "posted_at": "2026-12-02T05:31:26.676Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.246Z",
-      "impressions": 23,
-      "buffer_clicks": 0
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 117,
+      "buffer_clicks": 3
     },
     {
       "buffer_post_id": "6b0ff24f8029845c565dd1a3",
@@ -1280,8 +863,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716649600",
       "posted_at": "2026-12-02T10:26:25.304Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.744Z",
-      "impressions": 9,
+      "metrics_updated_at": "2026-12-19T23:25:10.382Z",
+      "impressions": 24,
       "buffer_clicks": 1
     },
     {
@@ -1292,7 +875,7 @@
       "board_id": "296815500381472108",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716650041",
       "posted_at": "2026-12-02T12:23:09.281Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.950Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
       "impressions": 9,
       "buffer_clicks": 0
     },
@@ -1304,7 +887,7 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716650774",
       "posted_at": "2026-12-02T14:58:34.444Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.506Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
       "impressions": 6,
       "buffer_clicks": 0
     },
@@ -1316,8 +899,8 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716654540",
       "posted_at": "2026-12-03T03:23:16.025Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.588Z",
-      "impressions": 29,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 68,
       "buffer_clicks": 0
     },
     {
@@ -1328,8 +911,8 @@
       "board_id": "296815500381472050",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716655902",
       "posted_at": "2026-12-03T09:55:50.717Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.700Z",
-      "impressions": 22,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 66,
       "buffer_clicks": 0
     },
     {
@@ -1340,7 +923,7 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716656983",
       "posted_at": "2026-12-03T14:46:28.771Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.642Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
       "impressions": 3,
       "buffer_clicks": 1
     },
@@ -1352,8 +935,8 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716657453",
       "posted_at": "2026-12-03T16:27:21.279Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.727Z",
-      "impressions": 10,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 11,
       "buffer_clicks": 0
     },
     {
@@ -1364,8 +947,8 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716658297",
       "posted_at": "2026-12-03T19:24:11.871Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.582Z",
-      "impressions": 10,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 11,
       "buffer_clicks": 0
     },
     {
@@ -1376,8 +959,8 @@
       "board_id": "296815500381471465",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716661070",
       "posted_at": "2026-12-04T04:56:22.767Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.593Z",
-      "impressions": 99,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 107,
       "buffer_clicks": 0
     },
     {
@@ -1388,8 +971,8 @@
       "board_id": "296815500381472050",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716663297",
       "posted_at": "2026-12-04T16:42:09.250Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.956Z",
-      "impressions": 9,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 11,
       "buffer_clicks": 0
     },
     {
@@ -1400,8 +983,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716664775",
       "posted_at": "2026-12-04T20:30:58.121Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.442Z",
-      "impressions": 4,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 15,
       "buffer_clicks": 1
     },
     {
@@ -1412,9 +995,9 @@
       "board_id": "296815500381471465",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716665176",
       "posted_at": "2026-12-04T21:55:22.583Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.723Z",
-      "impressions": 18,
-      "buffer_clicks": 0
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 210,
+      "buffer_clicks": 3
     },
     {
       "buffer_post_id": "6b135eb0a9e9f3efc0e979ef",
@@ -1424,8 +1007,8 @@
       "board_id": "296815500381470714",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716665894",
       "posted_at": "2026-12-05T00:45:38.200Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.553Z",
-      "impressions": 2,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 14,
       "buffer_clicks": 0
     },
     {
@@ -1436,8 +1019,8 @@
       "board_id": "296815500381470761",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716666159",
       "posted_at": "2026-12-05T02:05:38.881Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.226Z",
-      "impressions": 18,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 20,
       "buffer_clicks": 2
     },
     {
@@ -1448,8 +1031,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716668804",
       "posted_at": "2026-12-05T12:51:46.311Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.865Z",
-      "impressions": 6,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 7,
       "buffer_clicks": 1
     },
     {
@@ -1460,8 +1043,8 @@
       "board_id": "296815500381472108",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716670103",
       "posted_at": "2026-12-05T16:52:48.758Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.684Z",
-      "impressions": 4,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 17,
       "buffer_clicks": 0
     },
     {
@@ -1472,8 +1055,8 @@
       "board_id": "296815500381477417",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716671139",
       "posted_at": "2026-12-05T20:06:22.577Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.444Z",
-      "impressions": 8,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 19,
       "buffer_clicks": 1
     },
     {
@@ -1484,8 +1067,8 @@
       "board_id": "296815500381474397",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716672223",
       "posted_at": "2026-12-05T23:55:04.842Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.087Z",
-      "impressions": 5,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 68,
       "buffer_clicks": 0
     },
     {
@@ -1496,8 +1079,8 @@
       "board_id": "296815500381477417",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716672640",
       "posted_at": "2026-12-06T01:16:26.934Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.650Z",
-      "impressions": 4,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 31,
       "buffer_clicks": 0
     },
     {
@@ -1508,7 +1091,7 @@
       "board_id": "296815500381472050",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716675419",
       "posted_at": "2026-12-06T12:49:50.873Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.274Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
       "impressions": 5,
       "buffer_clicks": 0
     },
@@ -1520,7 +1103,7 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716676435",
       "posted_at": "2026-12-06T16:53:14.063Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.302Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
       "impressions": 3,
       "buffer_clicks": 0
     },
@@ -1532,7 +1115,7 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716677660",
       "posted_at": "2026-12-06T20:04:49.866Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.266Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
       "impressions": 5,
       "buffer_clicks": 0
     },
@@ -1544,9 +1127,9 @@
       "board_id": "296815500381471465",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716679079",
       "posted_at": "2026-12-07T00:00:20.205Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.542Z",
-      "impressions": 26,
-      "buffer_clicks": 0
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 66,
+      "buffer_clicks": 1
     },
     {
       "buffer_post_id": "6b160bf868318216fac5bd56",
@@ -1556,9 +1139,9 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716679457",
       "posted_at": "2026-12-07T01:29:29.733Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.436Z",
-      "impressions": 31,
-      "buffer_clicks": 0
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 126,
+      "buffer_clicks": 2
     },
     {
       "buffer_post_id": "6b16c404d4e0b52ed98dccb3",
@@ -1568,8 +1151,8 @@
       "board_id": "296815500381474397",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716682418",
       "posted_at": "2026-12-07T14:34:45.818Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.417Z",
-      "impressions": 7,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 8,
       "buffer_clicks": 0
     },
     {
@@ -1580,9 +1163,9 @@
       "board_id": "296815500381477417",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716684766",
       "posted_at": "2026-12-07T21:30:41.642Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.645Z",
-      "impressions": 9,
-      "buffer_clicks": 0
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 10,
+      "buffer_clicks": 1
     },
     {
       "buffer_post_id": "6b175eebca111b1e8719cc4e",
@@ -1592,9 +1175,9 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716686130",
       "posted_at": "2026-12-08T01:35:40.839Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.319Z",
-      "impressions": 4,
-      "buffer_clicks": 0
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 16,
+      "buffer_clicks": 1
     },
     {
       "buffer_post_id": "6b1823db6dfcee8b4c865ae5",
@@ -1604,8 +1187,8 @@
       "board_id": "296815500381472108",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716689566",
       "posted_at": "2026-12-08T15:35:56.703Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.561Z",
-      "impressions": 4,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 5,
       "buffer_clicks": 0
     },
     {
@@ -1616,8 +1199,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716689570",
       "posted_at": "2026-12-08T15:36:44.645Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.708Z",
-      "impressions": 4,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 10,
       "buffer_clicks": 1
     },
     {
@@ -1628,8 +1211,8 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716689576",
       "posted_at": "2026-12-08T15:37:31.437Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.264Z",
-      "impressions": 6,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 7,
       "buffer_clicks": 0
     },
     {
@@ -1640,9 +1223,9 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716689588",
       "posted_at": "2026-12-08T15:38:41.279Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.662Z",
-      "impressions": 10,
-      "buffer_clicks": 0
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 49,
+      "buffer_clicks": 1
     },
     {
       "buffer_post_id": "6b18906357f83756bef340d8",
@@ -1652,8 +1235,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716692256",
       "posted_at": "2026-12-08T23:19:01.811Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.467Z",
-      "impressions": 2,
+      "metrics_updated_at": "2026-12-19T23:25:10.381Z",
+      "impressions": 29,
       "buffer_clicks": 0
     },
     {
@@ -1664,8 +1247,8 @@
       "board_id": "296815500381472108",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716692628",
       "posted_at": "2026-12-09T00:38:12.183Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.593Z",
-      "impressions": 4,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 7,
       "buffer_clicks": 0
     },
     {
@@ -1676,8 +1259,8 @@
       "board_id": "296815500381474397",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716693519",
       "posted_at": "2026-12-09T03:29:38.110Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.459Z",
-      "impressions": 5,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 8,
       "buffer_clicks": 0
     },
     {
@@ -1688,7 +1271,7 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716693757",
       "posted_at": "2026-12-09T04:20:04.807Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.507Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
       "impressions": 7,
       "buffer_clicks": 0
     },
@@ -1700,8 +1283,8 @@
       "board_id": "296815500381472108",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716696913",
       "posted_at": "2026-12-09T17:34:41.386Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.934Z",
-      "impressions": 2,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 6,
       "buffer_clicks": 0
     },
     {
@@ -1712,9 +1295,9 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716698430",
       "posted_at": "2026-12-09T23:10:55.946Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.422Z",
-      "impressions": 3,
-      "buffer_clicks": 0
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 301,
+      "buffer_clicks": 9
     },
     {
       "buffer_post_id": "6b1a1103a80305c0eb7108de",
@@ -1724,8 +1307,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716699384",
       "posted_at": "2026-12-10T02:40:04.510Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.290Z",
-      "impressions": 2,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 3,
       "buffer_clicks": 0
     },
     {
@@ -1736,8 +1319,8 @@
       "board_id": "296815500381472050",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716699999",
       "posted_at": "2026-12-10T04:59:31.206Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.139Z",
-      "impressions": 1,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 5,
       "buffer_clicks": 0
     },
     {
@@ -1748,8 +1331,8 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716700383",
       "posted_at": "2026-12-10T07:27:29.252Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.628Z",
-      "impressions": 7,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 12,
       "buffer_clicks": 0
     },
     {
@@ -1760,8 +1343,8 @@
       "board_id": "296815500381470714",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716700547",
       "posted_at": "2026-12-10T08:35:40.300Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.373Z",
-      "impressions": 0,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 3,
       "buffer_clicks": 0
     },
     {
@@ -1772,8 +1355,8 @@
       "board_id": "296815500381471465",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716704569",
       "posted_at": "2026-12-11T01:14:54.366Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.720Z",
-      "impressions": 5,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 9,
       "buffer_clicks": 0
     },
     {
@@ -1784,9 +1367,9 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716705744",
       "posted_at": "2026-12-11T05:33:47.917Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.575Z",
-      "impressions": 4,
-      "buffer_clicks": 0
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 13,
+      "buffer_clicks": 1
     },
     {
       "buffer_post_id": "6b1ba05d623bb2854051c45e",
@@ -1796,8 +1379,8 @@
       "board_id": "296815500381472050",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716705964",
       "posted_at": "2026-12-11T07:03:59.312Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.323Z",
-      "impressions": 1,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 12,
       "buffer_clicks": 0
     },
     {
@@ -1808,8 +1391,8 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716706274",
       "posted_at": "2026-12-11T09:00:55.028Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.072Z",
-      "impressions": 3,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 7,
       "buffer_clicks": 0
     },
     {
@@ -1820,9 +1403,9 @@
       "board_id": "296815500381477417",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716706380",
       "posted_at": "2026-12-11T09:52:33.585Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.776Z",
-      "impressions": 1,
-      "buffer_clicks": 1
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 14,
+      "buffer_clicks": 2
     },
     {
       "buffer_post_id": "6b1ca068bc9ba00e323cd58d",
@@ -1832,8 +1415,8 @@
       "board_id": "296815500381467884",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716710639",
       "posted_at": "2026-12-12T01:16:25.435Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.441Z",
-      "impressions": 0,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 10,
       "buffer_clicks": 0
     },
     {
@@ -1844,8 +1427,8 @@
       "board_id": "296815500381474397",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716711454",
       "posted_at": "2026-12-12T05:29:41.824Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.490Z",
-      "impressions": 0,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 5,
       "buffer_clicks": 0
     },
     {
@@ -1856,8 +1439,8 @@
       "board_id": "296815500381472108",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716712129",
       "posted_at": "2026-12-12T07:00:41.423Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.554Z",
-      "impressions": 0,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 2,
       "buffer_clicks": 0
     },
     {
@@ -1868,8 +1451,8 @@
       "board_id": "296815500381470714",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716712457",
       "posted_at": "2026-12-12T09:16:44.902Z",
-      "metrics_updated_at": "2026-12-13T15:23:20.356Z",
-      "impressions": 0,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 1,
       "buffer_clicks": 0
     },
     {
@@ -1880,8 +1463,8 @@
       "board_id": "296815500381471465",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716712687",
       "posted_at": "2026-12-12T10:19:03.271Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.939Z",
-      "impressions": 0,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 4,
       "buffer_clicks": 0
     },
     {
@@ -1892,8 +1475,8 @@
       "board_id": "296815500381474397",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716715881",
       "posted_at": "2026-12-12T23:47:24.530Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.473Z",
-      "impressions": 0,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 5,
       "buffer_clicks": 0
     },
     {
@@ -1904,8 +1487,8 @@
       "board_id": "296815500381471065",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716716667",
       "posted_at": "2026-12-13T04:04:59.900Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.734Z",
-      "impressions": 0,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 12,
       "buffer_clicks": 0
     },
     {
@@ -1916,8 +1499,8 @@
       "board_id": "296815500381469139",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716716972",
       "posted_at": "2026-12-13T05:34:42.845Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.627Z",
-      "impressions": 0,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 6,
       "buffer_clicks": 0
     },
     {
@@ -1928,8 +1511,8 @@
       "board_id": "296815500381477417",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716717223",
       "posted_at": "2026-12-13T07:25:11.654Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.905Z",
-      "impressions": 0,
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 3,
       "buffer_clicks": 0
     },
     {
@@ -1940,7 +1523,343 @@
       "board_id": "296815500381472050",
       "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716717386",
       "posted_at": "2026-12-13T08:12:23.576Z",
-      "metrics_updated_at": "2026-12-13T15:23:19.679Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 7,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b1f2b785764005428a940c1",
+      "workflow": "veluce_editorial",
+      "topic": "tree-uplighting",
+      "product": null,
+      "board_id": "296815500381474397",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716722185",
+      "posted_at": "2026-12-13T23:34:17.870Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.380Z",
+      "impressions": 5,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b1f63155764005428b8b94d",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "topic": null,
+      "product": "Designer Brief Builder",
+      "board_id": "296815500381467884",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716723363",
+      "posted_at": "2026-12-14T03:31:34.303Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 2,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b1f770f409ff95798b0903a",
+      "workflow": "veluce_editorial",
+      "topic": "fire-pit",
+      "product": null,
+      "board_id": "296815500381469139",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716723707",
+      "posted_at": "2026-12-14T04:56:48.910Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 7,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b1f9b52409ff95798bb776a",
+      "workflow": "veluce_editorial",
+      "topic": "interior-design",
+      "product": null,
+      "board_id": "296815500381467884",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716724082",
+      "posted_at": "2026-12-14T07:31:32.237Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 3,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b1facd44e5641fbcc154f9f",
+      "workflow": "veluce_editorial",
+      "topic": "pathway-lighting",
+      "product": null,
+      "board_id": "296815500381477417",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716724277",
+      "posted_at": "2026-12-14T08:46:13.805Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 5,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b20c47256bbeac7780763d9",
+      "workflow": "veluce_editorial",
+      "topic": "pergola",
+      "product": null,
+      "board_id": "296815500381469139",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716730287",
+      "posted_at": "2026-12-15T04:39:15.660Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 6,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b210c8bafd874d9d05b7991",
+      "workflow": "veluce_six_product_cover_rotation_v1",
+      "topic": null,
+      "product": "Luxury Lighting Formula",
+      "board_id": "296815500381467884",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716731103",
+      "posted_at": "2026-12-15T09:46:52.193Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 2,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b212228e5b7d3c7aa63e5bb",
+      "workflow": "veluce_editorial",
+      "topic": "garden-patio-layout",
+      "product": null,
+      "board_id": "296815500381471065",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716731398",
+      "posted_at": "2026-12-15T11:19:05.396Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 3,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b2144ca994ccb7881784ba9",
+      "workflow": "veluce_editorial",
+      "topic": "kitchen-essentials",
+      "product": null,
+      "board_id": "296815500381470701",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716732096",
+      "posted_at": "2026-12-15T13:46:51.859Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 1,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b21538b844a1085c3b0049e",
+      "workflow": "veluce_editorial",
+      "topic": "tree-uplighting",
+      "product": null,
+      "board_id": "296815500381474397",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716732439",
+      "posted_at": "2026-12-15T14:49:48.450Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 5,
+      "buffer_clicks": 1
+    },
+    {
+      "buffer_post_id": "6b21d45596e59724dcbd1602",
+      "workflow": "veluce_editorial",
+      "topic": "smart-home-planning",
+      "product": null,
+      "board_id": "296815500381472108",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716735264",
+      "posted_at": "2026-12-15T23:59:19.555Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 5,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b2206333bd148c2c9a6b57f",
+      "workflow": "veluce_editorial",
+      "topic": "garden-patio-layout",
+      "product": null,
+      "board_id": "296815500381471065",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716735835",
+      "posted_at": "2026-12-16T03:32:04.807Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 4,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b22363515fab30c3c609c42",
+      "workflow": "veluce_editorial",
+      "topic": "pathway-lighting",
+      "product": null,
+      "board_id": "296815500381477417",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716736596",
+      "posted_at": "2026-12-16T06:56:54.423Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 4,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b224ae6c59c0f0fa90f973e",
+      "workflow": "veluce_editorial",
+      "topic": "smart-access",
+      "product": null,
+      "board_id": "296815500381472108",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716736815",
+      "posted_at": "2026-12-16T08:25:12.124Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 1,
+      "buffer_clicks": 1
+    },
+    {
+      "buffer_post_id": "6b230bd755ab2eb5f022d36f",
+      "workflow": "veluce_editorial",
+      "topic": "fire-pit",
+      "product": null,
+      "board_id": "296815500381469139",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716740471",
+      "posted_at": "2026-12-16T22:08:24.847Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 9,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b232442ee13432a3398e44c",
+      "workflow": "veluce_editorial",
+      "topic": "outdoor-rugs",
+      "product": null,
+      "board_id": "296815500381471065",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716741139",
+      "posted_at": "2026-12-16T23:52:36.179Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 1,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b23357b5124c03760f39241",
+      "workflow": "veluce_editorial",
+      "topic": "kitchen-essentials",
+      "product": null,
+      "board_id": "296815500381470714",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716741654",
+      "posted_at": "2026-12-17T01:06:05.592Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 1,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b23bcfb8ac6840cdb168f07",
+      "workflow": "veluce_editorial",
+      "topic": "pergola",
+      "product": null,
+      "board_id": "296815500381474397",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716743724",
+      "posted_at": "2026-12-17T10:44:12.396Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 3,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b246afa4487d8c9690786bd",
+      "workflow": "veluce_editorial",
+      "topic": "security-cameras",
+      "product": null,
+      "board_id": "296815500381471465",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716747471",
+      "posted_at": "2026-12-17T23:06:36.138Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 0,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b2507ca528dc8e76845a505",
+      "workflow": "veluce_editorial",
+      "topic": "outdoor-rugs",
+      "product": null,
+      "board_id": "296815500381471065",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716749744",
+      "posted_at": "2026-12-18T10:15:39.816Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 0,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b25474a02443b01c3e95ad0",
+      "workflow": "veluce_editorial",
+      "topic": "pathway-lighting",
+      "product": null,
+      "board_id": "296815500381477417",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716750726",
+      "posted_at": "2026-12-18T14:51:46.468Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 0,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b257f19e7c97fdf6b2aa549",
+      "workflow": "veluce_editorial",
+      "topic": "smart-home-planning",
+      "product": null,
+      "board_id": "296815500381472108",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716751717",
+      "posted_at": "2026-12-18T18:44:43.262Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 0,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b25bc7bdf824b962d16ba8b",
+      "workflow": "veluce_editorial",
+      "topic": "kitchen-essentials",
+      "product": null,
+      "board_id": "296815500381470701",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716752859",
+      "posted_at": "2026-12-18T23:06:36.947Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 0,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b26532fa35e6e409db58fb8",
+      "workflow": "veluce_editorial",
+      "topic": "interior-design",
+      "product": null,
+      "board_id": "296815500381467884",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716755442",
+      "posted_at": "2026-12-19T09:49:36.903Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 0,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b268cb59083c9d1d6ad8824",
+      "workflow": "veluce_editorial",
+      "topic": "fire-pit",
+      "product": null,
+      "board_id": "296815500381469139",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716756632",
+      "posted_at": "2026-12-19T13:55:03.177Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 0,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b26c921ba690c34a1ee4954",
+      "workflow": "veluce_editorial",
+      "topic": "smart-home-planning",
+      "product": null,
+      "board_id": "296815500381472108",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716758075",
+      "posted_at": "2026-12-19T18:12:50.164Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 0,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b270649c7a6e541bdf3f7b5",
+      "workflow": "veluce_editorial",
+      "topic": "tree-uplighting",
+      "product": null,
+      "board_id": "296815500381474397",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716759388",
+      "posted_at": "2026-12-19T22:33:46.769Z",
+      "metrics_updated_at": "2026-12-19T23:25:10.379Z",
+      "impressions": 0,
+      "buffer_clicks": 0
+    },
+    {
+      "buffer_post_id": "6b27a56d425e7504c496ad1a",
+      "workflow": "veluce_editorial",
+      "topic": "interior-design",
+      "product": null,
+      "board_id": "296815500381467884",
+      "pinterest_pin_url": "https://www.pinterest.com/pin/296815431716761990",
+      "posted_at": "2026-12-20T09:52:46.474Z",
+      "metrics_updated_at": "2026-12-20T09:52:45.443Z",
       "impressions": 0,
       "buffer_clicks": 0
     }

@@ -4556,6 +4556,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b285c14f2c012c1b788d624",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716768865",
+      "pin_id": "296815431716768865",
+      "published_at": "2026-12-21T11:27:49.248Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/luxury-interior-design-principles/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/luxury-interior-28.jpg",
+      "title": "How to Style a Window Nook With Soft Curved Seating",
+      "description": "Does your window seat invite actual use or only look styled? See Veluce's luxury interior-design guide. Curved cream banquette under a tall arched garden window with round stone table, built-in warm shelving and slender wall sconces. Explore how focal points, furniture scale and material balance.",
+      "board": "Modern Home Decor Ideas & Finds 🔥",
+      "board_id": "296815500381467884",
+      "buffer_post_id": "6b290d335697d6cc92118989",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

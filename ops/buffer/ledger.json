@@ -7255,6 +7255,32 @@
       "submitted_at": "2026-12-21T17:40:40.196Z",
       "sent_at": "2026-12-21T17:40:44.921Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716770514"
+    },
+    {
+      "creative_id": "veluce-auto-20261221-d2769069e289",
+      "workflow": "veluce_editorial",
+      "title": "How to Place a Round Fire Bowl in a Quiet Garden Lounge",
+      "description": "Could a round fire bowl give your quiet garden seating a clearer focus? See Veluce's fire-pit layout guide. Round dark metal fire bowl on stone terrace framed by low sofas and softly uplighted Japanese-style planting. Compare flame position, seating scale and circulation before planning a fire-pit.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-10-japanese-inspired.jpg",
+      "destination_url": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "board_service_id": "296815500381469139",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-21",
+      "topic": "fire-pit",
+      "board_name": "2026 Warm Organic Home Aesthetic",
+      "suggested_section": {
+        "id": "5488316390083463495",
+        "name": "My Moodboard"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "d2769069e28980fbaa141218c28665c1ef2fa9ab",
+      "source_path": "assets/pinterest/fire-pit-10-japanese-inspired.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-21T21:59:43.858Z",
+      "github_run_id": "50909164005"
     }
   ]
 }

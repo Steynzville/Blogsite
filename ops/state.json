@@ -4571,6 +4571,21 @@
       "board_id": "296815500381467884",
       "buffer_post_id": "6b290d335697d6cc92118989",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716770514",
+      "pin_id": "296815431716770514",
+      "published_at": "2026-12-21T17:40:44.921Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/olive-grove-courtyard-21.jpg",
+      "title": "How to Uplight Multiple Olive Trees Along a Courtyard Edge",
+      "description": "Are multiple olive trees lit identically when the garden needs hierarchy? See Veluce's mature-tree uplighting guide. Two mature olive trees with softly glowing trunks beside a curving planted border and low path-edge light. Compare tree-up-lighting positions, bark texture and glare from the places.",
+      "board": "Outdoor Lighting Ideas",
+      "board_id": "296815500381477417",
+      "buffer_post_id": "6b296497a56bea5a802d51ca",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

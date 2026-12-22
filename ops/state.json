@@ -4646,6 +4646,21 @@
       "board_id": "296815500381469139",
       "buffer_post_id": "6b2a57a20ae31c9840a1ebe6",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716777571",
+      "pin_id": "296815431716777571",
+      "published_at": "2026-12-22T15:37:59.889Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-04-urban-balcony.jpg",
+      "title": "How to Style an Urban Balcony Without Sacrificing Movement",
+      "description": "Can you fit a bistro table, chair and plants without making the balcony cramped? Read Veluce's patio furniture-layout guide. City-facing balcony at dusk with small round table, folding chairs, foliage-covered screen, planter greenery and warm string lighting. Compare how this detail works with.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b2a995673c50221fe6e4279",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

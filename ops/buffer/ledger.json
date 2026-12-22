@@ -7425,6 +7425,27 @@
       "submitted_at": "2026-12-22T22:51:40.070Z",
       "sent_at": "2026-12-22T22:51:40.586Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716779892"
+    },
+    {
+      "creative_id": "veluce-auto-20261223-e6b23c13e0d2",
+      "workflow": "veluce_editorial",
+      "title": "Smart Home Office Setup: Match Shade and Temperature to Work: Plan the Room Before the App",
+      "description": "Do your office blinds and thermostat work together when afternoon sun changes? See Veluce's room-by-room smart-home planning guide. Daylit home office with timber desk, roller blinds, small wall thermostat and phone showing conceptual controls. Compare the room's real needs, compatibility and.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-pinterest-06-home-office.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "board_service_id": "296815500381472108",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-23",
+      "topic": "smart-home-planning",
+      "board_name": "Smart Home Ideas & Gadgets 🔥",
+      "source_blob_sha": "e6b23c13e0d28a08f34e8be0fdbae6d3b5fc838b",
+      "source_path": "assets/pinterest/smart-home-pinterest-06-home-office.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-22T23:58:09.685Z",
+      "github_run_id": "51202984984"
     }
   ]
 }

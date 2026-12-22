@@ -7285,6 +7285,27 @@
       "submitted_at": "2026-12-21T21:59:47.085Z",
       "sent_at": "2026-12-21T21:59:47.637Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716772170"
+    },
+    {
+      "creative_id": "veluce-auto-20261222-b8147828bade",
+      "workflow": "veluce_editorial",
+      "title": "Fridge Food Storage: Organize Containers for Better Visibility: Organize What You Use",
+      "description": "Can you see what is in your fridge before you buy duplicate groceries? See Veluce's kitchen-storage and organisation guide. Open refrigerator with clear food containers holding produce and berries beside a tidy kitchen worktop. See the practical storage and task-zone decisions behind this kitchen.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-07.jpg",
+      "destination_url": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "board_service_id": "296815500381470701",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-22",
+      "topic": "kitchen-essentials",
+      "board_name": "Kitchen Organization Ideas",
+      "source_blob_sha": "b8147828badef6d5218ea6ad1b84313e75d9af46",
+      "source_path": "assets/pinterest/kitchen-essentials-07.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-22T00:13:51.323Z",
+      "github_run_id": "50932851210"
     }
   ]
 }

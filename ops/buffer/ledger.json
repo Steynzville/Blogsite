@@ -7370,6 +7370,32 @@
       "submitted_at": "2026-12-22T10:57:39.042Z",
       "sent_at": "2026-12-22T10:57:39.701Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716776518"
+    },
+    {
+      "creative_id": "veluce-auto-20261222-ca883d5d12c0",
+      "workflow": "veluce_editorial",
+      "title": "How to Style an Urban Balcony Without Sacrificing Movement",
+      "description": "Can you fit a bistro table, chair and plants without making the balcony cramped? Read Veluce's patio furniture-layout guide. City-facing balcony at dusk with small round table, folding chairs, foliage-covered screen, planter greenery and warm string lighting. Compare how this detail works with.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-04-urban-balcony.jpg",
+      "destination_url": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "board_service_id": "296815500381471065",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-22",
+      "topic": "garden-patio-layout",
+      "board_name": "Garden & Patio Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "3423684660299283840",
+        "name": "Outdoor Living Spaces"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "ca883d5d12c0c9036510407bb852bfc88bf79807",
+      "source_path": "assets/pinterest/patio-decor-04-urban-balcony.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-22T15:37:55.915Z",
+      "github_run_id": "51098095480"
     }
   ]
 }

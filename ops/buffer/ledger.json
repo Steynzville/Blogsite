@@ -7310,6 +7310,32 @@
       "submitted_at": "2026-12-22T00:13:54.278Z",
       "sent_at": "2026-12-22T00:13:56.643Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716772899"
+    },
+    {
+      "creative_id": "veluce-auto-20261222-77cf7e28a68e",
+      "workflow": "veluce_editorial",
+      "title": "How to Reveal the Texture of an Old Olive Tree With Warm Uplighting",
+      "description": "Could changing an uplight angle reveal more of your olive trunk's texture? See Veluce's mature-tree uplighting guide. Close olive trunk and dense canopy with warm accent lights, pale gravel, a dark stone patio and small metal lantern. Compare tree-up-lighting positions, bark texture and glare from.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/olive-tree-candle-05.jpg",
+      "destination_url": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "board_service_id": "296815500381474397",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-22",
+      "topic": "tree-uplighting",
+      "board_name": "Attainable Luxury Outdoor Lighting",
+      "suggested_section": {
+        "id": "3556835137344193344",
+        "name": "Pure Inspiration"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "77cf7e28a68ec2502d2b13f37a7e1a879a3a23cb",
+      "source_path": "assets/pinterest/olive-tree-candle-05.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-22T01:52:54.163Z",
+      "github_run_id": "50948632830"
     }
   ]
 }

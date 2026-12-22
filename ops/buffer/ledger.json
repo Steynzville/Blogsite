@@ -7410,7 +7410,7 @@
       "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
       "board_service_id": "296815500381477417",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-12-23",
       "topic": "pathway-lighting",
       "board_name": "Outdoor Lighting Ideas",
@@ -7422,7 +7422,9 @@
       "recorded_at": "2026-12-22T22:51:37.377Z",
       "github_run_id": "51190881094",
       "buffer_post_id": "6b2afefba30292cd832b07aa",
-      "submitted_at": "2026-12-22T22:51:40.070Z"
+      "submitted_at": "2026-12-22T22:51:40.070Z",
+      "sent_at": "2026-12-22T22:51:40.586Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716779892"
     }
   ]
 }

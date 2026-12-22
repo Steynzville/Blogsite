@@ -7400,6 +7400,27 @@
       "submitted_at": "2026-12-22T15:37:58.878Z",
       "sent_at": "2026-12-22T15:37:59.889Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716777571"
+    },
+    {
+      "creative_id": "veluce-auto-20261223-f6d925ba806f",
+      "workflow": "veluce_editorial",
+      "title": "Curved Garden Path Lighting: Guide Guests Without a Bright Runway",
+      "description": "Does your curved garden path need a visible edge without lighting the entire lawn? See Veluce's garden-path lighting guide. A pale winding garden path outlined by low warm light between dark lawn and illuminated planting. Explore practical lighting-placement, visibility and glare decisions before.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-lighting-01.jpg",
+      "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "board_service_id": "296815500381477417",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-23",
+      "topic": "pathway-lighting",
+      "board_name": "Outdoor Lighting Ideas",
+      "source_blob_sha": "f6d925ba806f786e665e3f3e51d3ce2f8688c4e5",
+      "source_path": "assets/pinterest/landscape-lighting-01.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-22T22:51:37.377Z",
+      "github_run_id": "51190881094"
     }
   ]
 }

@@ -4736,6 +4736,21 @@
       "board_id": "296815500381470714",
       "buffer_post_id": "6b2c4e592880381f191b1e71",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716786728",
+      "pin_id": "296815431716786728",
+      "published_at": "2026-12-23T23:51:46.388Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/rooftop-garden-20.jpg",
+      "title": "How to Keep a Rooftop Pergola Lounge Intimate After Dark",
+      "description": "Does your rooftop pergola feel cosy once the skyline goes dark? See Veluce's layered pergola-lighting guide. Slim illuminated timber pergola over a terrace lounge with ornamental grasses and city skyline. Explore the role of warm canopy light, garden accents and seating zones in an outdoor room.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b2c5e912880381f192053c3",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

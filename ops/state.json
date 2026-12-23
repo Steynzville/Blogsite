@@ -4691,6 +4691,21 @@
       "board_id": "296815500381472108",
       "buffer_post_id": "6b2b0e9326d3a0dbe54d0407",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716782549",
+      "pin_id": "296815431716782549",
+      "published_at": "2026-12-23T11:06:58.621Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-06-evening-dining.jpg",
+      "title": "How to Fit an Evening Dining Table Into a Garden Courtyard",
+      "description": "Can everyone pull back a dining chair without cutting across the patio route? Read Veluce's patio furniture-layout guide. Warm Mediterranean evening courtyard with long wooden dining table, iron chairs, bougainvillea, string lights and candles. Compare how this detail works with seating, the.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b2bab51b205fc5c2e3bf7f3",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

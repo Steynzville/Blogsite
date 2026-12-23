@@ -4706,6 +4706,21 @@
       "board_id": "296815500381471065",
       "buffer_post_id": "6b2bab51b205fc5c2e3bf7f3",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716783763",
+      "pin_id": "296815431716783763",
+      "published_at": "2026-12-23T15:35:57.301Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/outdoor-rugs-defy-elements/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-09-autumn-covered-porch.jpg",
+      "title": "How to Choose an Outdoor Rug for a Covered Autumn Porch",
+      "description": "Will this porch rug handle damp air and wind-driven rain beneath the roof? See Veluce's outdoor-rug sizing and material guide. Covered autumn porch with rattan sofa and burnt-orange cushions, natural woven-look rug, lanterns, potted flowers and warm string lights. Compare how this detail works with.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b2bea5c2538debd6c69b1ed",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

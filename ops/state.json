@@ -4721,6 +4721,21 @@
       "board_id": "296815500381471065",
       "buffer_post_id": "6b2bea5c2538debd6c69b1ed",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716786368",
+      "pin_id": "296815431716786368",
+      "published_at": "2026-12-23T22:42:35.073Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-08-fresh-herbs.jpg",
+      "title": "Kitchen Herb Station: Make Fresh Herbs Practical to Use: Organize What You Use",
+      "description": "Are your kitchen herbs easy to water without splashing the prep surface? See Veluce's kitchen-essentials and prep-zone guide. Basil, rosemary and other potted herbs line a sunny kitchen window near oil and a small wooden cutting board. See the practical storage and task-zone decisions behind this.",
+      "board": "Kitchen Essentials & Must-Haves 🔥",
+      "board_id": "296815500381470714",
+      "buffer_post_id": "6b2c4e592880381f191b1e71",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

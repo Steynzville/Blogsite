@@ -4766,6 +4766,21 @@
       "board_id": "296815500381469139",
       "buffer_post_id": "6b2cfd26b187c1e57cb76fc2",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716790642",
+      "pin_id": "296815431716790642",
+      "published_at": "2026-12-24T15:29:49.304Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/outdoor-rugs-defy-elements/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-09-candle-nook.jpg",
+      "title": "How to Define a Cosy Outdoor Reading Nook With a Rug",
+      "description": "Is the woven rug large enough to anchor the lounge chair and side table? See Veluce's outdoor-rug sizing and material guide. Cosy patio reading nook with curved rattan armchair, cream throw, low round table, woven-look rug, candle lanterns and hanging vines. Compare how this detail works with.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b2d3a6bd256f8ae3222c66a",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

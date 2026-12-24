@@ -4781,6 +4781,21 @@
       "board_id": "296815500381471065",
       "buffer_post_id": "6b2d3a6bd256f8ae3222c66a",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716792824",
+      "pin_id": "296815431716792824",
+      "published_at": "2026-12-24T22:36:52.105Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-lighting-04.jpg",
+      "title": "Garden Path Edge Lighting: Keep the Route Clear After Dark: How to Light the Route",
+      "description": "Are the glowing path borders helping you see the route or making it too bright? See Veluce's garden-path lighting guide. Modern house at dusk with curving garden walkway and continuous warm border light against a lawn. Explore practical lighting-placement, visibility and glare decisions before.",
+      "board": "Outdoor Lighting Ideas",
+      "board_id": "296815500381477417",
+      "buffer_post_id": "6b2d9e82bc1a406ff0ca0d35",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

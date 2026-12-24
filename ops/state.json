@@ -4751,6 +4751,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b2c5e912880381f192053c3",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716789713",
+      "pin_id": "296815431716789713",
+      "published_at": "2026-12-24T11:08:23.446Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-11-courtyard-water-feature.jpg",
+      "title": "How to Balance Fire-Pit Seating With a Nearby Water Feature",
+      "description": "Do the fire feature and reflecting water compete for attention? See Veluce's fire-pit layout guide. Long linear fire feature beside a narrow reflecting channel, outdoor sofa and illuminated garden trees. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b2cfd26b187c1e57cb76fc2",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

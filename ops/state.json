@@ -4841,6 +4841,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b2ec6f29150bd720a601a24",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716798365",
+      "pin_id": "296815431716798365",
+      "published_at": "2026-12-25T22:37:59.047Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-12-desert-modern.jpg",
+      "title": "How to Plan a Fire-Pit Lounge for a Desert-Inspired Garden",
+      "description": "Will curved seating make a desert-inspired fire lounge feel intimate? See Veluce's fire-pit layout guide. Round fire bowl in curved sandstone seating area with low illuminated steps, olive trees and gravel. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b2ef0451190b2fe84c5bd6b",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

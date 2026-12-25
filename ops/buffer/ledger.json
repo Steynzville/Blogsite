@@ -7680,6 +7680,32 @@
       "submitted_at": "2026-12-25T11:17:09.067Z",
       "sent_at": "2026-12-25T11:17:09.932Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716795086"
+    },
+    {
+      "creative_id": "veluce-auto-20261225-3a0fa396656a",
+      "workflow": "veluce_editorial",
+      "title": "Everyday Cookware: Choose Pots You Can Store and Lift",
+      "description": "Are your favourite pots practical to lift, clean and store after cooking? See Veluce's kitchen-essentials and prep-zone guide. Dark and cream lidded cooking pots sit on a stone countertop beside cooking oil, herbs and fresh garlic. See the practical storage and task-zone decisions behind this.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-08.jpg",
+      "destination_url": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "board_service_id": "296815500381470714",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-25",
+      "topic": "kitchen-essentials",
+      "board_name": "Kitchen Essentials & Must-Haves 🔥",
+      "suggested_section": {
+        "id": "3422804306357552576",
+        "name": "Everyday Kitchen Essentials"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "3a0fa396656a05ea12115c5475ca7b352c5d32cb",
+      "source_path": "assets/pinterest/kitchen-essentials-08.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-25T15:31:35.780Z",
+      "github_run_id": "51807508703"
     }
   ]
 }

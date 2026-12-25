@@ -7655,6 +7655,27 @@
       "submitted_at": "2026-12-24T22:36:51.561Z",
       "sent_at": "2026-12-24T22:36:52.105Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716792824"
+    },
+    {
+      "creative_id": "veluce-auto-20261225-61e328291957",
+      "workflow": "veluce_editorial",
+      "title": "Smart Nursery Setup: Comfort Routines With Reliable Fallbacks: Plan the Room Before the App",
+      "description": "What happens to the nursery lighting routine during a Wi-Fi outage? See Veluce's room-by-room smart-home planning guide. Gentle neutral nursery with cot, soft night light, blind and phone showing illustrative control options. Compare the room's real needs, compatibility and everyday controls before.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-pinterest-07-nursery.jpg",
+      "destination_url": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "board_service_id": "296815500381472108",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-25",
+      "topic": "smart-home-planning",
+      "board_name": "Smart Home Ideas & Gadgets 🔥",
+      "source_blob_sha": "61e328291957095922aa91af45fc906137ca25fe",
+      "source_path": "assets/pinterest/smart-home-pinterest-07-nursery.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-25T11:17:06.719Z",
+      "github_run_id": "51776475298"
     }
   ]
 }

@@ -4856,6 +4856,21 @@
       "board_id": "296815500381469139",
       "buffer_post_id": "6b2ef0451190b2fe84c5bd6b",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716798599",
+      "pin_id": "296815431716798599",
+      "published_at": "2026-12-25T23:34:48.805Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/smart-home-planning-by-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/smart-home-pinterest-09-energy.jpg",
+      "title": "Home Energy Dashboard: What Does the Smart Meter Actually Measure?",
+      "description": "Does your energy dashboard show whole-home use or only selected circuits? See Veluce's room-by-room smart-home planning guide. Sunlit utility corner with electrical panel, white battery-like cabinet and phone showing an illustrative energy chart. Compare the room's real needs, compatibility and.",
+      "board": "Smart Home Ideas & Gadgets 🔥",
+      "board_id": "296815500381472108",
+      "buffer_post_id": "6b2efd973b7750b7eac061bd",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

@@ -4826,6 +4826,21 @@
       "board_id": "296815500381470714",
       "buffer_post_id": "6b2e8c5973b72b98a4b9119c",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716797389",
+      "pin_id": "296815431716797389",
+      "published_at": "2026-12-25T19:41:40.001Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/olive-tree-lighting-01.jpg",
+      "title": "How to Light a Mature Olive Tree From More Than One Angle",
+      "description": "Does one uplight leave half your mature olive tree in shadow? See Veluce's mature-tree uplighting guide. Large olive tree lit from beneath with circular ground light border on dark paving and warm accent-lit fence planting. Compare tree-up-lighting positions, bark texture and glare from the places.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b2ec6f29150bd720a601a24",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

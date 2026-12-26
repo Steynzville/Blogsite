@@ -7820,6 +7820,27 @@
       "submitted_at": "2026-12-26T10:46:43.023Z",
       "sent_at": "2026-12-26T10:46:43.816Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716801200"
+    },
+    {
+      "creative_id": "veluce-auto-20261226-524240cc34e1",
+      "workflow": "veluce_editorial",
+      "title": "Outdoor Walkway Lighting: Connect Patio Seating to the Garden: How to Light the Route",
+      "description": "Can guests find the route from your patio lounge to the garden without harsh fixtures? See Veluce's garden-path lighting guide. Warm garden lounge with pale paving and a low illuminated edge running through landscaped planting. Explore practical lighting-placement, visibility and glare decisions.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-lighting-05.jpg",
+      "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "board_service_id": "296815500381477417",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-26",
+      "topic": "pathway-lighting",
+      "board_name": "Outdoor Lighting Ideas",
+      "source_blob_sha": "524240cc34e1ed5c29ffd49f8e680dcd8fdfaf8c",
+      "source_path": "assets/pinterest/landscape-lighting-05.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-26T14:44:40.284Z",
+      "github_run_id": "51963055256"
     }
   ]
 }

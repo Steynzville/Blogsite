@@ -4901,6 +4901,21 @@
       "board_id": "296815500381477417",
       "buffer_post_id": "6b2fd2da2b0a8710744c3322",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716805102",
+      "pin_id": "296815431716805102",
+      "published_at": "2026-12-26T23:01:40.075Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/pergola-lighting-outdoor-room/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/timber-pavilion-16.jpg",
+      "title": "How to Balance Pergola Roof Lighting With Garden Uplights",
+      "description": "Is the pergola roof lighting competing with the trees for attention? See Veluce's layered pergola-lighting guide. Timber pavilion over a cream lounge with integrated canopy light, tree uplights and illuminated steps. Explore the role of warm canopy light, garden accents and seating zones in an.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b304752e8ca6160c7002549",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

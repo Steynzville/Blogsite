@@ -4871,6 +4871,21 @@
       "board_id": "296815500381472108",
       "buffer_post_id": "6b2efd973b7750b7eac061bd",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716801200",
+      "pin_id": "296815431716801200",
+      "published_at": "2026-12-26T10:46:43.816Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-09-pantry-baskets.jpg",
+      "title": "Lower Cabinet Baskets: Stop Pantry Supplies Getting Lost: Organize What You Use",
+      "description": "Do baskets make the deepest kitchen cabinet easier to use or harder to see into? Read Veluce's practical pantry and kitchen-organisation guide. Open lower kitchen cabinets with woven baskets, stored pantry jars, folded linens and timber countertop above. See the practical storage and task-zone.",
+      "board": "Kitchen Organization Ideas",
+      "board_id": "296815500381470701",
+      "buffer_post_id": "6b2f9b121190b2fe84fd24ed",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

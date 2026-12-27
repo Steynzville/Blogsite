@@ -7960,6 +7960,32 @@
       "submitted_at": "2026-12-27T18:47:49.291Z",
       "sent_at": "2026-12-27T18:47:49.864Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716811266"
+    },
+    {
+      "creative_id": "veluce-auto-20261228-07c8d97c2af9",
+      "workflow": "veluce_editorial",
+      "title": "Modern Garden Walkway Lights: See Each Step and Turn: How to Light the Route",
+      "description": "Are bright lines on both sides of your garden walkway helping or distracting? See Veluce's garden-path lighting guide. A straight series of dark outdoor paving sections edged with bright strips between a modern home and planting. Explore practical lighting-placement, visibility and glare decisions.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-lighting-07.jpg",
+      "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "board_service_id": "296815500381474397",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-28",
+      "topic": "pathway-lighting",
+      "board_name": "Attainable Luxury Outdoor Lighting",
+      "suggested_section": {
+        "id": "3556835137344193344",
+        "name": "Pure Inspiration"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "07c8d97c2af9f8d8837feb24d265f22426fa1545",
+      "source_path": "assets/pinterest/landscape-lighting-07.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-27T23:17:42.334Z",
+      "github_run_id": "52186893189"
     }
   ]
 }

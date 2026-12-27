@@ -4961,6 +4961,21 @@
       "board_id": "296815500381469139",
       "buffer_post_id": "6b315d547b4f623d928ee2cf",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716812797",
+      "pin_id": "296815431716812797",
+      "published_at": "2026-12-27T23:17:45.575Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-lighting-07.jpg",
+      "title": "Modern Garden Walkway Lights: See Each Step and Turn: How to Light the Route",
+      "description": "Are bright lines on both sides of your garden walkway helping or distracting? See Veluce's garden-path lighting guide. A straight series of dark outdoor paving sections edged with bright strips between a modern home and planting. Explore practical lighting-placement, visibility and glare decisions.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b319c98d04507edc8a95975",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

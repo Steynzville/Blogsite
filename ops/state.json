@@ -4931,6 +4931,21 @@
       "board_id": "296815500381471065",
       "buffer_post_id": "6b30eea7bdeb193644a8597b",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716809872",
+      "pin_id": "296815431716809872",
+      "published_at": "2026-12-27T15:09:29.211Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-tree-glow-03.jpg",
+      "title": "How to Frame a Patio With Warm Tree and Garden-Bed Uplights",
+      "description": "Is your illuminated tree pulling attention away from the patio seats? See Veluce's mature-tree uplighting guide. Spreading olive tree beside glazed house and a curving flowering border with narrow warm ground-level lighting. Compare tree-up-lighting positions, bark texture and glare from the places.",
+      "board": "Outdoor Lighting Ideas",
+      "board_id": "296815500381477417",
+      "buffer_post_id": "6b312a27d0309689438ec544",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

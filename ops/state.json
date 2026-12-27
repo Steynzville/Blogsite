@@ -4916,6 +4916,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b304752e8ca6160c7002549",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716808705",
+      "pin_id": "296815431716808705",
+      "published_at": "2026-12-27T10:55:36.744Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-07-small-balcony-green-retreat.jpg",
+      "title": "How to Plan a Two-Seat Balcony Dining Nook",
+      "description": "Is there still space to walk past this tiny balcony dining setup? Read Veluce's patio furniture-layout guide. Small city balcony with compact round bistro table, two chairs, a green living-wall arrangement and lanterns at twilight. Compare how this detail works with seating, the walking route and.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b30eea7bdeb193644a8597b",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

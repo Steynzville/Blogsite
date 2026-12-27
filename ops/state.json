@@ -4946,6 +4946,21 @@
       "board_id": "296815500381477417",
       "buffer_post_id": "6b312a27d0309689438ec544",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716811266",
+      "pin_id": "296815431716811266",
+      "published_at": "2026-12-27T18:47:49.864Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-13-family-garden.jpg",
+      "title": "How to Lay Out a Family Garden Fire Pit With Walkable Steps",
+      "description": "Can guests approach the family fire pit without cutting through the seats? See Veluce's fire-pit layout guide. Rectangular fire table before large L-shaped sofa with nearby illuminated stone stair treads. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b315d547b4f623d928ee2cf",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

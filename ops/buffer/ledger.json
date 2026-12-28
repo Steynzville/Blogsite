@@ -8045,6 +8045,32 @@
       "submitted_at": "2026-12-28T18:43:28.213Z",
       "sent_at": "2026-12-28T18:43:29.250Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716817901"
+    },
+    {
+      "creative_id": "veluce-auto-20261229-eb1d94698d4f",
+      "workflow": "veluce_editorial",
+      "title": "How to Arrange a Tropical Patio Lounge Beside a Pool",
+      "description": "Does the tropical lounge leave a clear route along the pool edge? Read Veluce's patio furniture-layout guide. Lush tropical covered patio with cream sofa, round timber table, woven pendant lanterns and shallow water feature at foreground. Compare how this detail works with seating, the walking.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-07-tropical-oasis.jpg",
+      "destination_url": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "board_service_id": "296815500381471065",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-29",
+      "topic": "garden-patio-layout",
+      "board_name": "Garden & Patio Ideas & Finds 🔥",
+      "suggested_section": {
+        "id": "3423684660299283840",
+        "name": "Outdoor Living Spaces"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "eb1d94698d4f560fa60fe6282dcf74fbf9fb36fe",
+      "source_path": "assets/pinterest/patio-decor-07-tropical-oasis.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-28T23:43:41.321Z",
+      "github_run_id": "52410624827"
     }
   ]
 }

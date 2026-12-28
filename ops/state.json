@@ -4976,6 +4976,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b319c98d04507edc8a95975",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716816361",
+      "pin_id": "296815431716816361",
+      "published_at": "2026-12-28T12:45:04.253Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-14-firepit-design-guide.jpg",
+      "title": "How to Layer Fire-Pit Lighting Without Losing the Flame",
+      "description": "Are your garden lights overpowering the fire that should be the focus? See Veluce's fire-pit layout guide. Square fire table centred within stepped limestone seating, lit paths and discreet garden uplights. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b3259cd0ccd8b28dfbacc45",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

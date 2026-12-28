@@ -8020,6 +8020,27 @@
       "submitted_at": "2026-12-28T12:45:05.202Z",
       "sent_at": "2026-12-28T12:45:04.253Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716816361"
+    },
+    {
+      "creative_id": "veluce-auto-20261228-09904817309b",
+      "workflow": "veluce_editorial",
+      "title": "How to Keep an Uplighted Tree as the Focus Near a Pavilion",
+      "description": "Does pavilion lighting overpower the mature tree beside it? See Veluce's mature-tree uplighting guide. Mature tree in a dusk garden with glowing lawn edge, lavender and a timber garden pavilion at right. Compare tree-up-lighting positions, bark texture and glare from the places where you sit.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/pavilion-garden-after-dark-14.jpg",
+      "destination_url": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "board_service_id": "296815500381477417",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-28",
+      "topic": "tree-uplighting",
+      "board_name": "Outdoor Lighting Ideas",
+      "source_blob_sha": "09904817309b16fbea78aad47c00b9adccd95bdf",
+      "source_path": "assets/pinterest/pavilion-garden-after-dark-14.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-28T18:43:25.233Z",
+      "github_run_id": "52360772921"
     }
   ]
 }

@@ -8110,7 +8110,7 @@
       "destination_url": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
       "board_service_id": "296815500381474397",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2026-12-29",
       "topic": "tree-uplighting",
       "board_name": "Attainable Luxury Outdoor Lighting",
@@ -8125,7 +8125,9 @@
       "hook_style": "original-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-29T02:37:12.976Z",
-      "github_run_id": "52434417359"
+      "github_run_id": "52434417359",
+      "buffer_post_id": "6b331cdb13c76ae06211f8e3",
+      "submitted_at": "2026-12-29T02:37:15.595Z"
     }
   ]
 }

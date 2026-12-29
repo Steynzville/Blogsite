@@ -8170,7 +8170,7 @@
       "destination_url": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
       "board_service_id": "296815500381471065",
       "publish_at": "now",
-      "status": "buffer_submitted",
+      "status": "sent_buffer_confirmed",
       "local_date": "2026-12-30",
       "topic": "garden-patio-layout",
       "board_name": "Garden & Patio Ideas & Finds 🔥",
@@ -8187,7 +8187,9 @@
       "recorded_at": "2026-12-29T23:16:24.338Z",
       "github_run_id": "52635041435",
       "buffer_post_id": "6b343f4af825697b227c69cb",
-      "submitted_at": "2026-12-29T23:16:26.610Z"
+      "submitted_at": "2026-12-29T23:16:26.610Z",
+      "sent_at": "2026-12-29T23:16:27.357Z",
+      "pinterest_url": "https://www.pinterest.com/pin/296815431716827735"
     }
   ]
 }

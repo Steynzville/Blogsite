@@ -5066,6 +5066,21 @@
       "board_id": "296815500381469139",
       "buffer_post_id": "6b33a0130b119a85eac7c618",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716827735",
+      "pin_id": "296815431716827735",
+      "published_at": "2026-12-29T23:16:27.357Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/patio-decor-10-villa-breakfast.jpg",
+      "title": "How to Plan a Villa Breakfast Table on a Narrow Patio",
+      "description": "Can breakfast chairs slide out without obstructing the terrace walkway? Read Veluce's patio furniture-layout guide. Sunny Mediterranean villa patio with rustic two-person breakfast table, light rattan chairs, stone paving and flowering archway. Compare how this detail works with seating, the.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b343f4af825697b227c69cb",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

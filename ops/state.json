@@ -5036,6 +5036,21 @@
       "board_id": "296815500381470701",
       "buffer_post_id": "6b330eba1d477da4c75a9bb3",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716821114",
+      "pin_id": "296815431716821114",
+      "published_at": "2026-12-29T02:37:16.971Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/quiet-luxury-courtyard-11.jpg",
+      "title": "How to Feature an Olive Tree in a Raised Courtyard Planter",
+      "description": "Will a raised planter block the best uplighting angle for your olive tree? See Veluce's mature-tree uplighting guide. Olive tree in circular raised dark planter, softly lit canopy, stone paving and discreet warm garden spots. Compare tree-up-lighting positions, bark texture and glare from the.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b331cdb13c76ae06211f8e3",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

@@ -5051,6 +5051,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b331cdb13c76ae06211f8e3",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716823101",
+      "pin_id": "296815431716823101",
+      "published_at": "2026-12-29T11:57:09.036Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-15-sculptural-steel.jpg",
+      "title": "How to Use a Sculptural Fire Bowl as a Patio Focal Point",
+      "description": "Does your sculptural fire bowl have enough breathing room around it? See Veluce's fire-pit layout guide. Elevated steel fire bowl in curved seating courtyard with warm-lit steps and mature trees. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b33a0130b119a85eac7c618",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

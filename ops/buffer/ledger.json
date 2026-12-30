@@ -8190,6 +8190,27 @@
       "submitted_at": "2026-12-29T23:16:26.610Z",
       "sent_at": "2026-12-29T23:16:27.357Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716827735"
+    },
+    {
+      "creative_id": "veluce-auto-20261230-0aa313d24ae3",
+      "workflow": "veluce_editorial",
+      "title": "Curved Landscape Lighting: Keep a Lawn Border Soft After Dark: How to Light the Route",
+      "description": "Is your curved lawn edge guiding the view or overpowering the feature tree? See Veluce's garden-path lighting guide. Modern garden with curved lawn line outlined by warm light and architectural accent planting. Explore practical lighting-placement, visibility and glare decisions before buying.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-lighting-10.jpg",
+      "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "board_service_id": "296815500381477417",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-30",
+      "topic": "pathway-lighting",
+      "board_name": "Outdoor Lighting Ideas",
+      "source_blob_sha": "0aa313d24ae3def64a10478f2e478381f849367d",
+      "source_path": "assets/pinterest/landscape-lighting-10.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-30T00:58:09.195Z",
+      "github_run_id": "52650366013"
     }
   ]
 }

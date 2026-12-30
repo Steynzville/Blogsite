@@ -8215,6 +8215,32 @@
       "submitted_at": "2026-12-30T00:58:11.833Z",
       "sent_at": "2026-12-30T00:58:12.583Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716828159"
+    },
+    {
+      "creative_id": "veluce-auto-20261230-d8c557e5b113",
+      "workflow": "veluce_editorial",
+      "title": "Hanging Cookware Storage: Keep Pans Accessible Without Clutter",
+      "description": "Are your hanging pans clear of heat, splashes and the cooking route? See Veluce's kitchen-storage and organisation guide. Frying pan and pan lid hang beneath a wood shelf above timber utensils, tomatoes and kitchen greenery. See the practical storage and task-zone decisions behind this kitchen.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-10-cookware-display.jpg",
+      "destination_url": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "board_service_id": "296815500381470714",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-30",
+      "topic": "kitchen-essentials",
+      "board_name": "Kitchen Essentials & Must-Haves 🔥",
+      "suggested_section": {
+        "id": "3422804306357552576",
+        "name": "Everyday Kitchen Essentials"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "d8c557e5b113498be1ec5f8274d2b72db6910a57",
+      "source_path": "assets/pinterest/kitchen-essentials-10-cookware-display.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-30T11:29:40.385Z",
+      "github_run_id": "52740652438"
     }
   ]
 }

@@ -5126,6 +5126,21 @@
       "board_id": "296815500381471065",
       "buffer_post_id": "6b3528a1066df54c82925666",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716835306",
+      "pin_id": "296815431716835306",
+      "published_at": "2026-12-30T23:25:36.221Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/how-to-arrange-patio-furniture/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/stone-patio-18.jpg",
+      "title": "How to Arrange a Patio Lounge Around the View and Walking Route",
+      "description": "Is your patio sofa blocking the best view or the walking route? See Veluce's patio-layout planning guide. Stone-paved patio lounge near a glazed home with cream modular seating and warm step lighting. Think about furniture groupings, focal points and clear routes between outdoor zones.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b3592ee066df54c82c4e7fb",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

@@ -5111,6 +5111,21 @@
       "board_id": "296815500381470714",
       "buffer_post_id": "6b34eb26897ea29066755f0d",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716832460",
+      "pin_id": "296815431716832460",
+      "published_at": "2026-12-30T15:52:03.035Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/reflective-slate-garden-15.jpg",
+      "title": "How to Make Tree Uplighting Stand Out Against Dark Stone Paving",
+      "description": "Are tree uplights reflecting harshly off your dark stone paving? See Veluce's mature-tree uplighting guide. Broad olive tree encircled by warm perimeter lighting on reflective slate paving with subtle fence uplights. Compare tree-up-lighting positions, bark texture and glare from the places where.",
+      "board": "Garden & Patio Ideas & Finds 🔥",
+      "board_id": "296815500381471065",
+      "buffer_post_id": "6b3528a1066df54c82925666",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

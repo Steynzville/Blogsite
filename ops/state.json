@@ -5171,6 +5171,21 @@
       "board_id": "296815500381469139",
       "buffer_post_id": "6b3641debb0f54f22dd5aa4e",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716840037",
+      "pin_id": "296815431716840037",
+      "published_at": "2026-12-31T16:03:35.662Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-lighting-13.jpg",
+      "title": "Pergola Garden Path Lighting: Connect Outdoor Rooms Naturally: How to Light the Route",
+      "description": "Does the illuminated garden edge help people reach the pergola after dark? See Veluce's garden-path lighting guide. Night-time timber pergola lounge beside curved lawn pathway with warm edge lighting and planting. Explore practical lighting-placement, visibility and glare decisions before buying.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b367cd6e2ea5b48365fc234",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

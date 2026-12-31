@@ -8305,6 +8305,27 @@
       "submitted_at": "2026-12-30T23:25:35.724Z",
       "sent_at": "2026-12-30T23:25:36.221Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716835306"
+    },
+    {
+      "creative_id": "veluce-auto-20261231-6618f4672559",
+      "workflow": "veluce_editorial",
+      "title": "Kitchen Prep Counter: Make Room for Real Cooking: Organize What You Use",
+      "description": "Can you chop and serve food without shifting decorative jars and utensils? See Veluce's kitchen-essentials and prep-zone guide. Fresh salad bowl, tomatoes, herbs, olive oil and a cutting board on a light marble-look island. See the practical storage and task-zone decisions behind this kitchen setup.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-10.jpg",
+      "destination_url": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "board_service_id": "296815500381470701",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2026-12-31",
+      "topic": "kitchen-essentials",
+      "board_name": "Kitchen Organization Ideas",
+      "source_blob_sha": "6618f46725592b5c1d6d5c1333c606756b0d66aa",
+      "source_path": "assets/pinterest/kitchen-essentials-10.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2026-12-31T00:40:29.382Z",
+      "github_run_id": "52872288429"
     }
   ]
 }

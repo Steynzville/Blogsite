@@ -5186,6 +5186,21 @@
       "board_id": "296815500381474397",
       "buffer_post_id": "6b367cd6e2ea5b48365fc234",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716842619",
+      "pin_id": "296815431716842619",
+      "published_at": "2026-12-31T23:17:37.110Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/kitchen-essentials-11-breakfast-tray.jpg",
+      "title": "Breakfast Tray Essentials: Create a Simple Morning Station: Organize What You Use",
+      "description": "Could a compact breakfast tray keep the morning routine together? See Veluce's everyday kitchen-station planning guide. Timber breakfast tray with croissant, coffee cup, orange juice and butter beneath a sunlit kitchen shelf. See the practical storage and task-zone decisions behind this kitchen.",
+      "board": "Kitchen Essentials & Must-Haves 🔥",
+      "board_id": "296815500381470714",
+      "buffer_post_id": "6b36e290e2ea5b48368d8fef",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

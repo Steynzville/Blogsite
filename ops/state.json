@@ -5156,6 +5156,21 @@
       "board_id": "296815500381470701",
       "buffer_post_id": "6b35a47f0ddb17bb3e27e2b4",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716838714",
+      "pin_id": "296815431716838714",
+      "published_at": "2026-12-31T11:51:59.581Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-16-limestone-fire-court.jpg",
+      "title": "How to Plan a Limestone Fire-Pit Court With Easy Circulation",
+      "description": "Are the routes through your limestone fire-pit court clear for guests? See Veluce's fire-pit layout guide. Rectangular fire pit surrounded by limestone patio, curved bench and illuminated perimeter steps. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b3641debb0f54f22dd5aa4e",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

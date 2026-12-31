@@ -8400,7 +8400,7 @@
       "destination_url": "https://velucedesign.com/article/everyday-kitchen-essentials-organization/",
       "board_service_id": "296815500381470714",
       "publish_at": "now",
-      "status": "reserved",
+      "status": "buffer_submitted",
       "local_date": "2027-01-01",
       "topic": "kitchen-essentials",
       "board_name": "Kitchen Essentials & Must-Haves 🔥",
@@ -8415,7 +8415,9 @@
       "hook_style": "improved-topic-benefit",
       "cta_style": "image-specific-question-and-early-cta",
       "recorded_at": "2026-12-31T23:17:34.332Z",
-      "github_run_id": "53054236619"
+      "github_run_id": "53054236619",
+      "buffer_post_id": "6b36e290e2ea5b48368d8fef",
+      "submitted_at": "2026-12-31T23:17:36.485Z"
     }
   ]
 }

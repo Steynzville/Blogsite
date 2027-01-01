@@ -5216,6 +5216,21 @@
       "board_id": "296815500381477417",
       "buffer_post_id": "6b36f9e557624d7ef77c0972",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716845250",
+      "pin_id": "296815431716845250",
+      "published_at": "2027-01-01T12:05:08.573Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/hidden-uplighting-mature-trees/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/sculpted-by-light-06.jpg",
+      "title": "How to Let a Feature Tree Anchor a Small Night Garden",
+      "description": "Could one well-lit feature tree give a compact courtyard enough depth? See Veluce's mature-tree uplighting guide. Uplighted mature olive tree in pale raised curved planter with dark courtyard backdrop and warm low garden light. Compare tree-up-lighting positions, bark texture and glare from the.",
+      "board": "Attainable Luxury Outdoor Lighting",
+      "board_id": "296815500381474397",
+      "buffer_post_id": "6b3796704ded4d9c91eac135",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

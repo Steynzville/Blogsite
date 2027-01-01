@@ -8420,6 +8420,27 @@
       "submitted_at": "2026-12-31T23:17:36.485Z",
       "sent_at": "2026-12-31T23:17:37.110Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716842619"
+    },
+    {
+      "creative_id": "veluce-auto-20270101-c4fd1caa292d",
+      "workflow": "veluce_editorial",
+      "title": "Winding Stone Path Lights: Make the Route Legible at Dusk: How to Light the Route",
+      "description": "Does the path to your patio remain obvious through curved planting beds? See Veluce's garden-path lighting guide. Cream stone stepping paths beside a warm modern house, with a continuous glowing line along the garden edge. Explore practical lighting-placement, visibility and glare decisions before.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-lighting-17.jpg",
+      "destination_url": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "board_service_id": "296815500381477417",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2027-01-01",
+      "topic": "pathway-lighting",
+      "board_name": "Outdoor Lighting Ideas",
+      "source_blob_sha": "c4fd1caa292d948be1e44d86fa8345faf991d721",
+      "source_path": "assets/pinterest/landscape-lighting-17.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "improved-topic-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2027-01-01T00:57:06.284Z",
+      "github_run_id": "53065611858"
     }
   ]
 }

@@ -8475,6 +8475,32 @@
       "submitted_at": "2027-01-01T12:05:06.511Z",
       "sent_at": "2027-01-01T12:05:08.573Z",
       "pinterest_url": "https://www.pinterest.com/pin/296815431716845250"
+    },
+    {
+      "creative_id": "veluce-auto-20270101-a4f7d4ca20a7",
+      "workflow": "veluce_editorial",
+      "title": "How to Position a Round Fire Bowl in Sunken Concrete Seating",
+      "description": "Does your sunken circular fire lounge need a clearer entrance? See Veluce's fire-pit layout guide. Sunken circular concrete conversation pit with central bowl and softly illuminated stair treads. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "image_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-17-circular-concrete.jpg",
+      "destination_url": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "board_service_id": "296815500381469139",
+      "publish_at": "now",
+      "status": "reserved",
+      "local_date": "2027-01-01",
+      "topic": "fire-pit",
+      "board_name": "2026 Warm Organic Home Aesthetic",
+      "suggested_section": {
+        "id": "5488316390083463495",
+        "name": "My Moodboard"
+      },
+      "section_status": "advisory_only_buffer_has_no_section_target",
+      "source_blob_sha": "a4f7d4ca20a7f9af1ee079dc500e419c2d431a0e",
+      "source_path": "assets/pinterest/fire-pit-17-circular-concrete.jpg",
+      "copy_version": "veluce-click-v4",
+      "hook_style": "original-benefit",
+      "cta_style": "image-specific-question-and-early-cta",
+      "recorded_at": "2027-01-01T16:27:28.960Z",
+      "github_run_id": "53165866257"
     }
   ]
 }

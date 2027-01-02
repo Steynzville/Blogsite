@@ -5276,6 +5276,21 @@
       "board_id": "296815500381477417",
       "buffer_post_id": "6b384b445491fab3507168ad",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716853456",
+      "pin_id": "296815431716853456",
+      "published_at": "2027-01-02T11:02:41.728Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/fire-pit-tables-centerpiece/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/fire-pit-18-reflecting-pool.jpg",
+      "title": "How to Arrange Fire-Pit Seating Next to a Reflecting Pool",
+      "description": "Is your fire-pit seating crowding the edge of a reflecting pool? See Veluce's fire-pit layout guide. Low rectangular fire feature and built-in sectional seating beside a still reflecting pool. Compare flame position, seating scale and circulation before planning a fire-pit patio.",
+      "board": "2026 Warm Organic Home Aesthetic",
+      "board_id": "296815500381469139",
+      "buffer_post_id": "6b38d9505491fab350ab8196",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],

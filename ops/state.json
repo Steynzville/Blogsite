@@ -5261,6 +5261,21 @@
       "board_id": "296815500381470714",
       "buffer_post_id": "6b3835bd4ded4d9c91360ea9",
       "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
+    },
+    {
+      "pin_url": "https://www.pinterest.com/pin/296815431716850104",
+      "pin_id": "296815431716850104",
+      "published_at": "2027-01-02T00:56:37.154Z",
+      "workflow": "veluce_editorial",
+      "status": "sent",
+      "destination": "https://velucedesign.com/article/garden-pathway-lighting/",
+      "media_url": "https://raw.githubusercontent.com/Steynzville/Blogsite/main/assets/pinterest/landscape-lighting-22.jpg",
+      "title": "Gravel Garden Path Lights: Guide the Bend to Your Terrace",
+      "description": "Can visitors follow your curved gravel path without walking into the planting? See Veluce's garden-path lighting guide. Subdued stone path curving past a raised planter and modern home, outlined by soft low linear garden lighting. Explore practical lighting-placement, visibility and glare decisions.",
+      "board": "Outdoor Lighting Ideas",
+      "board_id": "296815500381477417",
+      "buffer_post_id": "6b384b445491fab3507168ad",
+      "publication_verification": "Buffer sentAt + externalLink + exact persisted destination, title and board"
     }
   ],
   "pages_created": [],
